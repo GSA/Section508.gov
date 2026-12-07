@@ -21,13 +21,20 @@ resource-type:
 - Blog
 format: HTML
 created: 2018-05-22
-updated: 2026-10-16
+updated: 2026-12-07
 exclude-changelog: true
 ---
 The information on this page includes available resources and captioned text files 
 
 ## 2026
 ### IT Accessibility Community Meetings
+#### December 8, 2026
+The December 8, 2026, IT Accessibility Community Meeting (ITACM) featured two presentations on integrating accessibility into federal acquisition and improving Section 508 compliance in procurement.
+
+Downloads:
+* <a href="https://www.section508.gov/~assets/files/a-new-look-at-art-srt-itacm-dec-2026.pptx" download="A New Look at ART & SRT - ITACM DEC 2026.pptx" class="usa-link--external">A New Look at ART & SRT - ITACM DEC 2026 (PPTX)</a>
+* <a href="https://www.section508.gov/~assets/files/section-508-market-research-with-accessibility-in-mind-itacm-dec-2026.pptx" download="Section 508 Market Research with Accessibility in Mind - ITACM DEC 2026.pptx" class="usa-link--external">Section 508 Market Research with Accessibility in Mind - ITACM DEC 2026 (PPTX)</a>
+
 #### October 13, 2026
 The U.S. Citizenship and Immigration Services (USCIS) accessibility team shares how designers can prevent costly accessibility issues by addressing Section 508 requirements early in the design phase. Through real-world audit findings and practical demonstrations, presenters show how collaboration with developers and accessibility testers can reduce remediation costs and improve compliance.
 
