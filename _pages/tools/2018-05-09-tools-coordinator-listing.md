@@ -208,7 +208,7 @@ Malachi J. Morgan - <malachi.j.morgan.civ@mail.mil>
 Jeffrey Troch - <jeffrey.l.troch.civ@mail.mil>  
 Joshua Myerson - <joshua.b.myerson.civ@mail.mil>  
 ### Defense Technical Information Center (DTIC)
-Claudia Guidi - <claudia.guidi.civ@mail.mil>  
+Nga Paluzsay - <nga.l.paluzsay.civ@mail.mil>  
 DTIC Helpdesk - <dtic.belvoir.ocio.list.508-accessibility@mail.mil>  
 ### Defense Technology Security Administration (DTSA)
 Matthew R. Sullivan - <matthew.r.sullivan22.civ@mail.mil>  
@@ -263,6 +263,7 @@ Lynor "Dee" Duncan - <lynor.duncan.civ@socom.mil>
 Kerri Marroquin - <kerri.l.marroquin.civ@mail.mil>  
 CIO Office Mailbox - <stratcom.offutt.j6.mbx.cio@mail.mil>  
 ### United States Transportation Command (USTRANSCOM)
+Shelley Gibbs - <shelley.d.gibbs.civ@mail.mil>  
 USTRANSCOM Section 508 CIO Mailbox - <transcom.scott.tcj6.mbx.cio-section-508@mail.mil>  
 ### Warfighting Acquisition University (WarU)
 Consuala Spencer - <consuala.spencer@waru.edu>  
@@ -547,9 +548,7 @@ Stephanie Chase - <stephanie.chase@dot.gov>
 Eliot Sutler (Deputy) - <eliot.sutler@dot.gov>  
 
 ---
-## <span id="usdott" ></span>Department of the Treasury (USDT)
-### Agencywide
-Nicolaos "Nick"	Totten - <nicolaos.totten@treasury.gov>  
+## <span id="usdott" ></span>Department of the Treasury (USDT)  
 ### Alcohol and Tobacco Tax and Trade Bureau (TTB)
 Cat Lambson – <catherine.lambson@ttb.gov>
 ### Bureau of Engraving and Printing
