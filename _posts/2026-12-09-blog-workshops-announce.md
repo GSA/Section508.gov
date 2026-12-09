@@ -27,7 +27,7 @@ resource-type:
 - Article
 - Training
 format: HTML
-created: 2026-10-28
+created: 2026-12-09
 updated: 
 ---
 Federal agencies create and share thousands of documents every day. Making those documents accessible helps ensure people with disabilities have comparable access to government information and services.
