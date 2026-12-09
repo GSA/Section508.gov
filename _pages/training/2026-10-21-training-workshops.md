@@ -27,7 +27,7 @@ resource-type:
 format: HTML
 custom-script:
 - accordion-management.js
-created: 2026-11-01
+created: 2026-12-09
 updated: 
 ---
 These ready-to-use materials help teams build document accessibility skills through instructor-led workshops aligned with Section 508 Standards.
