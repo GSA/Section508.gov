@@ -4,7 +4,7 @@ sidenav: true
 type: training
 title: "Accessibility of ICT: An Overview for Government Executives"
 permalink: training/courses/accessible-for-executives/
-description: Discover executive responsibilities under Section 508. This free course explains leadership’s role in advancing accessible ICT across federal agencies.
+description: "The Accessibility of ICT for Government Executives Overview course introduces Section 508 and the responsibilities of federal agencies for ensuring that information and communication technology (ICT) products and services are accessible to people with disabilities. Topics include understanding Section 508 requirements and recognizing agency responsibilities for ICT accessibility."
 redirect_from:
 - training/online-course/accessible-for-executives/
 audience:
@@ -36,7 +36,7 @@ exclude-changelog: true
         </div>
       </div>
       <div class="usa-card__body">
-        <p>This course is designed to help you gain awareness of Section 508 and understand your agency's responsibilities in ensuring that your information and communication technology (ICT) products and services are accessible to people with disabilities.</p>
+        <p>The Accessibility of ICT for Government Executives Overview course introduces Section 508 and the responsibilities of federal agencies for ensuring that information and communication technology (ICT) products and services are accessible to people with disabilities. Topics include understanding Section 508 requirements and recognizing agency responsibilities for ICT accessibility.</p>
       </div>
       <div class="usa-card__footer">
         <a href="{{site.baseurl}}/assets/online-training/accessibility-of-ict-for-government-executives/index.html" target="_blank" class="usa-button">Open Course</a>
@@ -78,7 +78,7 @@ After completing this course, you will be able to do the following:
     </li>
 </ol>
 
-For a more detailed overview of Section 508, we encourage that you take the course [Section 508: What Is It and Why Is It Important?](training/courses/section-508-what-is-it-and-why-its-important/)
+For a more detailed overview of Section 508, we encourage that you take the course [Section 508: What Is It and Why Is It Important?]({{site.baseurl}}/training/courses/section-508-what-is-it/)
 
 ## Certificate and Continuing Learning Points (CLPs)
 Demonstrate your skills and stand out in your field with a certificate that proves you’ve completed this course. There is only one type of certificate offered for this course.
@@ -103,7 +103,7 @@ Demonstrate your skills and stand out in your field with a certificate that prov
       <li><a href="{{site.baseurl}}/tools/program-manager-listing/">Find Your Section 508 Program Manager</a></li>
       <li><a href="https://ictbaseline.access-board.gov/" target="_blank" class="usa-link--external">ICT Accessibility Testing Baseline</a></li>
       <li><a href="{{site.baseurl}}/tools/glossary/#ict">Information and Communication Technology (ICT)</a></li>
-      <li><a href="{{site.baseurl}}/training/courses/section-508-what-is-it-and-why-its-important/">Section 508: What Is It and Why Is It Important?</a></li>
+      <li><a href="{{site.baseurl}}/training/courses/section-508-what-is-it/">Section 508: What Is It and Why Is It Important?</a></li>
       <li><a href="{{site.baseurl}}/manage/laws-and-policies/section-508-law/">Section 508 of the Rehabilitation Act, as amended</a></li>
       <li><a href="{{site.baseurl}}/manage/roles/">Section 508 Roles and Responsibilities</a></li>
       <li><a href="https://www.access-board.gov/ict/" target="_blank" class="usa-link--external">Section 508 Standards</a></li>

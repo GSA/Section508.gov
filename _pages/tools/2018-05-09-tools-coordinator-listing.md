@@ -18,7 +18,7 @@ audience:
 resource-type: "Training"
 format: "HTML"
 created: 2018-05-08
-updated: 2026-08-14
+updated: 2026-12-07
 exclude-changelog: true #since we change this often, omitting from being in the whats new perpetually.
 ---
 The Office of Management and Budget’s guidance on Strengthening Digital Accessibility and the Management of Section 508 of the Rehabilitation Act (M-24-08), requires Federal agencies to report any changes to the designated agency-wide Section 508 program manager to OMB within 30 days.  To update an agency-wide Section 508 program manager, the agency CIO (or designee) should email <a href="mailto:section.508@gsa.gov?subject=Section 508 PM Update">section.508@gsa.gov</a> with the program manager’s name, government email address, and phone number. 
@@ -151,7 +151,6 @@ Todd McKeever - <tmckeever@ntis.gov>
 ### U.S. Patent and Trademark Office (USPTO)
 Mark Reumann - <mark.reumann@uspto.gov>  
 Yuting Sun (Deputy) - <yuting.sun@uspto.gov>  
-Michael Jennings (Deputy) - <michael.jennings1@uspto.gov>  
 
 ---
 ## <span id ="usdow" ></span>Department of War (DOW)
@@ -186,11 +185,10 @@ Horace Russell Jr. (Deputy) - <horace.russell12.civ@mail.mil>
 Stephen Johnson - <stephen.johnson@dc3.mil>  
 Jillian Langley - <jillian.langley.ctr@dc3.mil>
 ### Defense Finance and Accounting Service (DFAS)
-Bryan Conway - <bryan.w.conway.civ@mail.mil>    
+Bryan Conway - <bryan.w.conway.civ@mail.mil>   
+Erich Cardosi (Deputy) - <erich.t.cardosi.civ@mail.mil>  
 ### Defense Health Agency (DHA)
 Ameenah Ghoston - <ameenah.a.ghoston.civ@health.mil>  
-### Defense Human Resources Agency (DHRA)
-A’Donna Hudson - <adonna.a.hudson.civ@mail.mil>  
 ### Defense Information Systems Agency (DISA)
 Fariba Beg - <disa.meade.io.mbx.digital-accessibility--section-508@mail.mil>  
 Corey Soesbee (Deputy) - <disa.meade.io.mbx.digital-accessibility--section-508@mail.mil>  
@@ -210,7 +208,7 @@ Malachi J. Morgan - <malachi.j.morgan.civ@mail.mil>
 Jeffrey Troch - <jeffrey.l.troch.civ@mail.mil>  
 Joshua Myerson - <joshua.b.myerson.civ@mail.mil>  
 ### Defense Technical Information Center (DTIC)
-Claudia Guidi - <claudia.guidi.civ@mail.mil>  
+Nga Paluzsay - <nga.l.paluzsay.civ@mail.mil>  
 DTIC Helpdesk - <dtic.belvoir.ocio.list.508-accessibility@mail.mil>  
 ### Defense Technology Security Administration (DTSA)
 Matthew R. Sullivan - <matthew.r.sullivan22.civ@mail.mil>  
@@ -239,9 +237,9 @@ Christopher Julka - <christopher.a.julka@navy.mil>
   * **Naval History and Heritage Command (NHHC)** <br>Janee Price - <janee.r.price.civ@us.navy.mil>  
   * **Naval Information Warfare Systems Command** <br>Darlene Shaw – <darlene.shaw@navy.mil>  
   * **Naval Sea Systems Command (NAVSEA)**<br>Charlotte Reines – <charlotte.reines@navy.mil>  
-  * **Naval Supply Systems Command (NAVSUP)**<br>Ryan Celesnik - <ryan.s.celesnik.civ@us.navy.mil>  
-  * **Navy Reserve Forces Command** <br>Joel C. Stewart - <joel.c.stewart.civ@us.navy.mil>
-  * **Office of Naval Research (HQ)** <br>Curtis Pelzer - <curtis.pelzer.civ@us.navy.mil>
+  * **Naval Supply Systems Command (NAVSUP)**<br>Matt Myers - <matthew.d.myers1.civ@us.navy.mil>  
+  * **Navy Reserve Forces Command** <br>Joel C. Stewart - <joel.c.stewart.civ@us.navy.mil>  
+  * **Office of Naval Research (HQ)** <br>Curtis Pelzer - <curtis.pelzer.civ@us.navy.mil>  
   * **Naval Research Laboratory (NRL)** <br>Keith A. Rowher - <keith.a.rohwer.civ@us.navy.mil>   
   * **U.S. Pacific Fleet** <br>Sean Gano - <sean.k.gano2.civ@us.navy.mil>    
 
@@ -251,6 +249,8 @@ Christopher Julka - <christopher.a.julka@navy.mil>
 
 ### Pentagon Force Protection Agency (PFPA)
 Vince R. Tur-Rojas - <vicente.r.tur-rojas2.civ@mail.mil>  
+### Personnel Readiness Management Agency (PRMA)
+Donna Cowan - <donna.d.cowan2.civ@mail.mil>  
 ### United States Northern Command (USNORTHCOM)
 Lt. Col. Matthew J. McAlister - <matthew.j.mcalister.mil@mail.mil>  
 ### United States Southern Command (SOUTHCOM)
@@ -263,9 +263,12 @@ Lynor "Dee" Duncan - <lynor.duncan.civ@socom.mil>
 Kerri Marroquin - <kerri.l.marroquin.civ@mail.mil>  
 CIO Office Mailbox - <stratcom.offutt.j6.mbx.cio@mail.mil>  
 ### United States Transportation Command (USTRANSCOM)
+Shelley Gibbs - <shelley.d.gibbs.civ@mail.mil>  
 USTRANSCOM Section 508 CIO Mailbox - <transcom.scott.tcj6.mbx.cio-section-508@mail.mil>  
 ### Warfighting Acquisition University (WarU)
-Consuala Spencer - <consuala.spencer@waru.edu>
+Consuala Spencer - <consuala.spencer@waru.edu>  
+### War Media Activity (WMA)
+Taiysha Bowie - <taiysha.h.bowie.civ@mail.mil>  
 ### Washington Headquarters Service (WHS)
 Tapan	M. Suthar - <tapan.m.suthar.civ@mail.mil>  
 
@@ -274,14 +277,13 @@ Tapan	M. Suthar - <tapan.m.suthar.civ@mail.mil>
 
 ---
 ## <span id="usdoen" ></span>Department of Energy (DOE)
-Ilir Angjeli  
-Yohanna Freeman (Deputy)  
+Ilir Angjeli   
 DOE Helpdesk - <doesection508coordinator@hq.doe.gov>  
 
 ---
 ## <span id="usdohhs" ></span>Department of Health and Human Services (HHS)
 ### Agencywide
-Shannon Howard - <shannon.howard@hhs.gov>  
+Terry Bell - <terry.bell@hhs.gov>  
 HHS Helpdesk - <508helpdesk@hhs.gov>  
 ### Administration for Children and Families (ACF)
 Janean Chambers - <jchambers@acf.hhs.gov>
@@ -380,7 +382,6 @@ Elliot Hoang (Deputy) - <elliott.hoang@tsa.dhs.gov>
 Kenneth S. Moser - <kenneth.s.moser@uscis.dhs.gov>
 ### U.S. Coast Guard (USCG)
 Eleanor E. Thompson - <eleanor.e.thompson@uscg.mil>  
-Terry A. Bell - <terry.a.bell@uscg.mil>  
 ### U.S. Secret Service (USSS)
 Leonard Dorrian - <leonard.dorrian@usss.dhs.gov>
 
@@ -392,28 +393,32 @@ GiaVonni Hester - <giavonni.p.hester@hud.gov>
 ## <span id="usdoi" ></span>Department of the Interior (DOI)
 ### Agencywide
 Sid Sharma - <siddhartha_sharma@ios.doi.gov>  
+### Office of the Assistant Secretary for Indian Affairs (AS-IA)
+Christopher Allen - <christopherj.allen@bia.gov>  
 ### Bureau of Indian Affairs (BIA)
-George Morris - <george.morris@bia.gov>  
+Christopher Allen - <christopherj.allen@bia.gov>    
+### Bureau of Indian Education (BIE)
+Christopher Allen - <christopherj.allen@bia.gov>    
 ### Bureau of Land Management (BLM)
-Brianna Huerta - <bhuerta@blm.gov>  
+Sid Sharma - <siddhartha_sharma@ios.doi.gov>  
 ### Bureau of Ocean Energy Management (BOEM)
-Dr.	Peter	Joseph Campion - <peter.campion@bsee.gov>  
-### Bureau of Reclamation (BR)
+Sid Sharma - <siddhartha_sharma@ios.doi.gov>  
+### Bureau of Reclamation (BOR)
 Lori Pelech - <lpelech@usbr.gov>  
 ### Bureau of Safety and Environmental Enforcement (BSEE)
-Dr.	Peter	Joseph Campion - <peter.campion@bsee.gov>
+Sid Sharma - <siddhartha_sharma@ios.doi.gov>  
 ### Bureau of Trust Funds Administration (BTFA)
-Neal Herbert - <neal_herbert@btfa.gov>  
+Matt Williams - <mwilliams@btfa.gov>  
 ### National Park Service (NPS)
 Alex Lindeman - <alex_lindeman@nps.gov>
 ### Office of the Inspector General (OIG)
 Rashee Nelson - <rashee_nelson@doioig.gov>  
-### Office of the Solicitor (OS)
-Sid Sharma - <siddhartha_sharma@ios.doi.gov>  
+### Office of the Solicitor (SOL)
+Jason “Jay” Creek - <jason.creek@sol.doi.gov>  
 ### Office of Surface Mining Reclamation and Enforcement (OSMRE)
 Sid Sharma - <siddhartha_sharma@ios.doi.gov>  
 ### U.S. Fish and Wildlife Service (FWS)
-Keon Sheffield - <keon_sheffield@fws.gov>  
+Sid Sharma - <siddhartha_sharma@ios.doi.gov>  
 ### U.S. Geological Survey (USGS)
 Tracy Jolivette - <tjolivette@usgs.gov>  
 
@@ -543,9 +548,7 @@ Stephanie Chase - <stephanie.chase@dot.gov>
 Eliot Sutler (Deputy) - <eliot.sutler@dot.gov>  
 
 ---
-## <span id="usdott" ></span>Department of the Treasury (USDT)
-### Agencywide
-Nicolaos "Nick"	Totten - <nicolaos.totten@treasury.gov>  
+## <span id="usdott" ></span>Department of the Treasury (USDT)  
 ### Alcohol and Tobacco Tax and Trade Bureau (TTB)
 Cat Lambson – <catherine.lambson@ttb.gov>
 ### Bureau of Engraving and Printing
@@ -635,7 +638,7 @@ Shellby Padgett - <goldwaterao@goldwaterscholarship.gov>
 
 ---
 ### Bonneville Power Administration	(BPA)	
-Jenna	A. Ramos	- <jaramos@bpa.gov>  
+Jeanna	A. Ramos	- <jaramos@bpa.gov>  
 
 ---
 <span id="C" ></span>
@@ -743,7 +746,7 @@ Theodosia Villatoro-Sorto - <tvillatoro-sorto@fmshrc.gov>
 ---
 ### Federal Reserve Board of Governors (FRB)
 Melissa Lasbury - <melissa.p.lasbury@frb.gov>  
-Randal Duchesneau - <randall.duchesneau@frb.gov>  
+Randall Duchesneau - <randall.duchesneau@frb.gov>  
 
 ---
 ### Federal Retirement Thrift Investment Board (FRTIB)
