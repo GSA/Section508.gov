@@ -1,0 +1,1374 @@
+---
+layout: page
+sidenav: false
+type: report2026
+title: "Agency-Specific Summary Report"
+permalink: manage/section-508-assessment/2026/summary-reports-by-agency/
+description: The FY 2026 Governmentwide Section 508 Assessment, prepared by the General Services Administration, presents self-reported data by agencies and components, with no independent validation applied.
+topic: "Law"
+sub-topic: "Annual Assessment"
+audience:
+- "Section 508 Program Managers"
+- "Agency Heads"
+- "Members of the Public"
+- "Policy and Law Makers"
+- "Federal Employees"
+resource-type: "White Paper"
+format: "HTML"
+created: 2026-12-11
+updated: 
+exclude-changelog: true
+---
+<div class="grid-row fy26-report-toolbar margin-top-neg-3">
+<nav class="grid-col-fill usa-breadcrumb usa-breadcrumb--wrap padding-y-1" aria-label="Breadcrumbs">
+  <ol class="usa-breadcrumb__list">
+    <li class="usa-breadcrumb__list-item">
+      <a href="{{site.baseurl}}/manage/section-508-assessment/2026/message-from-gsa-administrator/" class="usa-breadcrumb__link"><span>FY 2026 Governmentwide Section 508 Assessment</span></a>
+    </li>
+    <li class="usa-breadcrumb__list-item">
+      <a href="{{site.baseurl}}/manage/section-508-assessment/2026/agency-summary-reports/" class="usa-breadcrumb__link"><span>Agency Summary Reports</span></a>
+    </li>
+    <li class="usa-breadcrumb__list-item">
+      <a href="javascript:history.back()" class="usa-breadcrumb__link"><span>Back</span></a>
+    </li>
+    <li class="usa-breadcrumb__list-item usa-current" aria-current="page">
+      <span>Agency-Specific Summary Report</span>
+    </li>
+  </ol>
+</nav>
+{% include fy26-motion-toggle.html %}
+</div>
+
+<div id="agency-banner" hidden class="grid-row padding-x-auto margin-top-neg-2 margin-bottom-0 margin-right-neg-1px">
+  <div class="agency-report-banner__seal tablet:grid-col-auto display-flex flex-align-center padding-x-2 margin-y-1">
+    <img id="agency-seal" height="100" alt="">
+  </div>
+  <div class="agency-report-banner__title tablet:grid-col-fill display-flex flex-align-center padding-x-2 margin-y-1">
+    <h2 id="agency-name" class="margin-y-0 text-primary-dark"></h2>
+  </div>
+</div>
+
+<div id="agency-report-picker" class="agency-report-picker margin-bottom-2 no-print" role="search" aria-label="Switch agency report" hidden>
+  <label class="usa-label margin-top-0" for="agency-report-picker-input">Switch agency or component</label>
+  <input id="agency-report-picker-input" class="usa-input float-none border-1px border-base-dark" type="search" autocomplete="off"
+    aria-controls="agency-report-picker-results" aria-describedby="agency-report-picker-help">
+  <p id="agency-report-picker-help" class="usa-sr-only">Type a name or acronym, or use Tab or Down Arrow to enter the results. Use the arrow keys to move through the results, Enter or Space to select, and Escape to close.</p>
+  <div id="agency-report-picker-results" class="agency-report-picker__dropdown" hidden>
+    <p id="agency-report-picker-empty" class="margin-0 padding-1" hidden>No agencies or components match your search.</p>
+    <ul class="agency-report-picker__options add-list-reset margin-0" aria-label="Matching agencies and components" role="list"></ul>
+  </div>
+  <p class="usa-sr-only" role="status"></p>
+</div>
+
+<p id="agency-report-status" role="status">Loading agency report…</p>
+<p id="agency-report-index-link" hidden><a href="{{site.baseurl}}/manage/section-508-assessment/2026/agency-summary-reports/">Agency Summary Reports</a></p>
+<div id="agency-data-not-submitted" hidden>
+  <div class="usa-alert usa-alert--info usa-alert--no-icon margin-y-4 padding-3" style="border-left-color:#005ea2;">
+    <h3>Did Not Submit</h3>
+    <p>No FY 2026 Section 508 Assessment submission was received from this agency.</p>
+  </div>
+</div>
+
+<div id="agency-data-submitted" hidden>
+<div class="grid-col-12 summary-box">
+  <ul class="usa-icon-list maxw-full">
+    <li class="usa-icon-list__item">
+      <div class="usa-icon-list__icon text-green">
+        <svg class="usa-icon" aria-hidden="true" role="img"><use href="{{site.baseurl}}/assets/img/sprite.svg#file_download"></use></svg>
+      </div>
+      <div class="usa-icon-list__content">
+        Download the data used to generate these summaries from the <a href="{{site.baseurl}}/manage/section-508-assessment/2025/assessment-data-downloads/">FY25</a> and <a href="{{site.baseurl}}/manage/section-508-assessment/2026/assessment-data-downloads/">FY26</a> assessment data and downloads.
+      </div>
+    </li>
+  </ul>
+</div>
+
+<div id="indices">
+  <section class="usa-section padding-bottom-3" style="margin-top:-1rem;" aria-label="Accessibility indices">
+    <div class="grid-row indices-layout">
+      <div class="mobile:grid-col-12 tablet:grid-col-3 padding-1 indices-conformance">
+        <div class="index-heading">Accessibility Conformance Index (c-index)</div>
+        <article class="index-card margin-top-1">
+          <div class="index-card__status"></div>
+          <div class="index-card__body text-center">
+            <h3>Accessibility Conformance</h3>
+            <p class="index-card__score"></p>
+            <div class="five-part-progress" role="progressbar" aria-label="Accessibility Conformance score" aria-valuemin="0" aria-valuemax="5">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+          </div>
+        </article>
+      </div>
+      <div class="mobile:grid-col-12 tablet:grid-col-9 padding-1 indices-implementation">
+        <div class="index-heading">Accessibility Implementation Index (i-index)<span id="implementation-mean"></span></div>
+        <div class="grid-row margin-top-1 indices-implementation-cards">
+          <div class="mobile:grid-col-12 tablet:grid-col-4 padding-right-1 indices-implementation-card">
+            <article class="index-card">
+              <div class="index-card__status"></div>
+              <div class="index-card__body text-center">
+                <h3>Policy Integration</h3>
+                <p class="index-card__score"></p>
+                <div class="five-part-progress" role="progressbar" aria-label="Policy Integration score" aria-valuemin="0" aria-valuemax="5">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="mobile:grid-col-12 tablet:grid-col-4 padding-x-05 padding-top-1 tablet:padding-top-0 indices-implementation-card">
+            <article class="index-card">
+              <div class="index-card__status"></div>
+              <div class="index-card__body text-center">
+                <h3>Acquisition and Procurement</h3>
+                <p class="index-card__score"></p>
+                <div class="five-part-progress" role="progressbar" aria-label="Acquisition and Procurement score" aria-valuemin="0" aria-valuemax="5">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="mobile:grid-col-12 tablet:grid-col-4 padding-left-1 padding-top-1 tablet:padding-top-0 indices-implementation-card">
+            <article class="index-card">
+              <div class="index-card__status"></div>
+              <div class="index-card__body text-center">
+                <h3>Testing and Remediation</h3>
+                <p class="index-card__score"></p>
+                <div class="five-part-progress" role="progressbar" aria-label="Testing and Remediation score" aria-valuemin="0" aria-valuemax="5">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- BEGIN DATA SUBMITTED -->
+<div id="agency-outcomes">
+  <div class="grid-row grid-gap margin-bottom-3">
+    <!-- BEGIN LEFT -->
+    <div class="grid-col-12 tablet:grid-col-5">
+      <!-- begin inside left box -->
+      <div class="display-flex" style="min-height: 350px;">
+        <div id="spotlight" class="border-left-1 padding-2 margin-bottom-2 flex-1" style="background-color: #f8eff1; border-color: #7A0405;">
+          <!-- GRID -->
+          <div class="text-center">
+            <h4 id="accessibility-outcomes" class="margin-y-0">Accessibility Outcomes</h4>
+            <span id="outcomes-legend" class="text-serif-detail" hidden></span>
+          </div>
+          <div class="tablet:grid-col" style="margin: auto; max-width: 100%; text-align: center; padding: 10px 0px">
+            <div class="margin-top-1">
+              <div id="outcomes-chart"></div>
+            </div>
+            <!-- OUTCOMES -->
+            <div class="margin-top-3">
+              <ul class="usa-icon-list width-full">
+                <li class="usa-icon-list__item">
+                  <div class="usa-icon-list__icon text-blue"><svg class="usa-icon" aria-hidden="true" focusable="false" role="img"><use href="{{site.baseurl}}/assets/img/sprite.svg#verified"></use></svg></div>
+                  <div class="usa-icon-list__content"><strong>Accessibility Implementation:</strong> <span id="outcome-implementation"></span></div>
+                </li>
+                <li class="usa-icon-list__item">
+                  <div class="usa-icon-list__icon text-blue"><svg class="usa-icon" aria-hidden="true" focusable="false" role="img"><use href="{{site.baseurl}}/assets/img/sprite.svg#verified"></use></svg></div>
+                  <div class="usa-icon-list__content"><strong>Accessibility Conformance:</strong> <span id="outcome-conformance"></span></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- end inside bvox -->
+    </div>
+    <!-- END LEFT -->
+    <!-- BEGIN RIGHT -->
+    <div class="grid-col-12 tablet:grid-col-7">
+      <!-- inside right box -->
+      <div class="grid-col-12 margin-bottom-2">
+        <ul class="usa-icon-list width-full">
+          <li id="agency-program-type-container" class="usa-icon-list__item">
+            <div class="usa-icon-list__icon fy26-red-dark-text"><svg class="usa-icon" aria-hidden="true" focusable="false" role="img"><use href="{{site.baseurl}}/assets/img/sprite.svg#star"></use></svg></div>
+            <div class="usa-icon-list__content"><strong>Year-over-Year Trend*:</strong>
+              <ul>
+                <li>Conformance Index: <span id="conformance-trend"></span></li>
+                <li>Implementation Index: <span id="implementation-trend"></span></li>
+              </ul>
+            </div>
+          </li>
+          <li class="usa-icon-list__item">
+            <div class="usa-icon-list__icon fy26-red-dark-text"><svg class="usa-icon" aria-hidden="true" focusable="false" role="img"><use href="{{site.baseurl}}/assets/img/sprite.svg#star"></use></svg></div>
+            <div class="usa-icon-list__content"><strong>Recommended Priority:</strong> <span id="recommended-priority"></span></div>
+          </li>
+        </ul>
+          <h3 id="key-findings-heading" class="font-sans-sm">Key Findings</h3>
+          <ul id="key-findings" class="usa-icon-list">
+            <li class="usa-icon-list__item">
+              <div class="usa-icon-list__icon text-green" aria-hidden="true">
+                <svg class="usa-icon" role="img">
+                  <use href="{{site.baseurl}}/assets/img/sprite.svg#verified"></use>
+                </svg>
+              </div>
+              <div class="usa-icon-list__content">
+
+              </div>
+            </li>
+            <li class="usa-icon-list__item">
+              <div class="usa-icon-list__icon text-green" aria-hidden="true">
+                <svg class="usa-icon" role="img"><use href="{{site.baseurl}}/assets/img/sprite.svg#verified"></use></svg>
+              </div>
+              <div class="usa-icon-list__content">
+
+              </div>
+            </li>
+            <li class="usa-icon-list__item">
+              <div class="usa-icon-list__icon text-green" aria-hidden="true">
+                <svg class="usa-icon" role="img">
+                  <use href="{{site.baseurl}}/assets/img/sprite.svg#verified"></use>
+                </svg>
+              </div>
+              <div class="usa-icon-list__content">
+
+              </div>
+            </li>
+          </ul>
+          <p class="text-base text-serif-detail margin-top-2">* YOY trend is categorized using a ±0.25 threshold.</p>
+      </div>
+      <!-- end inside box -->
+    </div>
+  </div>
+  <!-- END RIGHT -->
+</div>
+
+<section id="activity-distribution" hidden>
+<h3>Distribution of Section 508-Related Activities</h3>
+How each core Section 508 activity is governed across the department's components.
+
+<ul id="activity-distribution-cards" class="usa-card-group margin-x-0 margin-bottom-3">
+  <li id="activity-acquisition" class="usa-card margin-bottom-0" data-activity="acquisition">
+    <div class="usa-card__container margin-x-0 radius-lg">
+      <div class="usa-card__header padding-x-2 padding-top-2 padding-bottom-1">
+        <h3 class="usa-card__heading" style="font-size: 1.1rem;">Acquisition</h3>
+        <span class="usa-tag assessment-pill assessment-pill--activity"></span>
+      </div>
+      <div class="usa-card__body padding-x-2 padding-top-0 padding-bottom-2 text-base-dark" style="font-size: 0.875rem;">
+      </div>
+    </div>
+  </li>
+  <li id="activity-training" class="usa-card margin-bottom-0" data-activity="training">
+    <div class="usa-card__container margin-x-0 radius-lg">
+      <div class="usa-card__header padding-x-2 padding-top-2 padding-bottom-1">
+        <h3 class="usa-card__heading" style="font-size: 1.1rem;">Training</h3>
+        <span class="usa-tag assessment-pill assessment-pill--activity"></span>
+      </div>
+      <div class="usa-card__body padding-x-2 padding-top-0 padding-bottom-2 text-base-dark" style="font-size: 0.875rem;">
+      </div>
+    </div>
+  </li>
+  <li id="activity-testing" class="usa-card margin-bottom-0" data-activity="testing">
+    <div class="usa-card__container margin-x-0 radius-lg">
+      <div class="usa-card__header padding-x-2 padding-top-2 padding-bottom-1">
+        <h3 class="usa-card__heading" style="font-size: 1.1rem;">Testing</h3>
+        <span class="usa-tag assessment-pill assessment-pill--activity"></span>
+      </div>
+      <div class="usa-card__body padding-x-2 padding-top-0 padding-bottom-2 text-base-dark" style="font-size: 0.875rem;">
+      </div>
+    </div>
+  </li>
+  <li id="activity-remediation" class="usa-card margin-bottom-0" data-activity="remediation">
+    <div class="usa-card__container margin-x-0 radius-lg">
+      <div class="usa-card__header padding-x-2 padding-top-2 padding-bottom-1">
+        <h3 class="usa-card__heading" style="font-size: 1.1rem;">Remediation</h3>
+        <span class="usa-tag assessment-pill assessment-pill--activity"></span>
+      </div>
+      <div class="usa-card__body padding-x-2 padding-top-0 padding-bottom-2 text-base-dark" style="font-size: 0.875rem;">
+      </div>
+    </div>
+  </li>
+  <li id="activity-complaints" class="usa-card margin-bottom-0" data-activity="complaints">
+    <div class="usa-card__container margin-x-0 radius-lg">
+      <div class="usa-card__header padding-x-2 padding-top-2 padding-bottom-1">
+        <h3 class="usa-card__heading" style="font-size: 1.1rem;">Complaints</h3>
+        <span class="usa-tag assessment-pill assessment-pill--activity"></span>
+      </div>
+      <div class="usa-card__body padding-x-2 padding-top-0 padding-bottom-2 text-base-dark" style="font-size: 0.875rem;">
+      </div>
+    </div>
+  </li>
+</ul>
+
+</section>
+
+<h3>Federal Accessibility Focus Area</h3>
+<div class="usa-table-container--scrollable" tabindex="0" role="region" aria-labelledby="table-1-caption" style="max-height: none; overflow-y: hidden;">
+  <table id="table-1" class="usa-table usa-table--borderless usa-table--striped agency-focus-area-table">
+    <caption id="table-1-caption">Table 1: Federal Accessibility Focus Area</caption>
+    <colgroup>
+      <col style="width: 9rem;">
+      <col style="width: 8rem;">
+      <col style="width: 8rem;">
+      <col style="width: 10rem;">
+      <col style="width: 10rem;">
+      <col>
+    </colgroup>
+    <thead>
+      <tr>
+        <th scope="col" class="center">Focus Area</th>
+        <th scope="col" class="center">Agency Level of Performance</th>
+        <th scope="col" class="center">YOY Trend</th>
+        <th scope="col" class="center"># of Components Performing Above Agency</th>
+        <th scope="col" class="center"># of Components Performing Below Agency</th>
+        <th scope="col" class="">Recommended Next Step</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Policy Integration</th>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class=""></td>
+      </tr>
+      <tr>
+        <th scope="row">Acquisition and Procurement</th>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class=""></td>
+      </tr>
+      <tr>
+        <th scope="row">Testing and Remediation</th>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class=""></td>
+      </tr>
+      <tr>
+        <th scope="row">Accessibility Conformance</th>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class=""></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Accessibility Conformance, Testing, and Remediation</h3>
+<h4>Agency-wide Tested ICT</h4>
+The data below represents the agency's estimated total ICT tested for Section 508 conformance over the past year. This is an agency estimate only—it should not be considered representative sample testing. Because the specific ICT selected for evaluation can change annually, variations in reported conformance may stem from shifts in testing scope instead of actual increase in accessibility.
+
+<div class="usa-table-container--scrollable" tabindex="0" role="region" aria-labelledby="table-2-caption" style="max-height: none; overflow-y: hidden;">
+  <table id="table-2" class="usa-table usa-table--borderless usa-table--striped width-full">
+    <caption id="table-2-caption">Table 2: ICT testing and Section 508 conformance</caption>
+    <thead>
+      <tr>
+        <th scope="col">ICT Type</th>
+        <th scope="col" class="center">Tracks Testing?</th>
+        <th scope="col" class="center">Total Owned or Operated (Estimated)</th>
+        <th scope="col" class="center">Total Tested for Section 508 in the Past Year (Estimated)</th>
+        <th scope="col" class="center">Total % Tested That Conforms</th>
+        <th scope="col" class="center">% That Has No Critical Defects</th>
+        <th scope="col" class="center">YOY Trend*</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Hardware</th>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+      </tr>
+      <tr>
+        <th scope="row">Software</th>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+      </tr>
+      <tr>
+        <th scope="row">Public-Facing Electronic Documents</th>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+      </tr>
+      <tr>
+        <th scope="row">Public-Facing Web Pages</th>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+      </tr>
+      <tr>
+        <th scope="row">Internal Web Pages</th>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+        <td class="center"></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p class="text-serif-detail">*YOY trend was categorized using a ±0.25 threshold. Because these calculations depend entirely on the overall proportion of conforming ICT, changes in reported conformance levels may reflect changes in the scope of testing rather than true gains in overall accessibility.</p>
+
+<h3>Top Viewed Agency-wide ICT</h3>
+The YOY trend is categorized using a ±0.25 threshold. Because these calculations depend entirely on the overall proportion of conforming ICT, changes in reported conformance levels may reflect changes in the scope of testing rather than true gains in overall accessibility.
+
+<div id="top-viewed-content" class="radius-lg border-1px overflow-hidden" style="border-color: #7A0405;">
+  <section class="top-viewed-report padding-2" aria-labelledby="top-viewed-content-heading" style="background-color: #f5f9fc;">
+    <h3 id="top-viewed-content-heading">Conformance of Top-Viewed Content (FY26)</h3>
+    <p class="margin-top-0">Sorted from lowest to highest conformance.</p>
+    <div class="top-viewed-report__list">
+    </div>
+  </section>
+</div>
+
+<p class="text-serif-detail">*YOY trend was categorized using a ±0.25 threshold. Because these calculations depend entirely on the overall proportion of conforming ICT, changes in reported conformance levels may reflect changes in the scope of testing rather than true gains in overall accessibility.</p>
+
+<h3>Testing and Remediation Practices</h3>
+Trend is categorized as any increase or decrease in frequency of performance in the activity across all ICT types; no significance threshold was used to determine outcomes.
+
+<div id="practices-by-ict-type">
+  <div class="practices-heatmap">
+    <div class="usa-table-container--scrollable" tabindex="0" role="region" aria-labelledby="table-3-caption" style="max-height: none; overflow-y: hidden;">
+      <table id="table-3" class="usa-table usa-table--borderless width-full">
+        <caption id="table-3-caption">Table 3: Practices by ICT type</caption>
+        <thead>
+          <tr>
+            <th scope="col">Activity</th>
+            <th scope="col">Hardware</th>
+            <th scope="col">Software</th>
+            <th scope="col">Public Docs</th>
+            <th scope="col">Public Web</th>
+            <th scope="col">Internal Web</th>
+            <th scope="col">YOY Trend</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Usability testing with people with disabilities before release</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th scope="row">Uses a standardized 508 conformance test process</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th scope="row">Uses a risk-based framework to prioritize remediation</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th scope="row">Requires specific timelines for defect remediation</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th scope="row">How often defects remediated within timelines</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th scope="row">How often manual 508 testing performed before release</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <th scope="row">How often automated 508 testing performed before release</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="border-1px radius-lg bg-gray-5 padding-3 margin-y-5">
+  <h3>Agency Section 508 Program Data</h3>
+  <div id="table-4-caption" class="table-caption"><strong>Table 4: Agency Section 508 Program Profile</strong></div>
+  <div class="usa-table-container--scrollable border-1px radius-lg" tabindex="0" role="region" aria-labelledby="table-4-caption" style="max-height: none; overflow-y: hidden;">
+    <table id="table-4" class="usa-table usa-table--borderless usa-table--striped width-full">
+      <thead>
+        <tr>
+          <th scope="col">Section 508 program characteristic</th>
+          <th scope="col" class="text-center">FY26</th>
+          <th scope="col" class="text-center">FY25 comparison</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Type of Section 508 program</th>
+          <td class="text-center"></td>
+          <td class="text-center"></td>
+        </tr>
+        <tr>
+          <th scope="row">Located in the CIO Office</th>
+          <td class="text-center"></td>
+          <td class="text-center"></td>
+        </tr>
+        <tr>
+          <th scope="row">Agency Section 508 budget<br><span class="text-serif-detail text-normal">FY25 actual for FY26, FY24 actual for FY25</span></th>
+          <td class="text-center"></td>
+          <td class="text-center"></td>
+        </tr>
+        <tr>
+          <th scope="row">Total FTEs for agency</th>
+          <td class="text-center"></td>
+          <td class="text-center"></td>
+        </tr>
+        <tr>
+          <th scope="row">Federal FTEs</th>
+          <td class="text-center"></td>
+          <td class="text-center"></td>
+        </tr>
+        <tr>
+          <th scope="row">Contractor FTEs</th>
+          <td class="text-center"></td>
+          <td class="text-center"></td>
+        </tr>
+        <tr>
+          <th scope="row">Average hours per week spent by Section 508 PM</th>
+          <td class="text-center"></td>
+          <td class="text-center"></td>
+        </tr>
+        <tr>
+          <th scope="row">Agency-wide mandatory Section 508 training</th>
+          <td class="text-center"></td>
+          <td class="text-center"></td>
+        </tr>
+        <tr>
+          <th scope="row">Agency-wide Section 508 or ICT accessibility policy</th>
+          <td class="text-center"></td>
+          <td class="text-center"></td>
+        </tr>
+        <tr>
+          <th scope="row">Process to consult with PWD on digital services</th>
+          <td class="text-center"></td>
+          <td class="text-center"></td>
+        </tr>
+        <tr>
+          <th scope="row">Uses a GRC tool to manage accessibility compliance and risks</th>
+          <td class="text-center"></td>
+          <td class="text-center"></td>
+        </tr>
+        <tr>
+          <th scope="row">Section 508-related complaints in past 365 days</th>
+          <td class="text-center"></td>
+          <td class="text-center"></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<h3>Policy Integration In Key Business Functions</h3>
+<div id="policy-integration-assessment" class="policy-integration-assessment padding-3" data-has-fy25-data="true" style="background-color: #f5f9fc;">
+  <div class="grid-row grid-gap">
+    <div class="mobile:grid-col-12 tablet:grid-col-4 display-flex policy-integration-summary-column">
+      <section id="policy-integration-assessment-summary" class="usa-card policy-integration-panel width-full margin-bottom-0" aria-labelledby="policy-integration-summary-heading">
+        <div class="usa-card__container width-full height-full margin-0">
+          <div class="usa-card__header">
+            <h3 id="policy-integration-summary-heading" class="usa-card__heading">YoY Summary</h3>
+            <p class="font-serif-xs margin-top-1 margin-bottom-0">Number Key Business Functions by YoY trend:</p>
+          </div>
+          <div class="usa-card__body display-flex" style="flex: 1 1 auto;">
+            <ul class="add-list-reset policy-integration-summary margin-0 display-flex width-full flex-column">
+              <li class="policy-integration-summary__item display-flex flex-column flex-align-center flex-justify-center padding-2 text-center">
+                <div class="policy-integration-summary__metric text-bold"><span class="policy-integration-summary__count"></span></div>
+                <p class="font-serif-md policy-integration-summary__label margin-top-1">Improving</p>
+              </li>
+              <li class="policy-integration-summary__item margin-top-2 tablet:margin-top-6 display-flex flex-column flex-align-center flex-justify-center padding-2 text-center">
+                <div class="policy-integration-summary__metric text-bold"><span class="policy-integration-summary__count"></span></div>
+                <p class="font-serif-md policy-integration-summary__label margin-top-1">No significant change</p>
+              </li>
+              <li class="policy-integration-summary__item margin-top-2 tablet:margin-top-6 display-flex flex-column flex-align-center flex-justify-center padding-2 text-center">
+                <div class="policy-integration-summary__metric text-bold"><span class="policy-integration-summary__count"></span></div>
+                <p class="font-serif-md policy-integration-summary__label margin-top-1">Regressing</p>
+              </li>
+            </ul>
+          </div>
+          <p class="text-base text-serif-detail text-center">*YOY trend was categorized as any increase or decrease in performance.</p>
+        </div>
+      </section>
+    </div>
+    <div class="mobile:grid-col-12 tablet:grid-col-8 display-flex policy-integration-details-column">
+      <section id="policy-integration-assessment-details" class="usa-card policy-integration-panel width-full margin-bottom-0" aria-labelledby="policy-integration-details-heading">
+        <div class="usa-card__container width-full height-full margin-0">
+          <div class="usa-card__header">
+            <h3 id="policy-integration-details-heading" class="usa-card__heading">YoY Details</h3>
+          </div>
+          <div class="usa-card__body">
+            <ul class="usa-collection policy-integration-details">
+              <li class="usa-collection__item policy-integration-details__item">
+                <div class="policy-integration-details__content display-flex flex-align-center">
+                  <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#local_offer"></use></svg>
+                  <div>
+                    <h4 class="usa-collection__heading">Acquisition and Procurement</h4>
+                    <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                  </div>
+                </div>
+                <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+              </li>
+              <li class="usa-collection__item policy-integration-details__item">
+                <div class="policy-integration-details__content display-flex flex-align-center">
+                  <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#account_box"></use></svg>
+                  <div>
+                    <h4 class="usa-collection__heading">Administrative Services</h4>
+                    <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                  </div>
+                </div>
+                <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+              </li>
+              <li class="usa-collection__item policy-integration-details__item">
+                <div class="policy-integration-details__content display-flex flex-align-center">
+                  <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#attach_money"></use></svg>
+                  <div>
+                    <h4 class="usa-collection__heading">Budget and Finance</h4>
+                    <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                  </div>
+                </div>
+                <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+              </li>
+              <li class="usa-collection__item policy-integration-details__item">
+                <div class="policy-integration-details__content display-flex flex-align-center">
+                  <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#campaign"></use></svg>
+                  <div>
+                    <h4 class="usa-collection__heading">Communications</h4>
+                    <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                  </div>
+                </div>
+                <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+              </li>
+              <li class="usa-collection__item policy-integration-details__item">
+                <div class="policy-integration-details__content display-flex flex-align-center">
+                  <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#hospital"></use></svg>
+                  <div>
+                    <h4 class="usa-collection__heading">Emergency Response</h4>
+                    <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                  </div>
+                </div>
+                <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+              </li>
+              <li class="usa-collection__item policy-integration-details__item">
+                <div class="policy-integration-details__content display-flex flex-align-center">
+                  <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#people"></use></svg>
+                  <div>
+                    <h4 class="usa-collection__heading">Human Resources Management</h4>
+                    <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                  </div>
+                </div>
+                <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+              </li>
+              <li class="usa-collection__item policy-integration-details__item">
+                <div class="policy-integration-details__content display-flex flex-align-center">
+                  <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#cloud"></use></svg>
+                  <div>
+                    <h4 class="usa-collection__heading">Information Technology Services</h4>
+                    <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                  </div>
+                </div>
+                <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+              </li>
+              <li class="usa-collection__item policy-integration-details__item">
+                <div class="policy-integration-details__content display-flex flex-align-center">
+                  <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#account_balance"></use></svg>
+                  <div>
+                    <h4 class="usa-collection__heading">Legal</h4>
+                    <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                  </div>
+                </div>
+                <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+              </li>
+              <li class="usa-collection__item policy-integration-details__item">
+                <div class="policy-integration-details__content display-flex flex-align-center">
+                  <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#home"></use></svg>
+                  <div>
+                    <h4 class="usa-collection__heading">Real Property Management</h4>
+                    <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                  </div>
+                </div>
+                <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<h3>Acquisition and Procurement</h3>
+Trend is categorized as any increase or decrease in frequency of activity.
+
+<section id="acquisition-procurement" class="acquisition-scorecard margin-top-4" aria-labelledby="acquisition-procurement-heading">
+  <h3 id="acquisition-procurement-heading" class="usa-sr-only">Acquisition and procurement frequency by activity</h3>
+  <div class="acquisition-scorecard__scale grid-row display-none text-base-dark desktop:display-flex" aria-hidden="true" style="font-size: 0.85rem;">
+    <div class="desktop:grid-col-1"></div>
+    <div class="desktop:grid-col-9 acquisition-scorecard__scale-labels text-center">
+      <span>Never</span>
+      <span>Rarely</span>
+      <span>Sometimes</span>
+      <span>Often</span>
+      <span>Almost Always</span>
+    </div>
+    <div class="desktop:grid-col-2"></div>
+  </div>
+  <ul class="add-list-reset margin-0">
+    <li class="acquisition-scorecard__item grid-row flex-align-center padding-y-105 padding-x-0">
+      <div class="desktop:grid-col-1 acquisition-scorecard__icon-column margin-bottom-2 desktop:margin-bottom-0">
+        <span class="acquisition-scorecard__icon fy26-red-dark-text display-block" style="--acquisition-icon: url('{{site.baseurl}}/assets/images/thumbnails/icon-market-research-white.png');" aria-hidden="true"></span>
+      </div>
+      <div class="desktop:grid-col-9 acquisition-scorecard__activity">
+        <h4 class="margin-0">Market research</h4>
+        <p class="margin-y-05">Section 508 compliance considered in market research</p>
+        <div class="acquisition-scorecard__meter" role="img">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p class="acquisition-scorecard__frequency text-bold margin-top-1 margin-bottom-0 text-ink"></p>
+      </div>
+      <div class="desktop:grid-col-2 acquisition-scorecard__trend padding-top-2 desktop:padding-left-3 desktop:padding-top-0"></div>
+    </li>
+    <li class="acquisition-scorecard__item grid-row flex-align-center padding-y-105 padding-x-0">
+      <div class="desktop:grid-col-1 acquisition-scorecard__icon-column margin-bottom-2 desktop:margin-bottom-0">
+        <span class="acquisition-scorecard__icon fy26-red-dark-text display-block" style="--acquisition-icon: url('{{site.baseurl}}/assets/images/thumbnails/icon-requirements-white.png');" aria-hidden="true"></span>
+      </div>
+      <div class="desktop:grid-col-9 acquisition-scorecard__activity">
+        <h4 class="margin-0">Solicitations</h4>
+        <p class="margin-y-05">All applicable ICT accessibility requirements included in solicitations</p>
+        <div class="acquisition-scorecard__meter" role="img">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p class="acquisition-scorecard__frequency text-bold margin-top-1 margin-bottom-0 text-ink"></p>
+      </div>
+      <div class="desktop:grid-col-2 acquisition-scorecard__trend padding-top-2 desktop:padding-left-3 desktop:padding-top-0"></div>
+    </li>
+    <li class="acquisition-scorecard__item grid-row flex-align-center padding-y-105 padding-x-0">
+      <div class="desktop:grid-col-1 acquisition-scorecard__icon-column margin-bottom-2 desktop:margin-bottom-0">
+        <span class="acquisition-scorecard__icon fy26-red-dark-text display-block" style="--acquisition-icon: url('{{site.baseurl}}/assets/images/thumbnails/icon-technical-evaluation-white.png');" aria-hidden="true"></span>
+      </div>
+      <div class="desktop:grid-col-9 acquisition-scorecard__activity">
+        <h4 class="margin-0">Technical evaluation</h4>
+        <p class="margin-y-05">Section 508 compliance considered when evaluating ICT proposals</p>
+        <div class="acquisition-scorecard__meter" role="img">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p class="acquisition-scorecard__frequency text-bold margin-top-1 margin-bottom-0 text-ink"></p>
+      </div>
+      <div class="desktop:grid-col-2 acquisition-scorecard__trend padding-top-2 desktop:padding-left-3 desktop:padding-top-0"></div>
+    </li>
+    <li class="acquisition-scorecard__item grid-row flex-align-center padding-y-105 padding-x-0">
+      <div class="desktop:grid-col-1 acquisition-scorecard__icon-column margin-bottom-2 desktop:margin-bottom-0">
+        <span class="acquisition-scorecard__icon fy26-red-dark-text display-block" style="--acquisition-icon: url('{{site.baseurl}}/assets/images/thumbnails/icon-vendor-clause-white.png');" aria-hidden="true"></span>
+      </div>
+      <div class="desktop:grid-col-9 acquisition-scorecard__activity">
+        <h4 class="margin-0">Contract clauses</h4>
+        <p class="margin-y-05">Compliance and performance clauses hold vendors accountable</p>
+        <div class="acquisition-scorecard__meter" role="img">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p class="acquisition-scorecard__frequency text-bold margin-top-1 margin-bottom-0 text-ink"></p>
+      </div>
+      <div class="desktop:grid-col-2 acquisition-scorecard__trend padding-top-2 desktop:padding-left-3 desktop:padding-top-0"></div>
+    </li>
+    <li class="acquisition-scorecard__item grid-row flex-align-center padding-y-105 padding-x-0">
+      <div class="desktop:grid-col-1 acquisition-scorecard__icon-column margin-bottom-2 desktop:margin-bottom-0">
+        <span class="acquisition-scorecard__icon fy26-red-dark-text display-block" style="--acquisition-icon: url('{{site.baseurl}}/assets/images/thumbnails/icon-warning-white.png');" aria-hidden="true"></span>
+      </div>
+      <div class="desktop:grid-col-9 acquisition-scorecard__activity">
+        <h4 class="margin-0">Escalation</h4>
+        <p class="margin-y-05">Nonconformance issues escalated to vendors when defects are found</p>
+        <div class="acquisition-scorecard__meter" role="img">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p class="acquisition-scorecard__frequency text-bold margin-top-1 margin-bottom-0 text-ink"></p>
+      </div>
+      <div class="desktop:grid-col-2 acquisition-scorecard__trend padding-top-2 desktop:padding-left-3 desktop:padding-top-0"></div>
+    </li>
+    <li class="acquisition-scorecard__item grid-row flex-align-center padding-y-105 padding-x-0">
+      <div class="desktop:grid-col-1 acquisition-scorecard__icon-column margin-bottom-2 desktop:margin-bottom-0">
+        <span class="acquisition-scorecard__icon fy26-red-dark-text display-block" style="--acquisition-icon: url('{{site.baseurl}}/assets/images/thumbnails/icon-verify-white.png');" aria-hidden="true"></span>
+      </div>
+      <div class="desktop:grid-col-9 acquisition-scorecard__activity">
+        <h4 class="margin-0">Deliverable verification</h4>
+        <p class="margin-y-05">ICT deliverables verified for Section 508 conformance</p>
+        <div class="acquisition-scorecard__meter" role="img">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p class="acquisition-scorecard__frequency text-bold margin-top-1 margin-bottom-0 text-ink"></p>
+      </div>
+      <div class="desktop:grid-col-2 acquisition-scorecard__trend padding-top-2 desktop:padding-left-3 desktop:padding-top-0"></div>
+    </li>
+  </ul>
+</section>
+
+<section id="component-summary" hidden>
+<h3>Summary of Component Outcomes</h3>
+The parent agency and components should use this data to assess accessibility implementation at both the department and component levels, compare performance across key focus areas, and identify gaps between policy and execution.
+
+<ul id="component-insights"></ul>
+
+<style>
+  #agency-data-submitted [hidden] { display: none !important; }
+
+  :is(#table-5, #table-6, [data-component-acquisition], [data-component-practices]) thead th[data-sortable][aria-sort] {
+    background-color: #E1F3F9;
+  }
+
+  :is(#table-5, #table-6, [data-component-acquisition], [data-component-practices]) tbody [data-sort-active] {
+    background-color: #fff;
+  }
+
+  :is(#table-6, [data-component-acquisition], [data-component-practices]) tbody tr:nth-child(odd) [data-sort-active] {
+    background-color: #f0f0f0;
+  }
+</style>
+
+<h4>Component vs Department Performance</h4>
+<div id="table-5-caption" class="table-caption"><strong>Table 5: Component performance compared to department</strong></div>
+<div id="cvsd" class="usa-table-container--scrollable border-1px radius-lg" tabindex="0" role="region" aria-labelledby="table-5-caption" style="max-height: none; overflow-y: hidden;">
+  <table id="table-5" class="usa-table usa-table--borderless width-full margin-1">
+    <caption class="usa-sr-only">Component performance compared to department</caption>
+    <colgroup>
+      <col style="width: 12rem;">
+      <col style="">
+      <col style="">
+      <col style="">
+    </colgroup>
+    <thead>
+      <tr class="bg-primary-lighter">
+        <th data-sortable scope="col" role="columnheader">Component</th>
+        <th data-sortable scope="col" role="columnheader" class="center">Policy integration performance compared to department</th>
+        <th data-sortable scope="col" role="columnheader" class="center">Acquisition and procurement performance compared to department</th>
+        <th data-sortable scope="col" role="columnheader" class="center">Testing and remediation performance compared to department</th>
+      </tr>
+      <tr id="dept-ref">
+        <th class="text-serif-detail text-lg text-bold text-left" scope="row" style="background-color: #f5f9fc;">Departmentwide</th>
+        <td class="center text-serif-detail text-bold" style="background-color: #f5f9fc;"></td>
+        <td class="center text-serif-detail text-bold" style="background-color: #f5f9fc;"></td>
+        <td class="center text-serif-detail text-bold" style="background-color: #f5f9fc;"></td>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <div class="usa-sr-only usa-table__announcement-region" aria-live="polite"></div>
+</div>
+
+<h4>By the Numbers</h4>
+<div class="usa-table-container--scrollable" tabindex="0" role="region" aria-labelledby="table-6-caption" style="max-height: none; overflow-y: hidden;">
+  <table id="table-6" class="usa-table usa-table--borderless usa-table--striped width-full">
+    <caption id="table-6-caption">Table 6: Component Section 508 Program Profile</caption>
+    <colgroup>
+      <col style="width: 12rem;">
+      <col style="">
+      <col style="">
+      <col style="">
+      <col style="">
+    </colgroup>
+    <thead>
+      <tr>
+        <th data-sortable scope="col" role="columnheader">Component</th>
+        <th data-sortable scope="col" role="columnheader" class="center">Has a Section 508 program</th>
+        <th data-sortable scope="col" role="columnheader" class="center">FY26 Section 508 budget<br><span class="text-serif-detail text-normal">FY25 actual</span></th>
+        <th data-sortable scope="col" role="columnheader" class="center">Average PM hours per week</th>
+        <th data-sortable scope="col" role="columnheader" class="center">Total FTEs</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <div class="usa-sr-only usa-table__announcement-region" aria-live="polite"></div>
+</div>
+
+</section>
+
+<section id="component-details" hidden>
+<!-- COMPONENT DATA -->
+<div id="component-data" class="page-break-before padding-1 margin-top-6 border-top-05 border-x-05 border-base-lightest radius-top-lg" style="background-color: #f5f9fc;">
+  <h3 class="font-sans-xl margin-y-0">Component Data</h3>
+  <p>The accordions include components with FY 2026 assessment data and components whose Section 508 activities are centralized at the parent agency.</p>
+  <div class="margin-bottom-0">
+    <button id="expand-all" class="usa-button margin-bottom-1" data-target="accordion-group-a" data-action="expand">Expand All</button>
+    <button id="collapse-all" class="usa-button" data-target="accordion-group-a" data-action="collapse">Collapse All</button>
+  </div>
+</div>
+
+<div id="accordion-group-a" class="usa-accordion usa-accordion--multiselectable usa-accordion--bordered" data-allow-multiple>
+</div>
+</section>
+</div>
+
+<template id="top-viewed-item-template">
+      <div class="grid-row grid-gap top-viewed-report__item flex-align-center padding-y-105 padding-x-0">
+        <div class="mobile:grid-col-12 tablet:grid-col-3">
+          <p class="top-viewed-report__label text-bold margin-0"></p>
+        </div>
+        <div class="mobile:grid-col-12 tablet:grid-col-6">
+          <div class="five-part-progress top-viewed-report__progress" role="progressbar" aria-valuemin="0" aria-valuemax="100">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="mobile:grid-col-12 tablet:grid-col-3">
+          <p class="top-viewed-report__trend flex-align-center text-bold margin-0"><span class="top-viewed-report__percentage text-center"></span> <span class="top-viewed-report__trend-label"></span></p>
+        </div>
+      </div>
+</template>
+
+<template id="component-panel-template">
+  <h4 class="usa-accordion__heading">
+      <button data-component-toggle type="button" class="usa-accordion__button" aria-expanded="false" aria-controls="component-panel-component"></button>
+  </h4>
+  <div id="component-panel-component" class="usa-accordion__content" hidden>
+    <div id="component-banner-component" class="agency-component-banner grid-row padding-x-auto margin-top-neg-1 margin-bottom-2 margin-right-neg-1px">
+      <div class="agency-report-banner__seal tablet:grid-col-auto display-flex flex-align-center padding-x-2 margin-y-1">
+        <img id="component-seal-component" height="75" alt="">
+      </div>
+      <div class="agency-report-banner__title tablet:grid-col-fill display-flex flex-align-center padding-x-2 margin-y-1">
+        <div>
+          <h5 id="component-name-component" class="margin-y-0 text-primary-dark font-heading-lg"></h5>
+          <p class="text-serif-detail margin-y-0" data-former-component-name hidden></p>
+        </div>
+      </div>
+    </div>
+    <div class="agency-component-body" data-component-body>
+      <ul class="usa-icon-list">
+        <li class="usa-icon-list__item">
+          <div class="usa-icon-list__icon text-green"><svg class="usa-icon" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#verified"></use></svg></div>
+          <div class="usa-icon-list__content"><strong>Department or agency size:</strong> <span data-agency-size></span></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</template>
+
+<template id="centralized-component-summary-template">
+  <div>
+    <div class="usa-alert usa-alert--info usa-alert--no-icon margin-y-4 padding-3" style="border-left-color:#005ea2;">
+      <p><strong>Section 508 program activities are centralized.</strong></p>
+      <p>Refer to the parent agency data.</p>
+    </div>
+  </div>
+</template>
+
+<template id="component-detail-template">
+    <table id="table-a-component" class="usa-table usa-table--borderless usa-table--striped width-full">
+      <caption>Table A: Component FY 2026 performance by focus area and year-over-year trend</caption>
+      <thead>
+        <tr>
+          <th scope="col">Focus Area</th>
+          <th scope="col" class="center">Component FY 2026 Performance</th>
+          <th scope="col" class="center">Component YOY Trend*</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">1. Policy Integration</th>
+          <td class="center"></td>
+          <td class="center"></td>
+        </tr>
+        <tr>
+          <th scope="row">2. Acquisition and Procurement</th>
+          <td class="center"></td>
+          <td class="center"></td>
+        </tr>
+        <tr>
+          <th scope="row">3. Testing and Remediation</th>
+          <td class="center"></td>
+          <td class="center"></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="text-serif-detail">*YOY trend is categorized using a ±0.25 threshold.</p>
+    <h5 class="text-uppercase font-sans-lg margin-bottom-0">Component Section 508 Program Data</h5>
+    <div class="usa-table-container--scrollable" tabindex="0" role="region" aria-labelledby="table-b-component-caption" style="max-height: none; overflow-y: hidden;">
+      <table id="table-b-component" class="usa-table usa-table--borderless usa-table--striped width-full">
+        <caption id="table-b-component-caption">Table B: Component Section 508 program resources, responsibilities, and practices</caption>
+        <thead>
+          <tr>
+            <th scope="col">Program Attribute</th>
+            <th scope="col" class="center">FY26 Status</th>
+            <th scope="col" class="center">FY25 Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Located in the CIO Office</th>
+            <td class="center"></td>
+            <td class="center"></td>
+          </tr>
+          <tr>
+            <th scope="row">Component Section 508 program budget<br><span class="text-serif-detail text-normal">FY25 actual for FY26, FY24 actual for FY25</span></th>
+            <td class="center"></td>
+            <td class="center"></td>
+          </tr>
+          <tr>
+            <th scope="row">Total Section 508 program FTEs</th>
+            <td class="center"></td>
+            <td class="center"></td>
+          </tr>
+          <tr>
+            <th scope="row">Federal FTEs</th>
+            <td class="center"></td>
+            <td class="center"></td>
+          </tr>
+          <tr>
+            <th scope="row">Contractor FTEs</th>
+            <td class="center"></td>
+            <td class="center"></td>
+          </tr>
+          <tr>
+            <th scope="row">Average hours per week spent by Section 508 PM</th>
+            <td class="center"></td>
+            <td class="center"></td>
+          </tr>
+          <tr>
+            <th scope="row">Has component-specific mandatory Section 508 training</th>
+            <td class="center"></td>
+            <td class="center"></td>
+          </tr>
+          <tr>
+            <th scope="row">Has a component-specific Section 508 or ICT accessibility policy</th>
+            <td class="center"></td>
+            <td class="center"></td>
+          </tr>
+          <tr>
+            <th scope="row">Has process to consult with PWD on digital services</th>
+            <td class="center"></td>
+            <td class="center"></td>
+          </tr>
+          <tr>
+            <th scope="row">Uses a GRC tool to manage accessibility compliance and risks</th>
+            <td class="center"></td>
+            <td class="center"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!-- Policy Integration In Key Business Functions -->
+    <h5 id="policy-integration-component" class="text-uppercase font-sans-lg margin-bottom-1">Policy Integration In Key Business Functions</h5>
+    <div id="policy-integration-panel-component" class="policy-integration-assessment padding-2 radius-lg" data-has-fy25-data="true" style="background-color: #f5f9fc;">
+      <div class="grid-row grid-gap">
+        <div class="mobile:grid-col-12 tablet:grid-col-4 display-flex policy-integration-summary-column">
+          <section id="policy-integration-assessment-summary" class="usa-card policy-integration-panel width-full margin-bottom-0" aria-labelledby="policy-integration-summary-heading">
+            <div class="usa-card__container width-full height-full margin-0">
+              <div class="usa-card__header">
+                <h3 id="policy-integration-summary-heading" class="usa-card__heading">YoY Summary</h3>
+                <p class="font-serif-xs margin-top-1 margin-bottom-0">Number Key Business Functions by YoY trend:</p>
+              </div>
+              <div class="usa-card__body display-flex" style="flex: 1 1 auto;">
+                <ul class="add-list-reset policy-integration-summary margin-0 display-flex width-full flex-column">
+                  <li class="policy-integration-summary__item display-flex flex-column flex-align-center flex-justify-center padding-2 text-center">
+                    <div class="policy-integration-summary__metric text-bold"><span class="policy-integration-summary__count"></span></div>
+                    <p class="font-serif-md policy-integration-summary__label margin-top-1">Improving</p>
+                  </li>
+                  <li class="policy-integration-summary__item margin-top-2 tablet:margin-top-6 display-flex flex-column flex-align-center flex-justify-center padding-2 text-center">
+                    <div class="policy-integration-summary__metric text-bold"><span class="policy-integration-summary__count"></span></div>
+                    <p class="font-serif-md policy-integration-summary__label margin-top-1">No significant change</p>
+                  </li>
+                  <li class="policy-integration-summary__item margin-top-2 tablet:margin-top-6 display-flex flex-column flex-align-center flex-justify-center padding-2 text-center">
+                    <div class="policy-integration-summary__metric text-bold"><span class="policy-integration-summary__count"></span></div>
+                    <p class="font-serif-md policy-integration-summary__label margin-top-1">Regressing</p>
+                  </li>
+                </ul>
+              </div>
+              <p class="text-base text-serif-detail text-center">*YOY trend was categorized as any increase or decrease in performance.</p>
+            </div>
+          </section>
+        </div>
+        <div class="mobile:grid-col-12 tablet:grid-col-8 display-flex policy-integration-details-column">
+          <section id="policy-integration-assessment-details" class="usa-card policy-integration-panel width-full margin-bottom-0" aria-labelledby="policy-integration-details-heading">
+            <div class="usa-card__container width-full height-full margin-0">
+              <div class="usa-card__header">
+                <h3 id="policy-integration-details-heading" class="usa-card__heading">YoY Details</h3>
+              </div>
+              <div class="usa-card__body">
+                <ul class="usa-collection policy-integration-details">
+                  <li class="usa-collection__item policy-integration-details__item">
+                    <div class="policy-integration-details__content display-flex flex-align-center">
+                      <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#local_offer"></use></svg>
+                      <div>
+                        <h4 class="usa-collection__heading">Acquisition and Procurement</h4>
+                        <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                      </div>
+                    </div>
+                    <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+                  </li>
+                  <li class="usa-collection__item policy-integration-details__item">
+                    <div class="policy-integration-details__content display-flex flex-align-center">
+                      <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#account_box"></use></svg>
+                      <div>
+                        <h4 class="usa-collection__heading">Administrative Services</h4>
+                        <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                      </div>
+                    </div>
+                    <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+                  </li>
+                  <li class="usa-collection__item policy-integration-details__item">
+                    <div class="policy-integration-details__content display-flex flex-align-center">
+                      <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#attach_money"></use></svg>
+                      <div>
+                        <h4 class="usa-collection__heading">Budget and Finance</h4>
+                        <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                      </div>
+                    </div>
+                    <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+                  </li>
+                  <li class="usa-collection__item policy-integration-details__item">
+                    <div class="policy-integration-details__content display-flex flex-align-center">
+                      <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#campaign"></use></svg>
+                      <div>
+                        <h4 class="usa-collection__heading">Communications</h4>
+                        <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                      </div>
+                    </div>
+                    <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+                  </li>
+                  <li class="usa-collection__item policy-integration-details__item">
+                    <div class="policy-integration-details__content display-flex flex-align-center">
+                      <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#hospital"></use></svg>
+                      <div>
+                        <h4 class="usa-collection__heading">Emergency Response</h4>
+                        <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                      </div>
+                    </div>
+                    <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+                  </li>
+                  <li class="usa-collection__item policy-integration-details__item">
+                    <div class="policy-integration-details__content display-flex flex-align-center">
+                      <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#people"></use></svg>
+                      <div>
+                        <h4 class="usa-collection__heading">Human Resources Management</h4>
+                        <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                      </div>
+                    </div>
+                    <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+                  </li>
+                  <li class="usa-collection__item policy-integration-details__item">
+                    <div class="policy-integration-details__content display-flex flex-align-center">
+                      <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#cloud"></use></svg>
+                      <div>
+                        <h4 class="usa-collection__heading">Information Technology Services</h4>
+                        <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                      </div>
+                    </div>
+                    <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+                  </li>
+                  <li class="usa-collection__item policy-integration-details__item">
+                    <div class="policy-integration-details__content display-flex flex-align-center">
+                      <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#account_balance"></use></svg>
+                      <div>
+                        <h4 class="usa-collection__heading">Legal</h4>
+                        <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                      </div>
+                    </div>
+                    <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+                  </li>
+                  <li class="usa-collection__item policy-integration-details__item">
+                    <div class="policy-integration-details__content display-flex flex-align-center">
+                      <svg class="usa-icon policy-integration-details__icon width-5 height-5" aria-hidden="true" focusable="false"><use href="{{site.baseurl}}/assets/img/sprite.svg#home"></use></svg>
+                      <div>
+                        <h4 class="usa-collection__heading">Real Property Management</h4>
+                        <p class="usa-collection__description policy-integration-trend text-bold"><span class="policy-integration-trend__current"></span></p>
+                      </div>
+                    </div>
+                    <p class="policy-integration-level radius-md padding-05 print-border margin-left-auto text-bold text-center"><span class="usa-sr-only">Integration level: </span></p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+    <section data-component-acquisition-section>
+      <h5 id="acquisition-procurement-component" class="text-uppercase font-sans-lg margin-bottom-0">Acquisition and Procurement</h5>
+      <div class="usa-table-container--scrollable" tabindex="0" role="region" aria-labelledby="table-c-component-caption" style="max-height: none; overflow-y: hidden;">
+        <table id="table-c-component" data-component-acquisition class="usa-table usa-table--striped usa-table--borderless width-full">
+          <caption id="table-c-component-caption">Table C: Section 508 acquisition activities performed by components and associated trends</caption>
+          <thead>
+            <tr>
+              <th data-sortable scope="col" role="columnheader">Activity</th>
+              <th data-sortable scope="col" role="columnheader" class="center">Frequency Component Performs Activity</th>
+              <th data-sortable scope="col" role="columnheader" class="center">Trend</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Section 508 compliance considered in market research</th>
+              <td class="center"></td>
+              <td class="center"></td>
+            </tr>
+            <tr>
+              <th scope="row">All applicable ICT accessibility requirements included in solicitations</th>
+              <td class="center"></td>
+              <td class="center"></td>
+            </tr>
+            <tr>
+              <th scope="row">Section 508 compliance considered when evaluating ICT proposals</th>
+              <td class="center"></td>
+              <td class="center"></td>
+            </tr>
+            <tr>
+              <th scope="row">Compliance/performance clauses included to hold vendors accountable</th>
+              <td class="center"></td>
+              <td class="center"></td>
+            </tr>
+            <tr>
+              <th scope="row">Non-conformance issues escalated to vendors when defects found</th>
+              <td class="center"></td>
+              <td class="center"></td>
+            </tr>
+            <tr>
+              <th scope="row">ICT deliverables verified for Section 508 conformance</th>
+              <td class="center"></td>
+              <td class="center"></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="usa-sr-only usa-table__announcement-region" aria-live="polite"></div>
+        <p class="text-serif-detail">The trend is categorized as any increase or decrease in frequency.</p>
+      </div>
+    </section>
+    <section data-component-practices-section>
+      <h5 id="testing-remediation-component" class="text-uppercase font-sans-lg margin-bottom-0">Testing & Remediation</h5>
+      <div class="usa-table-container--scrollable" tabindex="0" role="region" aria-labelledby="table-d-component-caption" style="max-height: none; overflow-y: hidden;">
+        <table id="table-d-component" data-component-practices class="usa-table usa-table--borderless usa-table--striped width-full" style="table-layout: fixed; width: 80rem;">
+          <caption id="table-d-component-caption">Table D: Section 508 testing and remediation activities by ICT type and trend</caption>
+          <colgroup>
+            <col style="width: 15rem;">
+            <col style="width: 10rem;">
+            <col style="width: 10rem;">
+            <col style="width: 10rem;">
+            <col style="width: 10rem;">
+            <col style="width: 10rem;">
+            <col style="width: 15rem;">
+          </colgroup>
+          <thead>
+            <tr>
+              <th data-sortable scope="col" role="columnheader">Activity</th>
+              <th data-sortable scope="col" role="columnheader" class="center">Hardware</th>
+              <th data-sortable scope="col" role="columnheader" class="center">Software</th>
+              <th data-sortable scope="col" role="columnheader" class="center">Public-facing Electronic Documents</th>
+              <th data-sortable scope="col" role="columnheader" class="center">Public-facing Web Pages</th>
+              <th data-sortable scope="col" role="columnheader" class="center">Internal Web Pages</th>
+              <th data-sortable scope="col" role="columnheader" class="center">Trend</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Usability testing with people with disabilities before release</th>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+            </tr>
+            <tr>
+              <th scope="row">Uses a standardized Section 508 test process</th>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+            </tr>
+            <tr>
+              <th scope="row">Uses a risk-based framework to prioritize remediation</th>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+            </tr>
+            <tr>
+              <th scope="row">Require specific timelines for defect remediation</th>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+            </tr>
+            <tr>
+              <th scope="row">How often defects are remediated within timelines</th>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+            </tr>
+            <tr>
+              <th scope="row">How often manual Section 508 testing was performed before release</th>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+            </tr>
+            <tr>
+              <th scope="row">How often automated Section 508 testing was performed before release</th>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+              <td class="center"></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="usa-sr-only usa-table__announcement-region" aria-live="polite"></div>
+        <p class="text-serif-detail">Trend is categorized as any increase or decrease in frequency of performance in the activity across all ICT types; no significance threshold was used to determine outcomes.</p>
+      </div>
+    </section>
+</template>
+
+<script defer src="{{ site.baseurl }}/assets/js/fy26-report-animation.js"></script>
+<script defer src="{{ site.baseurl }}/assets/js/fy26-report-by-agency-summary.js" data-base-url="{{ site.baseurl }}"></script>

@@ -1,0 +1,504 @@
+{
+  "metadata": {
+    "title": "Interactive Agency Performance",
+    "description": "Federal agency accessibility conformance and implementation scores by fiscal year",
+    "lastUpdated": "2026-08-07",
+    "fiscalYears": ["FY25", "FY26"],
+    "notes": "To add a new fiscal year: (1) Add the year string to fiscalYears array above. (2) Add scores for each agency below. If an agency has no data for a year simply omit that year from its scores object - the dot will not appear on the chart for that year."
+  },
+  "governmentwideAverages": {
+    "FY25": { "conformance": 1.96, "implementation": 2.76 },
+    "FY26": { "conformance": 2.19, "implementation": 3.01 }
+  },
+  "agencies": [
+  {
+    "label": "Nuclear Regulatory Commission",
+    "scores": {
+      "FY25": { "conformance": 0.00, "implementation": 1.69 },
+      "FY26": { "conformance": 0.00, "implementation": 1.84 }
+    }
+  },
+{
+    "label": "Social Security Administration",
+    "scores": {
+      "FY25": { "conformance": 4.94, "implementation": 4.84 },
+      "FY26": { "conformance": 4.94, "implementation": 5.00 }
+    }
+  },
+{
+    "label": "Access Board",
+    "scores": {
+      "FY25": { "conformance": 4.68, "implementation": 4.73 },
+      "FY26": { "conformance": 4.43, "implementation": 4.48 }
+    }
+  },
+{
+    "label": "Administrative Conference of the United States",
+    "scores": {
+      "FY25": { "conformance": 1.11, "implementation": 2.95 },
+      "FY26": { "conformance": 1.11, "implementation": 3.09 }
+    }
+  },
+{
+    "label": "Department of Energy",
+    "scores": {
+      "FY25": { "conformance": 1.45, "implementation": 2.06 },
+      "FY26": { "conformance": 1.87, "implementation": 2.09 }
+    }
+  },
+{
+    "label": "Department of Education",
+    "scores": {
+      "FY25": { "conformance": 2.73, "implementation": 3.71 },
+      "FY26": { "conformance": 2.44, "implementation": 3.59 }
+    }
+  },
+{
+    "label": "Department of Health and Human Services",
+    "scores": {
+      "FY25": { "conformance": 0.83, "implementation": 3.34 },
+      "FY26": { "conformance": 3.44, "implementation": 3.91 }
+    }
+  },
+{
+    "label": "Department of Housing and Urban Development",
+    "scores": {
+      "FY25": { "conformance": 0.00, "implementation": 0.96 },
+      "FY26": { "conformance": 3.33, "implementation": 2.89 }
+    }
+  },
+{
+    "label": "Department of Labor",
+    "scores": {
+      "FY25": { "conformance": 0.39, "implementation": 1.16 },
+      "FY26": { "conformance": 0.61, "implementation": 1.93 }
+    }
+  },
+{
+    "label": "Department of State",
+    "scores": {
+      "FY25": { "conformance": 3.25, "implementation": 3.04 },
+      "FY26": { "conformance": 4.11, "implementation": 3.14 }
+    }
+  },
+{
+    "label": "Department of Veterans Affairs",
+    "scores": {
+      "FY25": { "conformance": 1.63, "implementation": 1.55 },
+      "FY26": { "conformance": 2.06, "implementation": 2.03 }
+    }
+  },
+{
+    "label": "Environmental Protection Agency",
+    "scores": {
+      "FY25": { "conformance": 1.48, "implementation": 1.81 },
+      "FY26": { "conformance": 0.75, "implementation": 1.88 }
+    }
+  },
+{
+    "label": "General Services Administration",
+    "scores": {
+      "FY25": { "conformance": 0.69, "implementation": 3.41 },
+      "FY26": { "conformance": 1.56, "implementation": 3.16 }
+    }
+  },
+{
+    "label": "National Aeronautics and Space Administration",
+    "scores": {
+      "FY25": { "conformance": 0.71, "implementation": 2.20 },
+      "FY26": { "conformance": 1.08, "implementation": 2.27 }
+    }
+  },
+{
+    "label": "National Science Foundation",
+    "scores": {
+      "FY25": { "conformance": 1.67, "implementation": 1.98 },
+      "FY26": { "conformance": 0.06, "implementation": 2.07 }
+    }
+  },
+{
+    "label": "American Battle Monuments Commission",
+    "scores": {
+      "FY25": { "conformance": 1.11, "implementation": 1.67 },
+      "FY26": { "conformance": 0.00, "implementation": 1.65 }
+    }
+  },
+{
+    "label": "Barry Goldwater Scholarship and Excellence in Education Foundation",
+    "scores": {
+      "FY25": { "conformance": 2.78, "implementation": 3.39 },
+      "FY26": { "conformance": 1.67, "implementation": 3.39 }
+    }
+  },
+{
+    "label": "Consumer Financial Protection Bureau",
+    "scores": {
+      "FY25": { "conformance": 3.39, "implementation": 1.93 },
+      "FY26": { "conformance": 3.73, "implementation": 2.44 }
+    }
+  },
+{
+    "label": "Court Services and Offender Supervision Agency for the District",
+    "scores": {
+      "FY25": { "conformance": 1.78, "implementation": 2.56 },
+      "FY26": { "conformance": 1.11, "implementation": 1.55 }
+    }
+  },
+{
+    "label": "Delta Regional Authority",
+    "scores": {
+      "FY25": { "conformance": 2.78, "implementation": 2.93 },
+      "FY26": { "conformance": 0.43, "implementation": 1.91 }
+    }
+  },
+{
+    "label": "Election Assistance Commission",
+    "scores": {
+      "FY25": { "conformance": 1.11, "implementation": 4.78 },
+      "FY26": { "conformance": 0.56, "implementation": 2.57 }
+    }
+  },
+{
+    "label": "Equal Employment Opportunity Commission",
+    "scores": {
+      "FY25": { "conformance": 3.36, "implementation": 3.68 },
+      "FY26": { "conformance": 4.16, "implementation": 3.48 }
+    }
+  },
+{
+    "label": "Export-Import Bank of the United States",
+    "scores": {
+      "FY25": { "conformance": 1.67, "implementation": 3.76 },
+      "FY26": { "conformance": 3.89, "implementation": 2.42 }
+    }
+  },
+{
+    "label": "Farm Credit Administration",
+    "scores": {
+      "FY25": { "conformance": 3.22, "implementation": 3.13 },
+      "FY26": { "conformance": 1.75, "implementation": 1.93 }
+    }
+  },
+{
+    "label": "Farm Credit System Insurance Corporation",
+    "scores": {
+      "FY25": { "conformance": 4.33, "implementation": 3.24 },
+      "FY26": { "conformance": 3.06, "implementation": 1.88 }
+    }
+  },
+{
+    "label": "Federal Communications Commission",
+    "scores": {
+      "FY25": { "conformance": 0.14, "implementation": 3.53 },
+      "FY26": { "conformance": 0.59, "implementation": 3.92 }
+    }
+  },
+{
+    "label": "Federal Deposit Insurance Corporation",
+    "scores": {
+      "FY25": { "conformance": 0.94, "implementation": 1.77 },
+      "FY26": { "conformance": 1.36, "implementation": 1.41 }
+    }
+  },
+{
+    "label": "Federal Energy Regulatory Commission",
+    "scores": {
+      "FY25": { "conformance": 0.99, "implementation": 2.42 },
+      "FY26": { "conformance": 1.04, "implementation": 2.45 }
+    }
+  },
+{
+    "label": "Federal Housing Finance Agency",
+    "scores": {
+      "FY25": { "conformance": 2.39, "implementation": 3.63 },
+      "FY26": { "conformance": 1.81, "implementation": 4.72 }
+    }
+  },
+{
+    "label": "Federal Labor Relations Authority",
+    "scores": {
+      "FY25": { "conformance": 3.33, "implementation": 2.69 },
+      "FY26": { "conformance": 2.22, "implementation": 3.36 }
+    }
+  },
+{
+    "label": "Federal Maritime Commission",
+    "scores": {
+      "FY25": { "conformance": 1.67, "implementation": 0.66 }
+    }
+  },
+{
+    "label": "Federal Mine Safety and Health Review Commission",
+    "scores": {
+      "FY25": { "conformance": 1.11, "implementation": 3.22 },
+      "FY26": { "conformance": 0.56, "implementation": 3.31 }
+    }
+  },
+{
+    "label": "Federal Trade Commission",
+    "scores": {
+      "FY25": { "conformance": 4.27, "implementation": 3.97 },
+      "FY26": { "conformance": 3.42, "implementation": 4.35 }
+    }
+  },
+{
+    "label": "Gulf Coast Ecosystem Restoration Council",
+    "scores": {
+      "FY25": { "conformance": 1.11, "implementation": 2.94 },
+      "FY26": { "conformance": 3.89, "implementation": 3.75 }
+    }
+  },
+{
+    "label": "James Madison Memorial Fellowship Foundation",
+    "scores": {
+      "FY25": { "conformance": 1.67, "implementation": 1.68 }
+    }
+  },
+{
+    "label": "Millennium Challenge Corporation",
+    "scores": {
+      "FY25": { "conformance": 0.96, "implementation": 3.42 },
+      "FY26": { "conformance": 1.56, "implementation": 2.74 }
+    }
+  },
+{
+    "label": "National Archives and Records Administration",
+    "scores": {
+      "FY25": { "conformance": 4.66, "implementation": 4.18 },
+      "FY26": { "conformance": 4.46, "implementation": 4.22 }
+    }
+  },
+{
+    "label": "Morris K. Udall and Stewart L. Udall Foundation",
+    "scores": {
+      "FY25": { "conformance": 0.00, "implementation": 1.44 },
+      "FY26": { "conformance": 0.00, "implementation": 1.41 }
+    }
+  },
+{
+    "label": "National Credit Union Administration",
+    "scores": {
+      "FY25": { "conformance": 4.16, "implementation": 3.55 },
+      "FY26": { "conformance": 4.12, "implementation": 3.71 }
+    }
+  },
+{
+    "label": "National Endowment for the Arts",
+    "scores": {
+      "FY25": { "conformance": 2.22, "implementation": 2.38 },
+      "FY26": { "conformance": 1.06, "implementation": 1.56 }
+    }
+  },
+{
+    "label": "National Labor Relations Board",
+    "scores": {
+      "FY25": { "conformance": 0.00, "implementation": 1.38 },
+      "FY26": { "conformance": 1.67, "implementation": 1.25 }
+    }
+  },
+{
+    "label": "National Mediation Board",
+    "scores": {
+      "FY25": { "conformance": 4.72, "implementation": 4.75 },
+      "FY26": { "conformance": 2.78, "implementation": 4.36 }
+    }
+  },
+{
+    "label": "National Transportation Safety Board",
+    "scores": {
+      "FY25": { "conformance": 1.76, "implementation": 2.52 },
+      "FY26": { "conformance": 1.25, "implementation": 2.86 }
+    }
+  },
+{
+    "label": "Office of Government Ethics",
+    "scores": {
+      "FY25": { "conformance": 0.00, "implementation": 3.21 },
+      "FY26": { "conformance": 1.06, "implementation": 2.19 }
+    }
+  },
+{
+    "label": "Pension Benefit Guaranty Corporation",
+    "scores": {
+      "FY25": { "conformance": 2.76, "implementation": 2.36 },
+      "FY26": { "conformance": 2.11, "implementation": 2.12 }
+    }
+  },
+{
+    "label": "Postal Regulatory Commission",
+    "scores": {
+      "FY25": { "conformance": 0.56, "implementation": 2.08 }
+    }
+  },
+{
+    "label": "Postal Service",
+    "scores": {
+      "FY25": { "conformance": 1.42, "implementation": 2.90 },
+      "FY26": { "conformance": 2.66, "implementation": 2.60 }
+    }
+  },
+{
+    "label": "Securities and Exchange Commission",
+    "scores": {
+      "FY25": { "conformance": 1.17, "implementation": 2.14 },
+      "FY26": { "conformance": 0.83, "implementation": 2.14 }
+    }
+  },
+{
+    "label": "Selective Service System",
+    "scores": {
+      "FY25": { "conformance": 2.22, "implementation": 2.57 },
+      "FY26": { "conformance": 1.11, "implementation": 1.75 }
+    }
+  },
+{
+    "label": "Tennessee Valley Authority",
+    "scores": {
+      "FY25": { "conformance": 0.00, "implementation": 1.80 },
+      "FY26": { "conformance": 0.00, "implementation": 0.75 }
+    }
+  },
+{
+    "label": "Trade and Development Agency",
+    "scores": {
+      "FY25": { "conformance": 3.33, "implementation": 1.09 },
+      "FY26": { "conformance": 0.56, "implementation": 0.97 }
+    }
+  },
+{
+    "label": "United States International Development Finance Corporation",
+    "scores": {
+      "FY25": { "conformance": 0.94, "implementation": 2.46 },
+      "FY26": { "conformance": 1.30, "implementation": 2.07 }
+    }
+  },
+{
+    "label": "Department of Agriculture",
+    "scores": {
+      "FY25": { "conformance": 4.18, "implementation": 4.25 },
+      "FY26": { "conformance": 2.73, "implementation": 4.33 }
+    }
+  },
+{
+    "label": "Department of Commerce",
+    "scores": {
+      "FY25": { "conformance": 2.50, "implementation": 4.75 },
+      "FY26": { "conformance": 0.89, "implementation": 2.03 }
+    }
+  },
+{
+    "label": "Department of War",
+    "scores": {
+      "FY25": { "conformance": 2.11, "implementation": 2.88 },
+      "FY26": { "conformance": 0.31, "implementation": 2.55 }
+    }
+  },
+{
+    "label": "Department of Homeland Security",
+    "scores": {
+      "FY25": { "conformance": 1.70, "implementation": 4.54 },
+      "FY26": { "conformance": 1.44, "implementation": 4.55 }
+    }
+  },
+{
+    "label": "Department of Justice",
+    "scores": {
+      "FY25": { "conformance": 1.95, "implementation": 0.96 },
+      "FY26": { "conformance": 0.41, "implementation": 2.06 }
+    }
+  },
+{
+    "label": "Department of the Interior",
+    "scores": {
+      "FY25": { "conformance": 2.50, "implementation": 3.93 },
+      "FY26": { "conformance": 1.06, "implementation": 3.76 }
+    }
+  },
+{
+    "label": "Department of the Treasury",
+    "scores": {
+      "FY25": { "conformance": 0.33, "implementation": 3.42 },
+      "FY26": { "conformance": 0.61, "implementation": 3.36 }
+    }
+  },
+{
+    "label": "Department of Transportation",
+    "scores": {
+      "FY25": { "conformance": 2.73, "implementation": 3.59 },
+      "FY26": { "conformance": 2.51, "implementation": 3.68 }
+    }
+  },
+{
+    "label": "Commodity Futures Trading Commission",
+    "scores": {
+      "FY26": { "conformance": 0.00, "implementation": 1.51 }
+    }
+  },
+{
+    "label": "Corporation for National and Community Service",
+    "scores": {
+      "FY26": { "conformance": 0.00, "implementation": 0.56 }
+    }
+  },
+{
+    "label": "Federal Retirement Thrift Investment Board",
+    "scores": {
+      "FY26": { "conformance": 1.67, "implementation": 2.70 }
+    }
+  },
+{
+    "label": "Inter-American Foundation",
+    "scores": {
+      "FY26": { "conformance": 1.19, "implementation": 4.54 }
+    }
+  },
+{
+    "label": "National Council on Disability",
+    "scores": {
+      "FY26": { "conformance": 3.33, "implementation": 4.65 }
+    }
+  },
+{
+    "label": "National Endowment for the Humanities",
+    "scores": {
+      "FY26": { "conformance": 0.56, "implementation": 2.19 }
+    }
+  },
+{
+    "label": "Nuclear Waste Technical Review Board",
+    "scores": {
+      "FY26": { "conformance": 1.67, "implementation": 2.68 }
+    }
+  },
+{
+    "label": "Occupational Safety and Health Review Commission",
+    "scores": {
+      "FY26": { "conformance": 2.22, "implementation": 0.29 }
+    }
+  },
+{
+    "label": "Office of Personnel Management",
+    "scores": {
+      "FY26": { "conformance": 3.22, "implementation": 2.79 }
+    }
+  },
+{
+    "label": "Peace Corps",
+    "scores": {
+      "FY26": { "conformance": 0.00, "implementation": 2.89 }
+    }
+  },
+{
+    "label": "United States International Trade Commission",
+    "scores": {
+      "FY26": { "conformance": 2.76, "implementation": 4.54 }
+    }
+  },
+{ 
+  "label": "Surface Transportation Board", 
+  "scores": { 
+    "FY26": { "conformance": 1.11, "implementation": 1.77 } 
+    } 
+  }
+  ]
+}
