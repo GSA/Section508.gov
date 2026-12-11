@@ -1,0 +1,16 @@
+<div class="motion-control no-print" hidden>
+  <button type="button" class="usa-button usa-button--unstyled usa-tooltip motion-toggle font-sans-2xs"
+    role="switch" aria-checked="false" data-position="bottom" title=""
+    data-preference-key="{{ include.preference_key | default: 'reduce-motion' | escape }}"
+    data-motion-scope="{{ include.scope | default: 'on this page' | escape }}">
+    <span>Animations:</span>
+    <svg class="usa-icon motion-toggle__info" aria-hidden="true" focusable="false">
+      <use href="{{ '/assets/img/sprite.svg' | relative_url }}#info_outline"></use>
+    </svg>
+    <span class="motion-toggle__track" aria-hidden="true">
+      <span class="motion-toggle__on">On</span>
+      <span class="motion-toggle__off">Off</span>
+    </span>
+  </button>
+</div>
+<script defer src="{{ '/assets/js/motion-toggle.js' | relative_url }}"></script>

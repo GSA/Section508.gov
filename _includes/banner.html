@@ -12,7 +12,7 @@ This banner is located under menu navigation bar, to display the title of each l
 {%- assign header = 'Design & Develop' -%}
 {%- endif -%}
 {%- if page.type == 'test' -%}
-{%- assign header = 'Testing & Remediation' -%}
+{%- assign header = 'Testing' -%}
 {%- endif -%}
 {%- if page.type == 'acquisition' -%}
 {%- assign header = 'Acquisition' -%}
@@ -34,6 +34,12 @@ This banner is located under menu navigation bar, to display the title of each l
 {%- assign header = 'FY 2025 Governmentwide Section 508 Assessment' -%}
 {%- assign subtitle = 'True' -%}
 {%- assign altBgColor = 'style="background-color:#481441;"'' -%}
+{%- assign altHeaderColor = 'style="color:#FFF;"'' -%}
+{%- endif -%}
+{%- if page.type == 'report2026' -%}
+{%- assign header = 'FY 2026 Governmentwide Section 508 Assessment' -%}
+{%- assign subtitle = 'True' -%}
+{%- assign altBgColor = 'style="background-color:#7A0405;"'' -%}
 {%- assign altHeaderColor = 'style="color:#FFF;"'' -%}
 {%- endif -%}
 

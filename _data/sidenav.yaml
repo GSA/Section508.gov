@@ -137,7 +137,7 @@ manage:
             url: manage/roles/
           - name: How to Attain Section 508 Testing Expertise
             url: manage/roles/attain-section-508-testing-expertise/
-          - name: Position Descriptions for Section 508 Roles and Responsibilities
+          - name: Section 508 Position Descriptions
             url: manage/roles/section-508-position-descriptions/
           - name: Section 508 PM Competency Guide
             url: manage/roles/section-508-pm-compentency-guide/
@@ -150,7 +150,7 @@ manage:
       - name: How Section 508 Standards Benefit People With Disabilities
         url: manage/how-508-standards-benefit-pwd/
       - name: Understanding Relationship Between Sections 501, 504, and 508
-        url: manage/relationship-between-sections-508-504-and-501/
+        url: /manage/relationship-between-sections-508-504-and-501/
       - name: Accessibility for IT Program & Project Manager
         url: '#'
         grandchildren:
@@ -212,6 +212,8 @@ manage:
     url: manage/agency-508-reporting-requirements/
   - name: Annual Section 508 Assessment
     url: manage/section-508-assessment/
+  - name: Interactive Governmentwide Section 508 Agency Performance
+    url: manage/section-508-assessment/interactive-agency-performance/
   - name: ICT Accessibility Frequently Asked Questions
     url: manage/accessibility-faq/
 training:
@@ -226,12 +228,12 @@ training:
         url: 'training/courses/accessible-for-executives/'
       - name: "Accessible Meetings for Hosts & Presenters"
         url: 'training/courses/accessible-meetings/'
-      - name: "Micro-Purchases and Section 508 Requirements"
-        url: 'training/courses/micro-purchases/'
       - name: "Microsoft Word Accessibility Overview"
         url: 'training/courses/microsoft-word-accessibility-overview/'
       - name: "Microsoft Word for Document Designers"
         url: 'training/courses/microsoft-word-accessibility-designers/'
+      - name: "Micro-Purchases and Section 508 Requirements"
+        url: 'training/courses/micro-purchases/'
       - name: "Procuring Section 508 Conformant ICT Products and Services"
         url: 'training/courses/procuring-section-508-conformant-ict/'
       - name: "Section 508: What Is It and Why Is It Important?"
@@ -441,7 +443,7 @@ training:
         url: 'tools/program-manager-listing/'
       - name: 'Section508.gov Content Library'
         url: 'content-library/'
-      - name: Solicitation Review Tool (SRT) Overview
+      - name: Solicitation Review Tool (SRT)
         url: 'buy/solicitation-review-tool/'
       - name: Tools for Testing ICT
         url: 'tools/tools-for-testing-ict/'
@@ -525,7 +527,7 @@ develop:
       - name: RACI Matrix for Section 508 Accessibility Integration in the Software Development Lifecycle 
         url: develop/raci-matrix-for-section-508-in-sdlc/
 test:
-  - name: Testing & Remediation
+  - name: Testing
     url: 'test/'
   - name: Testing Lifecycle
     url: '#'
@@ -538,6 +540,8 @@ test:
         url: 'test/elements-of-an-accessibility-test-report/'
       - name: ICT Accessibility Testing in the Development Process
         url:  test/ict-testing-activities-by-lifecycle-phase/
+      - name: Remediation and Accommodation Planning
+        url: 'manage/remediation-alternative-means-planning/'
   - name: Testing Methods
     url: '#'
     children:
@@ -558,10 +562,6 @@ test:
         url: 'create/making-color-usage-accessible/#color-accessibility-checklist'
       - name: Email Messages
         url: 'test/checklist/email-messages/'
-      - name: Testing Dynamic Forms
-        url: test/dynamic-forms/#quick-reference-checklist-dynamic-forms-title
-  - name: Testing Dynamic Forms
-    url: test/dynamic-forms/
   - name: Electronic Documents
     url: '#'
     children:
@@ -584,13 +584,6 @@ test:
     children:
       - name: Web Content Overview
         url: test/websites/
-  - name: Remediating Defects
-    url: '#'
-    children:
-      - name: Track, Escalate, and Resolve Section 508 Defects
-        url:  test/track-escalate-resolve-section-508-defects/
-      - name: Remediation and Accommodation Planning
-        url: manage/remediation-alternative-means-planning/
   - name: Tools for Testing ICT
     url: tools/tools-for-testing-ict/
 
@@ -631,7 +624,7 @@ acquisition:
         url: buy/understanding-ict-micro-purchases/
       - name: Understanding Vendor Claims in Accessibility Conformance Reports
         url: 'buy/understand-claims/'
-      - name: 'Solicitation Review Tool (SRT) Overview'
+      - name: 'Solicitation Review Tool (SRT)'
         url: 'buy/solicitation-review-tool/'
       - name: Authoring Tool Requirements
         url: 'buy/authoring-tools/'
@@ -653,9 +646,9 @@ acquisition:
         url: sell/acr-supplement/
       - name: ACR Editor
         url: tools/openacr-editor/
-      - name: How to Create an ACR with a VPAT®
+      - name: How to Create an ACR with a VPAT&reg;
         url: sell/how-to-create-acr-with-vpat/
-      - name: ACR/VPAT® FAQ
+      - name: ACR/VPAT FAQ
         url: sell/acr-vpat-faq/
 create:
   - name: Content Creation
@@ -919,6 +912,47 @@ report2025:
     url: 'manage/section-508-assessment/2025/appendix-a/'
   - name: 'Assessment Data & Downloads'
     url:  'manage/section-508-assessment/2025/assessment-data-downloads/'
+  - name: 'Terms, Definitions, and Acronyms'
+    url: '#'            
+    children:
+      - name: 'Terms and Definitions'
+        url: 'tools/glossary/'
+      - name: 'Acronyms List'
+        url: 'tools/acronyms-abbreviations/'
+# Custom SideNav for Each Accessibility Report to Congress
+report2026:
+  - name: 'Message from the GSA Administrator'
+    url: 'manage/section-508-assessment/2026/message-from-gsa-administrator/'
+  - name: 'Executive Summary'
+    url: 'manage/section-508-assessment/2026/executive-summary/'
+  - name: 'About the Assessment'
+    url: 'manage/section-508-assessment/2026/about-the-assessment/'
+  - name: 'At-a-Glance Summary'
+    url: 'manage/section0508-assessment/2026/report-at-a-glance/'
+  - name: 'The State of Federal Digital Accessibility'
+    url: 'manage/section-508-assessment/2026/state-of-accessibility/'
+  - name: 'Leadership and Governance'
+    url: 'manage/section-508-assessment/2026/leadership-governance/'
+  - name: 'Buying Accessible Technology '
+    url: 'manage/section-508-assessment/2026/buying-technology/'
+  - name: 'Testing and Fixing'
+    url: 'manage/section-508-assessment/2026/testing-fixing/'
+  - name: 'What Works'
+    url: 'manage/section-508-assessment/2026/what-works/'
+  - name: Recommendations
+    url: 'manage/section-508-assessment/2026/recommendations/'
+  - name: 'Recent GSA Efforts'
+    url: 'manage/section-508-assessment/2026/recent-gsa-efforts/'
+  - name: 'Upcoming GSA Efforts'
+    url: 'manage/section-508-assessment/2026/upcoming-gsa-efforts/'
+  - name: 'Agency Summary Reports'
+    url: 'manage/section-508-assessment/2026/agency-summary-reports/'
+  - name: 'Appendix A: Methods'
+    url: 'manage/section-508-assessment/2026/appendix-a/'
+  - name: 'Assessment Data & Downloads'
+    url:  'manage/section-508-assessment/2026/assessment-data-downloads/'
+  - name: 'Interactive Section 508 Agency Performance'
+    url:  'manage/section-508-assessment/interactive-agency-performance/'
   - name: 'Terms, Definitions, and Acronyms'
     url: '#'            
     children:

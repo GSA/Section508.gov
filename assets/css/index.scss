@@ -18,7 +18,7 @@
 
 // Example - Override the background image in the hero component using CSS:
 .usa-hero {
-  background-image: url("{{site.baseurl}}/assets/images/hero-srt.jpg")
+  background-image: url("{{site.baseurl}}/assets/images/hero-assessment-fy26.jpg")
     //  background-position: 50%;
     //  background-size: cover;
 }
@@ -406,6 +406,9 @@ div[role=rowheader] {
   .tablet\:float-left {
     float: left;
   }
+  .figure-wrap > figure {
+    width: var(--figure-width, 60%);
+  }
 }
 @media screen and (min-width: 640px) {
   .paginate-link {
@@ -434,7 +437,7 @@ div[role=rowheader] {
 }
 @media all and (min-width: 64em) {
   .usa-nav__primary > .usa-nav__primary-item > a {
-    padding: 1rem 1rem;
+    padding: 1rem 1.0rem;
     color: #71767a;
   }
   .usa-header [role="search"] {
@@ -1591,10 +1594,12 @@ div[role=rowheader] {
 }
 
 /* Shared summary box w icons + headings styles */
+.summary-box--icon,
 .summary-box--icon-requirement,
 .summary-box--icon-suggested,
 .summary-box--icon-code,
-.summary-box--icon-prompt {
+.summary-box--icon-prompt, 
+.summary-box--icon-recommended {
   border: 1px solid;
   border-radius: 0.5rem;
   padding: 0.5rem;
@@ -1618,7 +1623,16 @@ div[role=rowheader] {
     padding-top: 0.5rem;
     text-transform: uppercase;
   }
+  .box-subheading {
+    padding-top: 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding-top: 0.5rem;
+  }
   .box-text {
+    padding-top: 0.5rem;
     color: black;
     max-width: 100%;
     padding-bottom: 0.5rem;
@@ -1641,12 +1655,12 @@ div[role=rowheader] {
 .summary-box--icon-prompt {
   border-color: #4f97d1;
   background-color: #eff6fb;
-  color: #0076d6;
+  color: #000;
   hr {
     border-top-color: #88acdc;
   }
   .box-heading {
-    color: #0076d6;
+    color: #0076B7;
   }
 }
 /* Requirement text */
@@ -1674,12 +1688,32 @@ div[role=rowheader] {
     border-top-color: #70e17b;
   }
 }
+/* Suggested Language */
+.summary-box--icon-recommended {
+  border-color: #C5171E;
+  .box-heading {
+    //color: #000000;
+  }
+  .box-subheading {
+    color: #5C5C5C;
+  }
+  hr {
+    border-top-color: #C5171E;
+  }
+}
+
 /* Square summary boxes with a thick left or right border */
 .summary-box--left {
   border-left: 8px solid #162e51; 
   padding:1rem;
   margin-bottom: 1rem;
   background-color: #f5f9fc;
+}
+.summary-box--left-red {
+  border-left: 8px solid #B21E1E; 
+  padding:1rem;
+  margin-bottom: 1rem;
+  background-color: #FBE6E6;
 }
 .summary-box--right {
   border-right: 8px solid #162e51; 
@@ -1896,6 +1930,13 @@ div[role=rowheader] {
   background-color:#fef2ff; 
   border-color:#481441;
 }
+.callout-box-dual-red {
+  border-left: 0.5rem solid;
+  border-right: 0.5rem solid;
+  padding: 1rem;
+  background-color: #FBE6E6;
+  border-color: #c5171e;
+}
 .callout-box-dual-violet-reverse {
   border-left: 1rem solid;
   border-right: 1rem solid;
@@ -1958,6 +1999,38 @@ div[role=rowheader] {
   padding-top: 20px;
   padding-left: 20px; 
 }
+
+/* USE THIS GROUP TO MAKE SUMMARY BOXES STRETCH TO SAME HEIGHT */
+.summary-box-group {
+  align-items: stretch;
+}
+.summary-box-group .usa-card {
+  display: flex;
+}
+.summary-box-group .summary-box {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#summary-cards .summary-box-group {
+  justify-content: center;
+}
+
+@media (min-width: 64rem) {
+  #summary-cards .summary-box-group {
+    flex-wrap: nowrap;
+  }
+
+  #summary-cards .usa-card {
+    flex: 0 0 20%;
+    width: 20%;
+  }
+}
+
 .bar {
   display: block;
   margin-bottom: 1.5rem;
@@ -2499,6 +2572,14 @@ div[role=rowheader] {
   z-index: 4;  /* ensure top-left cell is white and prevent bleed through */
 }
 
+big-table--caption {
+  font-size:.94rem
+}
+
+.big-table--multi-center-n2 tr > *:nth-child(n+2) {
+  text-align: center;
+}
+
 /* Tune Agile Role table widths */
 #table-agile-roles col.col-activity   { width: 12rem; }
 #table-agile-roles col.col-owner      { width: 20rem; }
@@ -2688,3 +2769,1244 @@ details ul li a:hover {
   }
 }
 /* END MANAGE PRINTED URLS */
+
+/* BEGIN SHARED MOTION TOGGLE */
+.motion-control {
+  width: fit-content;
+  max-width: 100%;
+}
+
+.motion-control .motion-toggle {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 2.75rem;
+  margin: 0;
+  color: #1b1b1b;
+  font-weight: 700;
+  text-align: start;
+  text-decoration: none;
+}
+
+.motion-control .usa-tooltip__body {
+  width: 100%;
+  min-width: 0;
+  white-space: normal;
+  transition: none;
+}
+
+.motion-toggle > * {
+  pointer-events: none;
+}
+
+.motion-toggle__info {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--motion-toggle-accent, #2672de);
+}
+
+.motion-toggle__track {
+  display: inline-flex;
+  padding: 0.125rem;
+  border: 1px solid #71767a;
+  border-radius: 99rem;
+  background-color: #fff;
+}
+
+.motion-toggle__track > span {
+  min-width: 3rem;
+  padding: 0.4rem 0.65rem;
+  border-radius: inherit;
+  text-align: center;
+}
+
+.motion-toggle[aria-checked="false"] .motion-toggle__off {
+  background-color: #565c65;
+  color: #fff;
+}
+
+.motion-toggle[aria-checked="true"] .motion-toggle__on {
+  background-color: var(--motion-toggle-accent, #2672de);
+  color: #fff;
+}
+
+@media (forced-colors: active) {
+  .motion-toggle[aria-checked="true"] .motion-toggle__on,
+  .motion-toggle[aria-checked="false"] .motion-toggle__off {
+    forced-color-adjust: none;
+    background-color: Highlight;
+    color: HighlightText;
+  }
+}
+/* END SHARED MOTION TOGGLE */
+
+/* FY26 Assessment Styles */
+// colors
+.fy26-blue-bg { 
+  background-color: #022E5E;
+}
+.fy26-blue-border { 
+  border-color: #022E5E;
+}
+.fy26-blue-text { 
+  color: #022E5E;
+}
+.fy26-cool-gray-bg { 
+  background-color: #565C65;
+}
+.fy26-cool-gray-border { 
+  border-color: #565C65;
+}
+.fy26-cool-gray-text { 
+  color: #565C65;
+}
+.fy26-green-bg { 
+  background-color: #537E00;
+}
+.fy26-green-border { 
+  border-color: #537E00;
+}
+.fy26-green-text { 
+  color: #537E00;
+}
+.fy26-purple-bg { 
+  background-color: #4B1340;
+}
+.fy26-purple-border { 
+  border-color: #4B1340;
+}
+.fy26-purple-text { 
+  color: #4B1340;
+}
+.fy26-red-bg { 
+  background-color: #c5171e;
+}
+.fy26-red-border { 
+  border-color: #c5171e;
+}
+.fy26-red-text { 
+  color: #c5171e;
+}
+fy26-red-light-bg {
+background-color: #FBE6E6;
+}
+.fy26-red-dark-bg { 
+  background-color: #7A0405;
+}
+.fy26-red-dark-border { 
+  border-color: #7A0405;
+}
+.fy26-red-dark-text { 
+  color: #7A0405;
+}
+.fy26-yellow-bg { 
+  background-color: #FFBE2E;
+}
+.fy26-yellow-border { 
+  border-color: #FFBE2E;
+}
+.fy26-yellow-text { 
+  color: #FFBE2E;
+}
+
+.defect-dot {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+// Table striping for FY26 Assessment
+.striped-fy26-purple tbody tr:nth-child(odd) td, .striped-fy26-red tbody tr:nth-child(odd) th {
+    background-color: #d9e8f6;
+}
+
+.diagonal-stripes {
+  background: repeating-linear-gradient(
+    135deg,
+    #4B1340,
+    #4B1340 5px,
+    #fff 5px,
+    #fff 15px
+  );
+}
+
+// Transparent table background color in callout
+.fy26-transparent-callout-table thead th, .fy26-transparent-callout-table tbody td, .fy26-transparent-callout-table tbody th {
+  background-color: transparent;
+}
+
+.card-border-top-lg-blue {
+  border-top: 16px solid #022E5E;
+}
+.card-border-top-lg-cool-gray {
+  border-top: 16px solid #565C65;
+}
+.card-border-top-lg-green {
+  border-top: 16px solid #537E00;
+}
+.card-border-top-lg-purple {
+  border-top: 16px solid #4B1340;
+}
+.card-border-top-lg-red {
+  border-top: 16px solid #c5171e;
+}
+.card-border-top-lg-red-dark {
+  border-top: 16px solid #7A0405;
+}
+.card-border-top-lg-yellow {
+  border-top: 16px solid #FFBE2E;
+}
+
+.text-serif-detail {
+  font-family: Merriweather Web, Georgia, Cambria, Times New Roman, Times, serif;
+  font-size: 0.94rem;
+  font-style: italic;
+  line-height: 1.35;
+}
+
+:where(.fy26-assessment) {
+  .fy26-report-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 1rem;
+  }
+
+  .fy26-report-toolbar > .usa-breadcrumb--wrap {
+    min-width: min-content;
+  }
+
+  @media screen {
+    #agency-banner,
+    .agency-component-banner {
+      position: sticky;
+      background-color: #fff;
+      box-shadow: 0 1px 0 #dfe1e2;
+    }
+
+    #agency-banner {
+      z-index: 5;
+      inset-block-start: 0;
+    }
+
+    .agency-component-banner {
+      z-index: 4;
+      inset-block-start: var(--agency-banner-height, 0px);
+    }
+
+    // Keep the banner outside the panel's horizontal scroll area.
+    #accordion-group-a .usa-accordion__content {
+      overflow: visible;
+    }
+
+    .agency-component-body {
+      overflow-x: auto;
+    }
+
+    #agency-report-picker-input,
+    #accordion-group-a [data-component-toggle] {
+      scroll-margin-block-start: calc(var(--agency-banner-height, 0px) + 0.5rem);
+    }
+  }
+
+  @media screen and (max-width: 39.99rem), screen and (max-height: 36rem) {
+    #agency-banner,
+    .agency-component-banner {
+      flex-wrap: nowrap;
+      align-items: center;
+      column-gap: 0.625rem;
+      padding-inline: 0.625rem;
+
+      > .agency-report-banner__seal {
+        flex: 0 0 3rem;
+        padding-inline: 0;
+
+        &:has(> img[hidden]) {
+          display: none;
+        }
+
+        img {
+          width: 3rem;
+          height: 3rem;
+          object-fit: contain;
+        }
+      }
+
+      > .agency-report-banner__title {
+        flex: 1 1 0%;
+        min-width: 0;
+        padding-inline: 0;
+        overflow-wrap: break-word;
+      }
+    }
+  }
+
+  .agency-report-picker {
+    position: relative;
+    max-width: 30rem;
+  }
+
+  .agency-report-picker__dropdown {
+    position: absolute;
+    z-index: 10;
+    inset-block-start: 100%;
+    inset-inline: 0;
+    max-height: min(24rem, 50vh);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border: 1px solid #565c65;
+    border-radius: 0 0 0.25rem 0.25rem;
+    background-color: #fff;
+    box-shadow: 0 0.25rem 0.5rem rgb(0 0 0 / 15%);
+  }
+
+  .agency-report-picker__options > li + li {
+    border-top: 1px solid #dfe1e2;
+  }
+
+  .agency-report-picker__components {
+    margin-inline-start: 1rem;
+    border-inline-start: 2px solid #dfe1e2;
+  }
+
+  .agency-report-picker__option,
+  .agency-report-picker__unavailable {
+    display: block;
+    width: 100%;
+    padding: 0.625rem 0.75rem;
+    text-align: start;
+  }
+
+  .agency-report-picker__option {
+    border: 0;
+    background: transparent;
+    color: #005ea2;
+    cursor: pointer;
+
+    &:hover,
+    &:focus-visible {
+      background-color: #e7f3fa;
+      text-decoration: underline;
+    }
+  }
+
+  .agency-report-picker__dropdown .agency-report-picker__option:focus {
+    outline-offset: -0.5rem;
+  }
+
+  .agency-report-picker__options > li > .agency-report-picker__option {
+    font-weight: 700;
+  }
+
+  .agency-report-picker__unavailable {
+    color: #565c65;
+  }
+
+  .motion-control {
+    margin-block-end: 0.75rem;
+    margin-inline-start: auto;
+  }
+
+  .motion-control .motion-toggle {
+    justify-content: flex-end;
+    text-align: end;
+  }
+
+  .fy26-report-toolbar > .motion-control {
+    margin-block: 0.5rem;
+  }
+
+  @media print {
+    .fy26-report-toolbar {
+      display: block;
+    }
+  }
+
+  /* Report pills extend the USWDS tag component. */
+  .assessment-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 0;
+    padding: 0.25rem 0.5rem;
+    border-radius: 99rem;
+    color: #fff;
+    font-size: 0.81rem;
+    font-weight: 700;
+
+    > img,
+    > [aria-hidden="true"] {
+      margin-right: 0.25rem;
+    }
+
+    > img,
+    > .usa-icon {
+      display: block;
+      flex-shrink: 0;
+      width: 0.75rem;
+      height: 0.75rem;
+      transform: translateY(-1px);
+    }
+
+    > img {
+      filter: brightness(0) invert(1);
+    }
+  }
+
+  .assessment-pill--activity {
+    margin-top: 0.5rem;
+    background-color: var(--activity-color);
+    font-size: 0.7rem;
+  }
+
+  .assessment-pill--above {
+    background-color: #4d7c00;
+  }
+
+  .assessment-pill--below {
+    background-color: #a00;
+  }
+
+  .assessment-pill--same {
+    background-color: #565c65;
+  }
+
+  .assessment-pill--not-performed {
+    border: 1px dotted #565c65;
+    background-color: #fff;
+    color: #565c65;
+  }
+
+  .agency-focus-area-table {
+    // Fit the desktop content area and allow local scrolling on narrower screens.
+    width: 100%;
+    min-width: 60rem;
+    table-layout: fixed;
+
+    @media screen and (min-width: 64rem) {
+      min-width: 0;
+    }
+
+    tr > :nth-child(-n + 3) {
+      padding-inline: 0.625rem;
+      white-space: normal;
+    }
+
+    td:last-child {
+      white-space: normal;
+    }
+  }
+
+  /* Activity distribution: five equal cards when the full desktop width is available. */
+  #activity-distribution-cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+
+    @media (min-width: 40rem) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (min-width: 64rem) {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    > .usa-card {
+      --activity-color: #152947;
+      min-width: 0;
+      margin: 0;
+    }
+
+    > .activity-distribution--hybrid {
+      --activity-color: #4d5c73;
+    }
+
+    > .activity-distribution--decentralized {
+      --activity-color: #6893d8;
+
+      .assessment-pill--activity {
+        border: 2px solid var(--activity-color);
+        background-color: #fff;
+        color: #152947;
+      }
+    }
+
+    .usa-card__container {
+      border: 1px solid #dfe1e2;
+      border-left: 0.5rem solid var(--activity-color);
+    }
+  }
+
+  // Let the content column shrink inside the USWDS flex grid so tables scroll locally.
+  .usa-layout-docs__main {
+    min-width: 0;
+  }
+
+  /* FY26 at-a-glance */
+  .respondent-summary {
+    --respondent-panel: #152947;
+    --respondent-group: #273f58;
+    --respondent-type: #4d5c73;
+    --respondent-outline: #d6e1ecde;
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    background-color: var(--respondent-panel);
+    color: #fff;
+    text-align: center;
+
+    > h2,
+    > h3 {
+      margin: 0.125rem 0 0;
+      font-size: 1.125rem;
+      line-height: 1.4;
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+  }
+
+  .respondent-summary__subtitle {
+    margin: 0.875rem 0 0.75rem;
+    font-style: italic;
+  }
+
+  .respondent-summary__total,
+  .respondent-summary__group {
+    padding: 0.5rem;
+    border: 1px solid var(--respondent-outline);
+    border-radius: 0.5rem;
+  }
+
+  .respondent-summary__total {
+    padding: 0.75rem;
+  }
+
+  .respondent-summary__groups,
+  .respondent-summary__agency-types {
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  .respondent-summary .respondent-summary__groups {
+    margin-top: 0.75rem;
+    gap: 0.75rem;
+  }
+
+  .respondent-summary__group {
+    display: grid;
+    align-content: center;
+    gap: 0.5rem;
+    background-color: var(--respondent-group);
+  }
+
+  .respondent-summary__agency-type {
+    display: grid;
+    align-items: center;
+    min-height: 5rem;
+    padding: 0.5rem;
+    border-radius: 0.375rem;
+    border: 1px solid var(--respondent-outline);
+    background-color: var(--respondent-type);
+  }
+
+  .respondent-summary__metric {
+    display: grid;
+    justify-items: center;
+    gap: 0.25rem;
+  }
+
+  .respondent-summary__count {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .respondent-summary__label {
+    font-size: 0.875rem;
+    line-height: 1.35;
+    text-transform: uppercase;
+  }
+
+  .respondent-summary__total > .respondent-summary__metric,
+  .respondent-summary__group:last-child > .respondent-summary__metric {
+    .respondent-summary__count {
+      font-size: 1.5rem;
+    }
+  }
+
+  .respondent-summary__total > .respondent-summary__metric .respondent-summary__label {
+    font-size: 0.875rem;
+  }
+
+  @media (min-width: 40rem) {
+    .respondent-summary__groups {
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    }
+
+    .respondent-summary__agency-types {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media screen and (min-width: 64rem) {
+    .respondent-summary__total {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 5fr);
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .respondent-summary .respondent-summary__groups {
+      margin-top: 0;
+    }
+  }
+
+  @media print {
+    .respondent-summary {
+      --respondent-panel: transparent;
+      --respondent-group: transparent;
+      --respondent-outline: #767676;
+      break-inside: avoid;
+    }
+
+    .respondent-summary__agency-type {
+      border: 1px solid var(--respondent-outline);
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .desktop\:grid-col-20 {
+      width: 20%;
+      flex: 0 0 20%;
+    }
+  }
+
+  .fy26-label {
+    font-size: 0.6rem;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+
+  .index-heading {
+    display: flex;
+    min-height: 6.75rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+    background-color: #f0f0f0;
+    color: #172e51;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+  }
+
+  .top-viewed-card,
+  .donut-card {
+    height: 100%;
+    border: 1px solid #dfe1e2;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 4px rgb(0 0 0 / 16%);
+  }
+
+  .index-card {
+    --index-rating-color: #565c65;
+    border: 1px solid #dfe1e2;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 1px 4px rgb(0 0 0 / 16%);
+  }
+
+  .index-card__status {
+    padding: 0.4rem 0.5rem;
+    background-color: var(--index-rating-color);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1;
+    text-align: center;
+    text-transform: uppercase;
+  }
+
+  @each $rating, $color in (
+    very-low: #7a0405,
+    low: #a00,
+    moderate: #565c65,
+    high: #4d7c00,
+    very-high: #365314
+  ) {
+    .index-card__status--#{$rating},
+    .index-card__status--#{$rating} + .index-card__body {
+      --index-rating-color: #{$color};
+    }
+  }
+
+  .index-card__body {
+    padding: 1rem;
+  }
+
+  .index-card__body h3 {
+    min-height: 3.25rem;
+    margin: 0;
+    color: #172e51;
+    font-size: 1.15rem;
+    line-height: 1.25;
+  }
+
+  .index-card__score {
+    margin: 0.75rem 0;
+    color: #565c65;
+    font-size: 1rem;
+  }
+
+  .index-card__score span {
+    color: var(--index-rating-color);
+    font-size: 2.3rem;
+    font-weight: 700;
+  }
+
+  .five-part-progress {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .five-part-progress,
+  .stacked-bar--rounded {
+    gap: 0.125rem;
+  }
+
+  .five-part-progress > span,
+  .stacked-bar--rounded {
+    height: 0.875rem;
+  }
+
+  .five-part-progress > span {
+    display: block;
+    overflow: hidden;
+    background-color: #e6e8eb;
+  }
+
+  .five-part-progress > span:first-child,
+  .acquisition-scorecard__meter > span:first-child { border-radius: 0.25rem 0 0 0.25rem; }
+  .five-part-progress > span:last-child,
+  .acquisition-scorecard__meter > span:last-child { border-radius: 0 0.25rem 0.25rem 0; }
+
+  .five-part-progress__fill {
+    display: block;
+    width: var(--segment-value, 100%);
+    height: 100%;
+    background-color: #a00;
+  }
+
+  .index-card .five-part-progress__fill {
+    background-color: var(--index-rating-color);
+  }
+
+  .stacked-bar__outline,
+  .stacked-bar__hatch {
+    box-shadow: inset 0 0 0 1px currentColor;
+  }
+
+  .stacked-bar__hatch {
+    background: repeating-linear-gradient(135deg, currentColor 0 2px, #fff 2px 5px);
+  }
+
+  .index-card__detail {
+    margin: 0.75rem 0 0;
+    font-size: 0.9rem;
+    line-height: 1.3;
+  }
+
+  .indices-conformance,
+  .indices-implementation {
+    border: 1px solid #7A0405;
+    border-radius: 0.5rem;
+  }
+
+  @media (min-width: 40rem) {
+    .indices-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+      gap: 1rem;
+    }
+
+    .indices-layout > .indices-conformance,
+    .indices-layout > .indices-implementation {
+      width: auto;
+    }
+
+    .indices-layout,
+    .indices-implementation-cards {
+      align-items: stretch;
+    }
+
+    .indices-conformance,
+    .indices-implementation {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .indices-conformance .index-card,
+    .indices-implementation-cards {
+      flex: 1 1 auto;
+    }
+
+    .indices-implementation-card {
+      display: flex;
+    }
+
+    .indices-implementation-card .index-card {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .top-viewed-card .usa-card__body {
+    min-height: 12.5rem;
+    padding: 1rem;
+  }
+
+  .top-viewed-card__title {
+    margin: 0;
+    color: #172e51;
+    font-size: 0.9rem;
+  }
+
+  .top-viewed-card__percentage {
+    margin: 0.25rem 0 0.5rem;
+    color: #a00;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .top-viewed-card__progress {
+    width: 100%;
+    height: 1.25rem;
+    margin: 0.5rem 0 0;
+    overflow: hidden;
+    border-radius: 0.25rem;
+    background-color: #e6e8eb;
+  }
+
+  .top-viewed-card__progress .usa-progress-bar__bar {
+    display: block;
+    height: 100%;
+    background-color: #a00;
+  }
+
+  .top-viewed-card__detail {
+    margin: 0.75rem 0 0;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+
+  .donut-card {
+    border-top: 4px solid #000;
+  }
+
+  .donut-card--blue {
+    border-top-color: #0076d6;
+  }
+
+  .donut-card .usa-card__body {
+    display: flex;
+    min-height: 19rem;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem 1rem 1rem;
+  }
+
+  .donut {
+    --donut-color: #2E4363;
+    position: relative;
+    display: grid;
+    width: 10rem;
+    height: 10rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 50%;
+    background: conic-gradient(var(--donut-color) var(--donut-value), #e6e8eb 0);
+  }
+
+  .donut::before {
+    position: absolute;
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    background: #fff;
+    content: "";
+  }
+
+  .donut span {
+    z-index: 1;
+    color: var(--donut-color);
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  .donut-card__statement {
+    margin: 1rem 0 0;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .donut-card__detail {
+    margin: auto 0 0;
+    padding-top: 1rem;
+    font-size: 0.9rem;
+  }
+
+  /* FY26 agency and component trend labels */
+
+  [data-fy26-trend="improving"] {
+    --fy26-trend-color: #216e1f;
+  }
+
+  [data-fy26-trend="no-significant-change"] {
+    --fy26-trend-color: #005ea8;
+  }
+
+  [data-fy26-trend="regressing"] {
+    --fy26-trend-color: #b50909;
+  }
+
+  [data-fy26-trend] {
+    color: var(--fy26-trend-color);
+  }
+
+  .fy26-trend-icon {
+    font-style: normal;
+  }
+
+  /* FY26 summary reports: top-viewed content conformance */
+
+  .top-viewed-report h3 {
+    margin: 0;
+    color: #172e51;
+  }
+
+  .top-viewed-report__item + .top-viewed-report__item {
+    border-top: 1px solid #dfe1e2;
+  }
+
+  .top-viewed-report__label span {
+    font-size: 0.9rem;
+    font-weight: 400;
+  }
+
+  .top-viewed-report__progress {
+    gap: 0.125rem;
+  }
+
+  .top-viewed-report__progress > span {
+    height: 1.5rem;
+  }
+
+  .top-viewed-report__progress .five-part-progress__fill {
+    background-color: #565c65;
+  }
+
+  .top-viewed-report__trend {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    line-height: 1.25;
+  }
+
+  .top-viewed-report__percentage {
+    font-size: 1.15rem;
+    line-height: 1.5;
+  }
+
+  .top-viewed-report__trend-label {
+    font-weight: 400;
+    text-align: left;
+  }
+
+  @media (max-width: 39.99rem) {
+    .top-viewed-report__item > div + div { margin-top: 0.5rem; }
+  }
+
+  /* FY26 summary reports: testing and remediation practices heat map */
+  .practices-heatmap,
+  .integration-counts-heatmap,
+  .practices-heatmap__legend {
+    --practices-strong: #c9e8c9;
+    --practices-partial: #ffe4a3;
+    --practices-weak: #f7c6c7;
+    --practices-na: #e5e5e5;
+  }
+
+  .practices-heatmap__legend {
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+  }
+
+  .practices-heatmap__legend-item {
+    gap: 0.4rem;
+  }
+
+  .practices-heatmap__swatch {
+    display: inline-block;
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 1px solid #c9c9c9;
+    border-radius: 0.125rem;
+  }
+
+  :is(.practices-heatmap, .integration-counts-heatmap) table {
+    margin: 0;
+  }
+
+  :is(.practices-heatmap) caption {
+    padding: 0 0 0.5rem;
+    color: #172e51;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-align: left;
+  }
+
+  :is(.practices-heatmap, .integration-counts-heatmap) :is(th, td) {
+    border: 2px solid #fff;
+    vertical-align: middle;
+  }
+
+  :is(.practices-heatmap, .integration-counts-heatmap) thead th {
+    background-color: #1b1b1b;
+    color: #fff;
+    text-align: center;
+  }
+
+  :is(.practices-heatmap, .integration-counts-heatmap) tbody th {
+    width: 28%;
+    background-color: #f5f9fc;
+    color: #1b1b1b;
+    font-weight: 700;
+  }
+
+  :is(.practices-heatmap, .integration-counts-heatmap) td {
+    text-align: center;
+  }
+
+  :is(.practices-heatmap, .integration-counts-heatmap) td.practices-heatmap__cell--strong,
+  .practices-heatmap__swatch.practices-heatmap__cell--strong { background-color: var(--practices-strong); }
+  :is(.practices-heatmap, .integration-counts-heatmap) td.practices-heatmap__cell--partial,
+  .practices-heatmap__swatch.practices-heatmap__cell--partial { background-color: var(--practices-partial); }
+  :is(.practices-heatmap, .integration-counts-heatmap) td.practices-heatmap__cell--weak,
+  .practices-heatmap__swatch.practices-heatmap__cell--weak { background-color: var(--practices-weak); }
+  .practices-heatmap td.practices-heatmap__cell--na,
+  .practices-heatmap__swatch.practices-heatmap__cell--na { background-color: var(--practices-na); color: #565c65; font-style: italic; }
+
+  .practices-heatmap td:last-child {
+    background-color: #fff;
+    font-weight: 500;
+  }
+
+  @media screen and (min-width: 64rem) {
+    #table-3 {
+      table-layout: fixed;
+
+      thead th:first-child {
+        width: 28%;
+      }
+
+      thead th:last-child {
+        width: 8.5rem;
+      }
+
+      tr > :not(:first-child) {
+        padding-inline: 0.625rem;
+        white-space: normal;
+      }
+    }
+  }
+
+  /* FY26 summary reports: policy integration assessment */
+
+  .policy-integration-assessment .usa-card.policy-integration-panel:last-child {
+    margin-bottom: 0;
+  }
+
+  .policy-integration-assessment h3 {
+    color: #172e51;
+  }
+
+  .policy-integration-panel .usa-card__heading {
+    color: #172e51;
+  }
+
+  .policy-integration-summary__item {
+    flex: 1 1 0;
+    border-left: 0.5rem solid var(--fy26-trend-color, currentColor);
+    background-color: #f5f9fc;
+  }
+
+  .policy-integration-summary__item p {
+    margin: 0;
+  }
+
+  .policy-integration-summary__metric {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    font-size: 2.25rem;
+    line-height: 1;
+  }
+
+  .policy-integration-summary__count {
+    font-size: 2.5rem;
+  }
+
+  @media (min-width: 40rem) {
+    .policy-integration-summary {
+      flex: 1 1 auto;
+    }
+  }
+
+  .policy-integration-assessment .usa-card__body > ul.policy-integration-details {
+    width: 100%;
+    max-width: none;
+    margin-top: 0;
+  }
+
+  .policy-integration-assessment .usa-collection .policy-integration-details__item {
+    width: 100%;
+    max-width: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1.5rem;
+  }
+
+  .policy-integration-details__content {
+    flex: 1 1 18rem;
+    gap: 0.75rem;
+  }
+
+  .policy-integration-details__content > div {
+    flex: 1 1 auto;
+  }
+
+  .policy-integration-details .usa-collection__heading,
+  .policy-integration-details .usa-collection__description,
+  .policy-integration-level {
+    margin: 0;
+  }
+
+  .policy-integration-details__icon {
+    flex: 0 0 auto;
+    color: #005ea8;
+  }
+
+  .policy-integration-level {
+    display: inline-block;
+    width: 13rem;
+    flex: 0 0 13rem;
+    box-sizing: border-box;
+    font-size: 0.9rem;
+  }
+
+  .policy-integration-trend {
+    font-size: 0.9rem;
+  }
+
+  .policy-integration-assessment[data-has-fy25-data="false"] .policy-integration-summary-column,
+  .policy-integration-assessment[data-has-fy25-data="false"] .policy-integration-trend__current {
+    display: none;
+  }
+
+  .policy-integration-assessment[data-has-fy25-data="false"] .policy-integration-details-column {
+    width: 100%;
+    max-width: 100%;
+    flex: 0 0 100%;
+  }
+
+  .policy-integration-assessment[data-has-fy25-data="false"] .policy-integration-trend {
+    color: #565c65;
+  }
+
+  .policy-integration-assessment[data-has-fy25-data="false"] .policy-integration-trend__no-fy25-data {
+    display: inline;
+  }
+
+  /* FY26 summary reports: acquisition and procurement frequency */
+  .acquisition-scorecard {
+    --acquisition-high: #216e1f;
+    --acquisition-medium: #9c6f00;
+    --acquisition-low: #b50909;
+    --acquisition-empty: #e6e8eb;
+    --acquisition-segment-gap: 0.125rem;
+  }
+
+  .acquisition-scorecard__scale-labels span {
+    display: flex;
+    min-width: 0;
+    align-items: flex-end;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .acquisition-scorecard__item {
+    border-bottom: 1px solid #dfe1e2;
+  }
+
+  .acquisition-scorecard__item:last-child {
+    border-bottom: 0;
+  }
+
+  .acquisition-scorecard__icon {
+    width: 4rem;
+    height: 4rem;
+    background-color: currentColor;
+    -webkit-mask: var(--acquisition-icon) center / contain no-repeat;
+    mask: var(--acquisition-icon) center / contain no-repeat;
+  }
+
+  .acquisition-scorecard__activity {
+    min-width: 0;
+  }
+
+  .acquisition-scorecard__scale-labels,
+  .acquisition-scorecard__meter {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: var(--acquisition-segment-gap);
+  }
+
+  .acquisition-scorecard__meter > span {
+    height: 1.5rem;
+    overflow: hidden;
+    background-color: var(--acquisition-empty);
+  }
+
+  .acquisition-scorecard__meter .five-part-progress__fill {
+    background-color: var(--acquisition-fill, var(--acquisition-low));
+  }
+
+  .acquisition-scorecard__meter--almost-always {
+    --acquisition-fill: var(--acquisition-high);
+  }
+
+  .acquisition-scorecard__meter--often,
+  .acquisition-scorecard__meter--sometimes {
+    --acquisition-fill: var(--acquisition-medium);
+  }
+}
