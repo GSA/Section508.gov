@@ -208,7 +208,25 @@ assessment-data-downloads|2026-15-assessment-data.md|Assessment Data & Downloads
       {% when "executive-summary" %}
         {% assign chapter_html = chapter_html | replace: 'id="recommendations-to-', 'id="summary-recommendations-to-' %}
       {% when "about-the-assessment" %}
-        {% assign chapter_html = chapter_html | replace: 'href="#agency-summary-pages"', 'href="#agency-summary-reports"' %}
+        {% comment %}Point the chapter links in How We Organized This Report to this page's headings. Appendix A is handled below for all chapters.{% endcomment %}
+        {% capture about_chapter_links %}
+          state-of-accessibility|state-of-federal-digital-accessibility
+          leadership-governance|leadership-and-governance
+          buying-technology|buying-accessible-technology
+          testing-fixing|testing-and-fixing
+          what-works|what-works
+          recommendations|recommendations
+          recent-gsa-efforts|gsas-recent-and-upcoming-efforts
+          upcoming-gsa-efforts|upcoming-gsa-efforts-to-support-section-508-compliance
+          agency-summary-reports|agency-summary-reports
+        {% endcapture %}
+        {% assign about_chapter_links = about_chapter_links | strip | split: newline %}
+        {% for link in about_chapter_links %}
+          {% assign link_fields = link | strip | split: "|" %}
+          {% assign page_href = '/manage/section-508-assessment/2026/' | append: link_fields[0] | append: '/' | relative_url | prepend: 'href="' | append: '"' %}
+          {% assign section_href = link_fields[1] | prepend: 'href="#' | append: '"' %}
+          {% assign chapter_html = chapter_html | replace: page_href, section_href %}
+        {% endfor %}
       {% when "leadership-and-governance" %}
         {% assign chapter_html = chapter_html | replace: 'id="policy-adoption-callout"', 'id="leadership-policy-adoption-callout"' %}
       {% when "buying-accessible-technology" %}

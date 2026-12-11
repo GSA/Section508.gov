@@ -160,7 +160,7 @@ All outcomes are out of 5.00.
 The order tracks how much sustained labor each practice requires. Automated scanning runs on a schedule. Remediation requires a person, a decision about which defects matter most, and time.
 
 <div class="callout-box-left-icon border-right-1 padding-2 margin-bottom-2" style="background-color:#d9e8f6; border-color:#162E51;">
-  <div class="callout-box-img font-sans-3xl"><svg class="usa-icon" aria-hidden="true" focusable="false" role="img"><use href="/assets/images/icons/compare.svg"></use></svg>
+  <div class="callout-box-img font-sans-3xl"><svg class="usa-icon" aria-hidden="true" focusable="false" role="img"><use href="{{site.baseurl}}/assets/images/icons/compare.svg"></use></svg>
   </div>
   <div class="callout-box-text padding-left-2">Among the 57 agencies that reported both years, performance is mixed. Agencies with the largest declines dropped most sharply in internal web, software, and hardware. The change is not that agencies stopped meeting remediation timelines. The change is that fewer agencies maintain the governance structures that make remediation happen at all: standardized test processes, risk-based prioritization, and required timelines.</div>
 </div>

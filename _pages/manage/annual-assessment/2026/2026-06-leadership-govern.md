@@ -501,7 +501,7 @@ Components generally integrate accessibility more deeply than parent agencies, p
       </ul>
     </p>
     <div class="callout-box-left-icon border-right-1 padding-2 margin-bottom-2" style="background-color:#d9e8f6; border-color:#162E51;">
-      <div class="callout-box-img font-sans-3xl"><svg class="usa-icon" aria-hidden="true" focusable="false" role="img"><use href="/assets/images/icons/compare.svg"></use></svg>
+      <div class="callout-box-img font-sans-3xl"><svg class="usa-icon" aria-hidden="true" focusable="false" role="img"><use href="{{site.baseurl}}/assets/images/icons/compare.svg"></use></svg>
       </div>
       <div class="callout-box-text padding-left-2">Year-over-year movement was minimal. Among the 57 agencies reporting both years, mandatory training requirements rose from 16 to 18 agencies — five added requirements and three dropped them. Twenty-five agencies have neither mandatory training nor role-specific requirements, and that number did not meaningfully change.</div>
     </div>

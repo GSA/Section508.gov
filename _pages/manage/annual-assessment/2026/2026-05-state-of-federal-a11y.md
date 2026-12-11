@@ -5,8 +5,6 @@ type: report2026
 title: 'The State of Federal Digital Accessibility'
 permalink: manage/section-508-assessment/2026/state-of-accessibility/
 description: The FY 2026 Governmentwide Section 508 Assessment, prepared by the General Services Administration, presents governmentwide accessibility findings, including agency implementation, testing, and conformance outcomes across federal ICT.
-redirect_from:
-- manage/section-508-assessment/2026/state-of-accessibility/
 audience:
 - Agency Heads
 - Federal Employees

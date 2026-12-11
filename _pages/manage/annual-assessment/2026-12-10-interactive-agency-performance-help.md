@@ -348,16 +348,15 @@ When grid markers are enabled, you also have the option "Announce grid value to 
 - **Summary sweep** - a very fast 1.5-second pass (2.5 seconds in calm mode) that gives you the "gestalt" of the whole dataset at a glance
 
 ### Lead-in announcement
-
 When you start a scan, a brief spoken message confirms the scan has started and reminds you that each fiscal year plays a distinct tone. The full year-to-tone mapping is listed on screen in the Sound navigation panel under "Current year to tone mapping." The tones begin a couple of seconds after this message so it doesn't play over them.
 
 ### Density notice
 
 If the scan detects clusters of 3+ data points very close together, a notice appears on screen listing the dense regions (e.g., "4 agencies near Implementation 2.0"). Blips in dense clusters are automatically spread slightly in time so each remains distinguishable. (Cluster detail is shown visually and recapped in the completion summary; it is not spoken during the sweep, to avoid talking over the tones.)
+
 ---
 
 ## Text description of the chart
-
 Open the **Chart description** tab to view a comprehensive text summary of what the chart is currently showing — score ranges, averages, quadrant distribution, year-over-year change counts, top and bottom performers, most-improved agencies, trend observations, and historical score snapshots. The description updates automatically whenever you change years, toggle governmentwide averages, or add/remove agencies.
 
 This panel is designed for:

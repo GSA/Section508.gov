@@ -22,7 +22,7 @@ created: 2026-12-11
 updated: 
 exclude-changelog: true
 ---
-Comprehensive agency and component submission data is available on Section508.gov under [Assessment and Data Downloads]({{sitye.baseurl}}/manage/section-508-assessment/2026/assessment-data-downloads/). A supplemental data dictionary documents the assessment criteria, response options, question dependencies, "understanding" content, and variable identifiers.
+Comprehensive agency and component submission data is available on Section508.gov under [Assessment and Data Downloads]({{site.baseurl}}/manage/section-508-assessment/2026/assessment-data-downloads/). A supplemental data dictionary documents the assessment criteria, response options, question dependencies, "understanding" content, and variable identifiers.
 
 This year, the report introduces an [interactive governmentwide scatter plot]({{site.baseurl}}/manage/section-508-assessment/interactive-agency-performance/) depicting federal agency performance across the two accessibility dimensions --- Conformance and Implementation. Users can compare results across fiscal years, view governmentwide averages, filter the data, and identify trends.
 
