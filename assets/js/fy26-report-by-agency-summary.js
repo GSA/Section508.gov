@@ -287,13 +287,30 @@
         : `${independent} of ${total} components perform this independently`;
       body.append(detail);
       if (ratio !== null) {
-        body.insertAdjacentHTML("beforeend", `<div class="display-flex flex-align-center margin-top-1 margin-bottom-105">
-          <div class="flex-1 bg-base-lighter radius-md overflow-hidden" style="height: .75rem" role="progressbar" aria-label="${label} components performing independently" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${ratio}">
-            <div class="height-full bg-base-dark" style="width: ${ratio}%"></div>
-          </div><span class="text-bold margin-left-1" aria-hidden="true">${ratio}%</span></div>`);
-        const meter = body.lastElementChild;
-        const fill = meter.querySelector("[role=progressbar]").firstElementChild;
-        const amount = meter.lastElementChild;
+        const meter = document.createElement("div");
+        meter.className = "display-flex flex-align-center margin-top-1 margin-bottom-105";
+
+        const progress = document.createElement("div");
+        progress.className = "flex-1 bg-base-lighter radius-md overflow-hidden";
+        progress.style.height = "0.75rem";
+        progress.setAttribute("role", "progressbar");
+        progress.setAttribute("aria-label", `${label} components performing independently`);
+        progress.setAttribute("aria-valuemin", "0");
+        progress.setAttribute("aria-valuemax", "100");
+        progress.setAttribute("aria-valuenow", String(ratio));
+
+        const fill = document.createElement("div");
+        fill.className = "height-full bg-base-dark";
+        fill.style.width = `${ratio}%`;
+        progress.append(fill);
+
+        const amount = document.createElement("span");
+        amount.className = "text-bold margin-left-1";
+        amount.setAttribute("aria-hidden", "true");
+        amount.textContent = `${ratio}%`;
+        meter.append(progress, amount);
+        body.append(meter);
+
         activityMeters.set(meter, [{
           score: ratio,
           display(percentage) {
