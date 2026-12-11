@@ -256,17 +256,6 @@ svg#scatter-svg:focus-visible {
 #sound-info li { margin-bottom: 0.2rem; }
 
 .tool-panel[hidden] { display: none !important; }
-#tool-panel-sound,
-#tool-panel-scan {
-  max-width: 740px;
-  margin-right: auto;   /* keeps right side flexible */
-  margin-left: 0;       /* pins to the left edge */
-}
-#tool-panel-table {
-  border-top: 2px solid #1a4480;
-  margin-top: -2px;        /* pull up so the panel's top border sits
-                              exactly where the strip baseline is */
-}
 #year-sound-legend {
  margin-top: 0.5rem; padding: 0.5rem 0.7rem;
  background: #fff; border: 1px solid #b08ad4; border-radius: 4px;
@@ -711,10 +700,28 @@ th[aria-sort]::after { content: ""; }
   border-bottom: 2px solid #1a4480;   /* the "tab strip" baseline */
 }
 
-/* Make the segmented group sit ON the baseline like a tab row */
 .chart-tools-tabs .usa-button-group--segmented {
-  margin-bottom: -2px;           /* overlap the baseline so active tab connects */
   gap: 0.25rem;
+}
+.chart-tools-tabs .usa-button-group__item {
+  margin-bottom: 0;
+}
+.chart-tools-tabs .usa-button-group--segmented .usa-button-group__item > .tool-tab-btn::before {
+  display: none;
+}
+
+@media (max-width: 40rem) {
+  .chart-tools-tabs .usa-button-group__item {
+    flex: 1 1 min-content;
+    min-width: 0;
+    width: auto;
+  }
+  .chart-tools-tabs .usa-button-group--segmented .usa-button-group__item > .tool-tab-btn {
+    width: 100%;
+    margin-inline: 0;
+    padding-inline: 0.0625rem;
+    overflow-wrap: break-word;
+  }
 }
 
 /* Base tab button look: inactive tabs are lighter, with a subtle top */
@@ -727,7 +734,6 @@ th[aria-sort]::after { content: ""; }
   font-weight: bold;
   padding: 0.5rem 1.1rem;
   position: relative;
-  top: 2px;                      /* nudge down so inactive tabs sit below active */
 }
 .tool-tab-btn:hover {
   background-color: #c5d8ed;     /* darker on hover = affordance */
@@ -738,9 +744,19 @@ th[aria-sort]::after { content: ""; }
 .tool-tab-btn[aria-pressed="true"] {
   background-color: #fff;        /* matches panel background = "connected" */
   color: #1a4480;
-  top: 0;                        /* lifted up to the baseline */
-  border-bottom: 2px solid #fff; /* white bottom border covers the strip line */
+  top: -2px;
   z-index: 1;
+}
+/* Continue the sides across the 2px lift and the 2px strip border. */
+.tool-tab-btn[aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline: -2px;
+  height: 4px;
+  border-inline: 2px solid #1a4480;
+  background-color: inherit;
+  pointer-events: none;
 }
 .tool-tab-btn[aria-pressed="true"]:hover {
   background-color: #fff;        /* stays white when active, even on hover */
@@ -1366,6 +1382,10 @@ Explore the <a href="{{site.baseurl}}/manage/section-508-assessment/interactive-
 </p>
 </div>
 
+<div id="calm-notice" hidden>
+  <strong>Calm audio mode active</strong> - reduced-motion detected.
+</div>
+
 <div class="chart-tools-tabs">
   <ul class="usa-button-group usa-button-group--segmented" role="group" aria-label="Chart tools">
         <li class="usa-button-group__item">
@@ -1390,10 +1410,6 @@ Explore the <a href="{{site.baseurl}}/manage/section-508-assessment/interactive-
     </li>
   </ul>
 </div>
-   <div id="calm-notice" hidden>
-     <strong>Calm audio mode active</strong> - reduced-motion detected.
-   </div>
-
  </div>
  <!-- END .chart-wrapper -->
 

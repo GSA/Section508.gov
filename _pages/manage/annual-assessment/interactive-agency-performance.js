@@ -2295,14 +2295,14 @@ function animateScanLine() {
     scanLine.setAttribute("x2", MARGIN_LEFT + PLOT_W);
     scanLine.setAttribute("y2", y);
   } else {
-    var val = frac * 5;
-    var dx = scaleX(val);
-    var dy = scaleY(val);
-    var len = 20;
-    scanLine.setAttribute("x1", dx - len);
-    scanLine.setAttribute("y1", dy + len);
-    scanLine.setAttribute("x2", dx + len);
-    scanLine.setAttribute("y2", dy - len);
+    // Match the audio position and keep both endpoints inside the plot.
+    var scoreSum = frac * 10;
+    var x1 = Math.max(0, scoreSum - 5);
+    var x2 = Math.min(5, scoreSum);
+    scanLine.setAttribute("x1", scaleX(x1));
+    scanLine.setAttribute("y1", scaleY(scoreSum - x1));
+    scanLine.setAttribute("x2", scaleX(x2));
+    scanLine.setAttribute("y2", scaleY(scoreSum - x2));
   }
 
   var nowPerf = performance.now();
