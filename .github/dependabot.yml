@@ -15,7 +15,7 @@ updates:
     # This limit disables version PRs without blocking security PRs.
     open-pull-requests-limit: 0
     ignore:
-      # Angular 22.2 requires TypeScript >=6.0 and <6.1.
+      # Angular 22.3 requires TypeScript >=6.0 and <6.1.
       # Revisit this ceiling when upgrading Angular.
       - dependency-name: "typescript"
         versions:
