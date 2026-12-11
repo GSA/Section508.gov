@@ -24,7 +24,7 @@ format: HTML
 created: 2026-12-11
 updated:
 ---
-The General Services Administration's (GSA) Governmentwide IT Accessibility Program, in partnership with the Office of Management and Budget (OMB) and the U.S. Access Board, conducted the <a href="{{site.baseurl}}/manage/section-508-assessment/2026/assessment-data-downloads/">congressionally mandated FY26 Governmentwide Section 508 Assessment</a> to measure federal progress in implementing accessible technology. This annual assessment evaluates how well agencies meet Section 508 requirements when developing, buying, maintaining, and using Information and Communications Technology (ICT).
+The General Services Administration's (GSA) Governmentwide IT Accessibility Program, in partnership with the Office of Management and Budget (OMB) and the U.S. Access Board, conducted the <a href="{{site.baseurl}}/manage/section-508-assessment/2026/message-from-gsa-administrator/">congressionally mandated FY26 Governmentwide Section 508 Assessment</a> to measure federal progress in implementing accessible technology. This annual assessment evaluates how well agencies meet Section 508 requirements when developing, buying, maintaining, and using Information and Communications Technology (ICT).
 
 <div class="tablet:grid-col" style="margin: auto; max-width: 100%; text-align: center; padding: 10px 0px" style="float:right;">
    <div class="margin-top-1"><a href="{{site.baseurl}}/manage/section-508-assessment/2026/message-from-gsa-administrator/"><img src="{{site.baseurl}}/assets/images/assessment/fy26/fy26-cover.png" alt="FY 2026 Governmentwide Section 508 Assessment cover and link to report" class="border-2px border-base-light shadow-2 padding-1 margin-top-2 margin-left-2" style="width:12rem;"></a>
@@ -137,6 +137,6 @@ The General Services Administration's (GSA) Governmentwide IT Accessibility Prog
   </div>
 </div>
 
-<p>To help agencies identify opportunities for improvement, GSA has published an <a href="{{site.baseurl}}/manage/annual-assessment/interactive-agency-performance">interactive governmentwide scatter plot</a> that allows them to view their results and compare performance across government. GSA encourages every agency to review its results and use these findings to target impactful improvements.</p>
+<p>To help agencies identify opportunities for improvement, GSA has published an <a href="{{site.baseurl}}/manage/section-508-assessment/interactive-agency-performance/">interactive governmentwide scatter plot</a> that allows them to view their results and compare performance across government. GSA encourages every agency to review its results and use these findings to target impactful improvements.</p>
 
 Read the <a href="{{site.baseurl}}/manage/section-508-assessment/2026/assessment-data-downloads/">FY 2026 Governmentwide Section 508 Assessment</a>.
