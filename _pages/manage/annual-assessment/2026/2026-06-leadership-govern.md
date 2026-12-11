@@ -446,7 +446,7 @@ These gaps indicate that agencies still address Section 508 during implementatio
 </div>
 
 <div class="callout-box-left-icon border-right-1 padding-2 margin-bottom-2" style="background-color:#d9e8f6; border-color:#162E51;">
-  <div class="callout-box-img font-sans-3xl"><svg class="usa-icon" aria-hidden="true" focusable="false" role="img"><use href="/assets/images/icons/compare.svg"></use></svg>
+  <div class="callout-box-img font-sans-3xl"><svg class="usa-icon" aria-hidden="true" focusable="false" role="img"><use href="{{site.baseurl}}/assets/images/icons/compare.svg"></use></svg>
   </div>
   <div class="callout-box-text padding-left-2">Among the 57 agencies that reported both years, roughly two-thirds showed no change in integration year over year. Regression modestly outnumbered improvements (18% regressed vs. 14% improved). Administrative Services showed the strongest relative improvement; Communications, Legal, IT Services, and Budget and Finance showed modest regression.</div>
 </div>

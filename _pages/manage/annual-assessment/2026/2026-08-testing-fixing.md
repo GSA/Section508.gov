@@ -396,7 +396,7 @@ Fewer than half of responding agencies apply a risk-based framework to remediati
 </figure>
 
 <div class="callout-box-left-icon border-right-1 padding-2 margin-bottom-2" style="background-color:#d9e8f6; border-color:#162E51;">
-  <div class="callout-box-img font-sans-3xl"><svg class="usa-icon" aria-hidden="true" focusable="false" role="img"><use href="/assets/images/icons/compare.svg"></use></svg>
+  <div class="callout-box-img font-sans-3xl"><svg class="usa-icon" aria-hidden="true" focusable="false" role="img"><use href="{{site.baseurl}}/assets/images/icons/compare.svg"></use></svg>
   </div>
   <div class="callout-box-text padding-left-2">The Testing and Remediation factor fell only slightly among the 57 agencies that reported both years (−0.10), but that figure conceals a concentrated pattern: the risk-based framework practice accounts for nearly the entire decline. The risk-based remediation framework question fell across all five ICT categories without exception: hardware −0.56, public web −0.56, documents −0.49, internal web −0.42, software −0.35 — dropping from 2.12 to 1.64 overall.</div>
 </div>
