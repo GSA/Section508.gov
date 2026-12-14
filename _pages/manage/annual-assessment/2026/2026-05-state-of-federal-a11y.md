@@ -693,43 +693,45 @@ When a public web page fails, the fallback is often likely a phone call. Users w
 
 <section id="top-public-webpage-defects-table" hidden>
   <div class="bg-white border-2px border-primary-lighter padding-3 shadow-2 radius-lg maxw-tablet tablet:margin-x-auto tablet:padding-x-9">
-    <table id="table-7" class="usa-table usa-table--borderless usa-table--striped">
-      <caption>Table 7: Most common public web page defects</caption>
-      <thead>
-        <tr>
-          <th scope="col">Top Public Web Page Defects</th>
-          <th scope="col" class="center"># of Occurrences (n=526)</th>
-          <th scope="col" class="center"># Agencies Reporting Defect (n=69)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <th scope="row">Info and Relationships (WCAG 1.3.1)</th>
-          <td class="center">130 (25%)</td>
-          <td class="center">24 (35%)</td>
-        </tr>
-        <tr>
-          <th scope="row">Name, Role, Value (WCAG 4.1.2)</th>
-          <td class="center">104 (20%)</td>
-          <td class="center">22 (32%)</td>
-        </tr>
-        <tr>
-          <th scope="row">Contrast (Minimum) (WCAG 1.4.3)</th>
-          <td class="center">98 (19%)</td>
-          <td class="center">24 (35%)</td>
-        </tr>
-        <tr>
-          <th scope="row">Non-Text Content (WCAG 1.1.1)</th>
-          <td class="center">88 (17%)</td>
-          <td class="center">22 (32%)</td>
-        </tr>
-        <tr>
-          <th scope="row">Link Purpose (in Context) (WCAG 2.4.4)</th>
-          <td class="center">70 (13%)</td>
-          <td class="center">17 (25%)</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="usa-table-container--scrollable" tabindex="0" role="region" aria-labelledby="table-7-caption">
+      <table id="table-7" class="usa-table usa-table--borderless usa-table--striped">
+        <caption id="table-7-caption">Table 7: Most common public web page defects</caption>
+        <thead>
+          <tr>
+            <th scope="col">Top Public Web Page Defects</th>
+            <th scope="col" class="center"># of Occurrences (n=526)</th>
+            <th scope="col" class="center"># Agencies Reporting Defect (n=69)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Info and Relationships (WCAG 1.3.1)</th>
+            <td class="center">130 (25%)</td>
+            <td class="center">24 (35%)</td>
+          </tr>
+          <tr>
+            <th scope="row">Name, Role, Value (WCAG 4.1.2)</th>
+            <td class="center">104 (20%)</td>
+            <td class="center">22 (32%)</td>
+          </tr>
+          <tr>
+            <th scope="row">Contrast (Minimum) (WCAG 1.4.3)</th>
+            <td class="center">98 (19%)</td>
+            <td class="center">24 (35%)</td>
+          </tr>
+          <tr>
+            <th scope="row">Non-Text Content (WCAG 1.1.1)</th>
+            <td class="center">88 (17%)</td>
+            <td class="center">22 (32%)</td>
+          </tr>
+          <tr>
+            <th scope="row">Link Purpose (in Context) (WCAG 2.4.4)</th>
+            <td class="center">70 (13%)</td>
+            <td class="center">17 (25%)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
@@ -807,43 +809,45 @@ HR, pay, and timekeeping systems appear in all five most common defects. These a
 
 <section id="top-internal-webpage-defects-table" hidden>
   <div class="bg-white border-2px border-primary-lighter padding-3 shadow-2 radius-lg maxw-tablet tablet:margin-x-auto tablet:padding-x-9">
-    <table id="table-8" class="usa-table usa-table--borderless usa-table--striped">
-      <caption>Table 8: Most common internal web page defects</caption>
-      <thead>
-        <tr>
-          <th scope="col">Top Internal Web Page Defects</th>
-          <th scope="col" class="center"># of Occurrences (n=377)</th>
-          <th scope="col" class="center"># Agencies Reporting Defect (n=69)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <th scope="row">Info and Relationships (WCAG 1.3.1)</th>
-          <td class="center">86 (23%)</td>
-          <td class="center">15 (22%)</td>
-        </tr>
-        <tr>
-          <th scope="row">Contrast (Minimum) (WCAG 1.4.3)</th>
-          <td class="center">81 (21%)</td>
-          <td class="center">21 (30%)</td>
-        </tr>
-        <tr>
-          <th scope="row">Keyboard (WCAG 2.1.1)</th>
-          <td class="center">81 (21%)</td>
-          <td class="center">17 (25%)</td>
-        </tr>
-        <tr>
-          <th scope="row">Link Purpose (in Context) (WCAG 2.4.4)</th>
-          <td class="center">70 (19%)</td>
-          <td class="center">15 (22%)</td>
-        </tr>
-        <tr>
-          <th scope="row">Focus Visible (WCAG 2.4.7)</th>
-          <td class="center">64 (17%)</td>
-          <td class="center">14 (20%)</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="usa-table-container--scrollable" tabindex="0" role="region" aria-labelledby="table-8-caption">
+      <table id="table-8" class="usa-table usa-table--borderless usa-table--striped">
+        <caption id="table-8-caption">Table 8: Most common internal web page defects</caption>
+        <thead>
+          <tr>
+            <th scope="col">Top Internal Web Page Defects</th>
+            <th scope="col" class="center"># of Occurrences (n=377)</th>
+            <th scope="col" class="center"># Agencies Reporting Defect (n=69)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Info and Relationships (WCAG 1.3.1)</th>
+            <td class="center">86 (23%)</td>
+            <td class="center">15 (22%)</td>
+          </tr>
+          <tr>
+            <th scope="row">Contrast (Minimum) (WCAG 1.4.3)</th>
+            <td class="center">81 (21%)</td>
+            <td class="center">21 (30%)</td>
+          </tr>
+          <tr>
+            <th scope="row">Keyboard (WCAG 2.1.1)</th>
+            <td class="center">81 (21%)</td>
+            <td class="center">17 (25%)</td>
+          </tr>
+          <tr>
+            <th scope="row">Link Purpose (in Context) (WCAG 2.4.4)</th>
+            <td class="center">70 (19%)</td>
+            <td class="center">15 (22%)</td>
+          </tr>
+          <tr>
+            <th scope="row">Focus Visible (WCAG 2.4.7)</th>
+            <td class="center">64 (17%)</td>
+            <td class="center">14 (20%)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
@@ -921,43 +925,45 @@ All five defects originate in authoring. Authors set structural tags, image desc
 
 <section id="top-public-documents-defects-table" hidden>
   <div class="bg-white border-2px border-primary-lighter padding-3 shadow-2 radius-lg maxw-tablet tablet:margin-x-auto tablet:padding-x-9">
-    <table id="table-9" class="usa-table usa-table--borderless usa-table--striped">
-      <caption>Table 9: Most common public-facing electronic document defects</caption>
-      <thead>
-        <tr>
-          <th scope="col">Top Public Document Defects</th>
-          <th scope="col" class="center"># of Occurrences (n=487)</th>
-          <th scope="col" class="center"># Agencies Reporting Defect (n=69)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <th scope="row">Info and Relationships (WCAG 1.3.1)</th>
-          <td class="center">147 (30%)</td>
-          <td class="center">24 (35%)</td>
-        </tr>
-        <tr>
-          <th scope="row">Non-text Content (WCAG 1.1.1)</th>
-          <td class="center">112 (23%)</td>
-          <td class="center">24 (35%)</td>
-        </tr>
-        <tr>
-          <th scope="row">Page Titled (WCAG 2.4.2)</th>
-          <td class="center">64 (13%)</td>
-          <td class="center">21 (30%)</td>
-        </tr>
-        <tr>
-          <th scope="row">Headings and Labels (WCAG 2.4.6)</th>
-          <td class="center">64 (13%)</td>
-          <td class="center">17 (25%)</td>
-        </tr>
-        <tr>
-          <th scope="row">Meaningful Sequence (WCAG 1.3.2)</th>
-          <td class="center">59 (12%)</td>
-          <td class="center">15 (22%)</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="usa-table-container--scrollable" tabindex="0" role="region" aria-labelledby="table-9-caption">
+      <table id="table-9" class="usa-table usa-table--borderless usa-table--striped">
+        <caption id="table-9-caption">Table 9: Most common public-facing electronic document defects</caption>
+        <thead>
+          <tr>
+            <th scope="col">Top Public Document Defects</th>
+            <th scope="col" class="center"># of Occurrences (n=487)</th>
+            <th scope="col" class="center"># Agencies Reporting Defect (n=69)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Info and Relationships (WCAG 1.3.1)</th>
+            <td class="center">147 (30%)</td>
+            <td class="center">24 (35%)</td>
+          </tr>
+          <tr>
+            <th scope="row">Non-text Content (WCAG 1.1.1)</th>
+            <td class="center">112 (23%)</td>
+            <td class="center">24 (35%)</td>
+          </tr>
+          <tr>
+            <th scope="row">Page Titled (WCAG 2.4.2)</th>
+            <td class="center">64 (13%)</td>
+            <td class="center">21 (30%)</td>
+          </tr>
+          <tr>
+            <th scope="row">Headings and Labels (WCAG 2.4.6)</th>
+            <td class="center">64 (13%)</td>
+            <td class="center">17 (25%)</td>
+          </tr>
+          <tr>
+            <th scope="row">Meaningful Sequence (WCAG 1.3.2)</th>
+            <td class="center">59 (12%)</td>
+            <td class="center">15 (22%)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
@@ -1015,33 +1021,35 @@ All three defects relate to audio descriptions. Two of the three are not about m
 
 <section id="top-public-video-defects-table" hidden>
   <div class="bg-white border-2px border-primary-lighter padding-3 shadow-2 radius-lg maxw-tablet tablet:margin-x-auto tablet:padding-x-9">
-    <table id="table-10" class="usa-table usa-table--borderless usa-table--striped">
-      <caption>Table 10: Most common public-facing video defects</caption>
-      <thead>
-        <tr>
-          <th scope="col">Top Public Video Defects</th>
-          <th scope="col" class="center"># of Occurrences (n=200)</th>
-          <th scope="col" class="center"># Agencies Reporting Defect (n=69)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <th scope="row">Audio Descriptions (Prerecorded) (WCAG 1.2.5)</th>
-          <td class="center">78 (39%)</td>
-          <td class="center">22 (32%)</td>
-        </tr>
-        <tr>
-          <th scope="row">Audio Description Controls (Section 508 36 CFR 1194 503.4.2)</th>
-          <td class="center">50 (25%)</td>
-          <td class="center">13 (19%)</td>
-        </tr>
-        <tr>
-          <th scope="row">User Controls for Captions and Audio Description (Section 508 36 CFR 1194 503.4)</th>
-          <td class="center">40 (20%)</td>
-          <td class="center">10 (14%)</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="usa-table-container--scrollable" tabindex="0" role="region" aria-labelledby="table-10-caption">
+      <table id="table-10" class="usa-table usa-table--borderless usa-table--striped">
+        <caption id="table-10-caption">Table 10: Most common public-facing video defects</caption>
+        <thead>
+          <tr>
+            <th scope="col">Top Public Video Defects</th>
+            <th scope="col" class="center"># of Occurrences (n=200)</th>
+            <th scope="col" class="center"># Agencies Reporting Defect (n=69)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Audio Descriptions (Prerecorded) (WCAG 1.2.5)</th>
+            <td class="center">78 (39%)</td>
+            <td class="center">22 (32%)</td>
+          </tr>
+          <tr>
+            <th scope="row">Audio Description Controls (Section 508 36 CFR 1194 503.4.2)</th>
+            <td class="center">50 (25%)</td>
+            <td class="center">13 (19%)</td>
+          </tr>
+          <tr>
+            <th scope="row">User Controls for Captions and Audio Description (Section 508 36 CFR 1194 503.4)</th>
+            <td class="center">40 (20%)</td>
+            <td class="center">10 (14%)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
