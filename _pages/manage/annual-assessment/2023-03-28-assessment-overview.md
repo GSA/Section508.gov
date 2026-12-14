@@ -40,7 +40,7 @@ exclude-changelog: true
 
 <div class="grid-row grid-gap padding-bottom-2">
   <div class="desktop:grid-col-3 display-flex flex-column flex-align-self-center">
-    <img alt="FY 2026 Governmentwide Section 508 Assessment Report Cover" src="{{site.baseurl}}/assets/images/assessment/fy26/fy26-cover.png" class="border" style="width:100%;" />
+    <img alt="FY 2026 Governmentwide Section 508 Assessment Report Cover" src="{{site.baseurl}}/assets/images/assessment/2026/fy26-cover.png" class="border" style="width:100%;" />
   </div>
   <div class="desktop:grid-col-9">
     <h3>FY 26 Governmentwide Section 508 Assessment</h3>
@@ -70,7 +70,7 @@ exclude-changelog: true
           <div class="box-heading"><strong>Interactive Governmentwide Section 508 Agency Performance</strong><hr></div>
           <div class="grid-row grid-gap">
             <div class="grid-col-12 tablet:grid-col-6 desktop:grid-col-4 text-center padding-y-1">
-                <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/fy26/figure-01.jpg" alt="" class="border-2px border-base-light shadow-2 padding-1"></div>
+                <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/2026/figure-01.jpg" alt="" class="border-2px border-base-light shadow-2 padding-1"></div>
             </div>
             <div class="grid-col-12 tablet:grid-col-6 desktop:grid-col-8"><p>Explore an interactive, filterable governmentwide scatterplot chart that shows accessibility assessment results by agency, with features that support year-over-year comparisons and data sonification.</p>
             <p><strong>Explore:</strong> <a href="{{site.baseurl}}/manage/section-508-assessment/interactive-agency-performance/">Interactive Agency Performance</a>.</p>

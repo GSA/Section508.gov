@@ -77,7 +77,7 @@ Decentralized models rely heavily on component-level execution. Across 11 agenci
 Strengthening governance frameworks to connect agency-wide leadership with component-level execution is critical to achieving consistent, scalable, and accountable ICT accessibility outcomes across the federal government. See Figure 14 for a breakdown of program structures across agencies.
 
 <div class="tablet:grid-col" style="margin: auto; max-width: 80%; text-align: center; padding: 10px 0px">
-   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/fy25/figure-14.jpg" alt="Doughnut chart showing types of agency Section 508 programs:  The majority or 36 agencies have a centralized agency-wide program, 18 have a decentralized agency-wide program, 5 do not have a Section 508 program and 1 agency did not respond. " aria-describedby="figure-14" class="border-2px border-base-light shadow-2 padding-1">
+   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/2025/figure-14.jpg" alt="Doughnut chart showing types of agency Section 508 programs:  The majority or 36 agencies have a centralized agency-wide program, 18 have a decentralized agency-wide program, 5 do not have a Section 508 program and 1 agency did not respond. " aria-describedby="figure-14" class="border-2px border-base-light shadow-2 padding-1">
    </div>
    <div class="font-mono-3xs margin-x-auto auto" style="max-width: 90%; text-align: center;"><span id="figure-14"><strong>Figure 14.</strong> Agency counts by types of Section 508 program.</span>
    </div>
@@ -121,7 +121,7 @@ Responses from 152 components from 12 parent agencies shows:
 Taken together with conformance outcomes, Figure 15 shows that there is a slight positive relationship between the average hours per week an agency Section 508 PM dedicates to program activities and the conformance outcomes for that agency. Agencies tend to have more conformant ICT when the Section 508 PM can dedicate more time to the Section 508 program.
 
 <div class="tablet:grid-col" style="margin: auto; max-width: 80%; text-align: center; padding: 10px 0px">
-   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/fy25/figure-15.jpg" alt="Line chart showing average agency Section 508 program management hours spent per week by conformance outcome. Agencies with very low conformance average 15 hours per week, low conformance average 14 hours, moderate conformance peaks at 21 hours, high conformance averages 16 hours, and very high conformance averages 18 hours. Overall, time spent generally increases as conformance outcomes increase." aria-describedby="figure-15" class="border-2px border-base-light shadow-2 padding-1">
+   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/2025/figure-15.jpg" alt="Line chart showing average agency Section 508 program management hours spent per week by conformance outcome. Agencies with very low conformance average 15 hours per week, low conformance average 14 hours, moderate conformance peaks at 21 hours, high conformance averages 16 hours, and very high conformance averages 18 hours. Overall, time spent generally increases as conformance outcomes increase." aria-describedby="figure-15" class="border-2px border-base-light shadow-2 padding-1">
    </div>
    <div class="font-mono-3xs margin-x-auto auto" style="max-width: 90%; text-align: center;"><span id="figure-15"><strong>Figure 15.</strong> Average agency Section 508 PM hours by conformance outcomes.</span>
    </div>
@@ -231,7 +231,7 @@ Of the 48 that have a policy:
 </ul>
 
 <div class="tablet:grid-col" style="margin: auto; max-width: 80%; text-align: center; padding: 10px 0px">
-   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/fy25/figure-16.jpg" alt="Agency count by what their agency-wide Section 508 policy contains: 35 agencies include documented processes for Section 508 issues and complaints; 20 include documented processes for Section 508 testing; 32 include authorities and roles and responsibilities; 34 make their policy publicly available. " aria-describedby="figure-16" class="border-2px border-base-light shadow-2 padding-1"></div>
+   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/2025/figure-16.jpg" alt="Agency count by what their agency-wide Section 508 policy contains: 35 agencies include documented processes for Section 508 issues and complaints; 20 include documented processes for Section 508 testing; 32 include authorities and roles and responsibilities; 34 make their policy publicly available. " aria-describedby="figure-16" class="border-2px border-base-light shadow-2 padding-1"></div>
    <div class="font-mono-3xs margin-x-auto auto" style="max-width: 90%; text-align: center;"><span id="figure-16"><strong>Figure 16.</strong> Agency count by elements contained in agency-wide Section 508 or ICT accessibility policy.</span></div>
 </div>
 
@@ -328,7 +328,7 @@ Under <a href="{{ site.baseurl }}/manage/laws-and-policies/section-508-law/">Sec
 Among the 60 reporting agencies, 47 agencies centralize Section 508 complaint processing at the agency or parent-level, while 10 agencies use a decentralized approach, allowing components to process complaints independently. **Three agencies reported that they do not perform any Section 508-related complaint activities.** Figure 17 illustrates the distribution of centralized and decentralized complaint processes.
 
 <div class="tablet:grid-col" style="margin: auto; max-width: 80%; text-align: center; padding: 10px 0px">
-   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/fy25/figure-17.jpg" alt="Doughnut chart of agency counts of types of complaint processes: The majority (47 agencies) have a centralized process performed at the agency level; 10 agencies have a decentralized process performed independently at the component level; and 3 agencies do not perform complaint activities." aria-describedby="figure-17" class="border-2px border-base-light shadow-2 padding-1">
+   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/2025/figure-17.jpg" alt="Doughnut chart of agency counts of types of complaint processes: The majority (47 agencies) have a centralized process performed at the agency level; 10 agencies have a decentralized process performed independently at the component level; and 3 agencies do not perform complaint activities." aria-describedby="figure-17" class="border-2px border-base-light shadow-2 padding-1">
    </div>
    <div class="font-mono-3xs margin-x-auto auto" style="max-width: 90%; text-align: center;"><span id="figure-17"><strong>Figure 17.</strong> Counts of types of Section 508 complaints processes.</span>
    </div>

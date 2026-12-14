@@ -22,7 +22,7 @@ exclude-changelog: true
 As Figure 4 shows, on average, about 23 percent of agencies did not test at least one of their top-viewed ICTs. This year's submission included less top-viewed ICT data because components did not submit their own data; instead, it was included in their parent agencies’ submissions. The top-viewed submissions only included the top five videos and top 10 web pages and electronic documents for the entire agency or parent agency. The submitted data indicates that agencies lack sufficient resources or capacity to conduct comprehensive testing of the ICT they procure, develop, maintain, or use.
 
 <div class="tablet:grid-col" style="margin: auto; max-width: 80%; text-align: center; padding: 10px 0px">
-   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/fy25/figure-4.jpg" alt="Stacked bar chart showing responses for top-viewed ICT:
+   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/2025/figure-4.jpg" alt="Stacked bar chart showing responses for top-viewed ICT:
 78% of agencies submitted results for public web pages and 22% did not test. 67% of agencies submitted results for intranet web pages while 23% did not test and 10% did not have intranet. 72% of agencies submitted results for electronic documents while 27% did not test and 1% did not have electronic documents. 67% of agencies submitted results for videos while 23% did not test and 10% did not have any videos. " aria-describedby="figure-4" class="border-2px border-base-light shadow-2 padding-1">
    </div>
    <div class="font-mono-3xs margin-x-auto auto" style="max-width: 90%; text-align: center;"><span id="figure-4"><strong>Figure 4.</strong> Percentage of responses for top-viewed ICT*</span>
@@ -115,7 +115,7 @@ The governmentwide Section 508 conformance overall for the top-viewed ICT is low
 </div>
 
 <div class="tablet:grid-col" style="margin: auto; max-width: 80%; text-align: center; padding: 10px 0px">
-   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/fy25/figure-5.jpg" alt="Bar chart of percent of top-viewed ICT that fully conforms showing 37% of public web pages fully conform; 41% of intranet web pages fully conform; 37% of electronic documents fully conform; and 45% of videos fully conform." aria-describedby="figure-5" class="border-2px border-base-light shadow-2 padding-1">
+   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/2025/figure-5.jpg" alt="Bar chart of percent of top-viewed ICT that fully conforms showing 37% of public web pages fully conform; 41% of intranet web pages fully conform; 37% of electronic documents fully conform; and 45% of videos fully conform." aria-describedby="figure-5" class="border-2px border-base-light shadow-2 padding-1">
    </div>
    <div class="font-mono-3xs margin-x-auto auto" style="max-width: 90%; text-align: center;"><span id="figure-5"><strong>Figure 5.</strong> Percentage of top-viewed ICT that fully conforms</span>
    </div>
