@@ -196,7 +196,7 @@ Among the agencies that perform acquisition activities, 31 (56 percent) reported
 </div>
 
 <div class="tablet:grid-col" style="margin: auto; max-width: 80%; text-align: center; padding: 10px 0px">
-   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/fy25/figure-8.jpg" alt="A secondary representation of agency Acquisition responses in a bar chart; see Table 7 for a tabular description of responses." aria-describedby="figure-8" class="border-2px border-base-light shadow-2 padding-1"></div>
+   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/2025/figure-8.jpg" alt="A secondary representation of agency Acquisition responses in a bar chart; see Table 7 for a tabular description of responses." aria-describedby="figure-8" class="border-2px border-base-light shadow-2 padding-1"></div>
    <div class="font-mono-3xs margin-x-auto auto" style="max-width: 90%; text-align: center;"><span id="figure-8"><strong>Figure 8.</strong> Agency responses for ICT acquisition activities.</span></div>
 </div>
 
@@ -309,7 +309,7 @@ The assessment asked agencies and components whether they track “Fundamental A
 Responses reveal a significant governmentwide gap. Approximately half of agencies and more than half of components reported no tracking process for these exceptions (Figure 9). Compounding this gap, approximately 67 percent of agencies and more than 70 percent of components reported that they do not create or maintain alternative means plans.
 
 <div class="tablet:grid-col" style="margin: auto; max-width: 80%; text-align: center; padding: 10px 0px">
-   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/fy25/figure-9.jpg" alt="Bar chart showing tracking mechanisms by exception type: 50% of agencies had a mechanism to track fundamental alteration exceptions whereas 50% did not; 53% of agencies had a method to track undue burden exceptions whereas 47% did not; 48% of agencies had a method to track best meets exceptions whereas 52% did not." aria-describedby="figure-9" class="border-2px border-base-light shadow-2 padding-1"></div>
+   <div class="margin-top-1"><img src="{{site.baseurl}}/assets/images/assessment/2025/figure-9.jpg" alt="Bar chart showing tracking mechanisms by exception type: 50% of agencies had a mechanism to track fundamental alteration exceptions whereas 50% did not; 53% of agencies had a method to track undue burden exceptions whereas 47% did not; 48% of agencies had a method to track best meets exceptions whereas 52% did not." aria-describedby="figure-9" class="border-2px border-base-light shadow-2 padding-1"></div>
    <div class="font-mono-3xs margin-x-auto auto" style="max-width: 90%; text-align: center;"><span id="figure-9"><strong>Figure 9.</strong> Percentage breakdown of agency tracking system by exception type.</span></div>
 </div>
 

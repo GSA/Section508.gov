@@ -798,7 +798,7 @@ exclude-changelog: true
     <h4 id="summary-of-resoruces" class="page-break-before">Summary of How Components Use Resources for Section 508 Activities</h4>
     <div class="grid-col-12">
       <div class="tablet:grid-col" style="margin: auto; max-width: 80%; text-align: center; padding: 10px 0px">
-        <div class="margin-top-1"><img id="img-comp-resources" src="{{site.baseurl}}/assets/images/assessment/fy25/dhs-resources.png" alt="" aria-describedby="figure-2" class="border-2px border-base-light shadow-2 padding-1">
+        <div class="margin-top-1"><img id="img-comp-resources" src="{{site.baseurl}}/assets/images/assessment/2025/dhs-resources.png" alt="" aria-describedby="figure-2" class="border-2px border-base-light shadow-2 padding-1">
         </div>
         <div class="font-mono-3xs margin-x-auto auto" style="max-width: 90%; text-align: center;"><span id="figure-2"><strong>Figure 2.</strong> How Components Use Resources for Section 508 Activities.</span>
         </div>
@@ -811,7 +811,7 @@ exclude-changelog: true
     <h4 id="average-policy-integration-outcomes">Average Policy Integration Outcomes: Parent Agency vs. Components</h4>
     <div class="grid-col-12 margin-bottom-6">
       <div class="tablet:grid-col" style="margin: auto; max-width: 75%; text-align: center; padding: 10px 0px">
-        <div class="margin-top-1"><img id="img-comp-integration" src="{{site.baseurl}}/assets/images/assessment/fy25/dhs-integration.png" alt="" aria-describedby="figure-3" class="border-2px border-base-light shadow-2 padding-1">
+        <div class="margin-top-1"><img id="img-comp-integration" src="{{site.baseurl}}/assets/images/assessment/2025/dhs-integration.png" alt="" aria-describedby="figure-3" class="border-2px border-base-light shadow-2 padding-1">
         </div>
         <div class="font-mono-3xs margin-x-auto auto" style="max-width: 90%; text-align: center;"><span id="figure-3"><strong>Figure 3.</strong> Parent Agency vs. Component Average Policy Integration Outcomes</span>
         </div>
@@ -1449,7 +1449,7 @@ exclude-changelog: true
           document.getElementById("agency-name").innerText = entity_data[i]["Agency name"];
           //Agency logo/seal and alt text
           if (entity_data[i]["Seal Image Source"] == "") {
-            document.getElementById("agency-seal").setAttribute("src", "{{site.baseurl}}/assets/images/assessment/fy23/image-placeholder.png");
+            document.getElementById("agency-seal").setAttribute("src", "{{site.baseurl}}/assets/images/assessment/2023/image-placeholder.png");
             } else {
               const altTextSeal = `Logo of ${entity_data[i]["Agency name"]}`;
               document.getElementById("agency-seal").setAttribute("src", entity_data[i]["Seal Image Source"]);
@@ -2197,7 +2197,7 @@ exclude-changelog: true
                   const componentSeal = document.getElementById(`component-seal-${suffix}`);
                   if (componentSeal) {
                     const sealSrc = (component["Seal Image Source"] ?? "").toString().trim();
-                    const fallbackSrc = `${baseURL}/assets/images/assessment/fy23/image-placeholder.png`;
+                    const fallbackSrc = `${baseURL}/assets/images/assessment/2023/image-placeholder.png`;
                     componentSeal.setAttribute("src", sealSrc || fallbackSrc);
                     componentSeal.setAttribute("alt", `Logo of ${(component["Component Name"] ?? "").toString().trim()}`);
                   }
@@ -2362,7 +2362,7 @@ exclude-changelog: true
 
           //Component Summary Figures
           if (componentRows.length > 0) {
-            const imgSrcPrefix = `${baseURL}/assets/images/assessment/fy25/`;
+            const imgSrcPrefix = `${baseURL}/assets/images/assessment/2025/`;
             const compResourcesImgSrc = `${imgSrcPrefix}${id.toLowerCase()}-resources.png`;
             const compIntegrationImgSrc = `${imgSrcPrefix}${id.toLowerCase()}-integration.png`;
 
