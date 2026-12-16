@@ -2,7 +2,7 @@
 layout: wide_events
 title: Highlights from the FY26 Governmentwide Section 508 Assessment | Webinar
 permalink: /event/best-practices-webinar-jan2027/
-description: Learn how FDIC uses ServiceNow to manage digital accessibility operations, including document remediation, Section 508 training, ICT testing, reasonable accommodations, and compliance reporting.
+description: Presenters from the General Services Administration will review an overview of the 2026 report to Congress, including the assessment criteria, survey results, and a highlight of key recommendations.
 start-date: #only fill in start date if the events spans multiple days
 end-date: 2027-01-19
 event-registration: https://www.accessibilityonline.org/ADA-Audio/session?id=111245
