@@ -113,8 +113,8 @@ Demonstrate your skills and stand out in your field with a certificate that prov
           <li><a href="{{site.baseurl}}/create/alternative-text/">Authoring Meaningful Alt Text</a></li>
           <li><a href="{{site.baseurl}}/create/captions-transcripts/">Captions and Transcripts</a></li>
           <li><a href="https://www.tpgi.com/color-contrast-checker/" target="_blank" rel="noopener" class="usa-link usa-link--external">Colour Contrast Analyser</a></li>
-          <li><a href="{{site.baseurl}}/create/documents/" target="_blank" rel="noopener">Create Accessible Documents</a></li>
-          <li><a href="{{site.baseurl}}/create/pdfs/" target="_blank" rel="noopener">Create Accessible PDFs</a></li>
+          <li><a href="{{site.baseurl}}/create/documents/">Create Accessible Documents</a></li>
+          <li><a href="{{site.baseurl}}/create/pdfs/">Create Accessible PDFs</a></li>
           <li><a href="{{site.baseurl}}/create/making-color-usage-accessible/">Making Color Usage Accessible</a></li>
           <li><a href="{{site.baseurl}}/training/courses/section-508-what-is-it/">Section 508: What Is It and Why Is It Important?</a></li>
           <li><a href="{{site.baseurl}}/create/synchronized-media/">Video and Other Synchronized Media</a></li>
