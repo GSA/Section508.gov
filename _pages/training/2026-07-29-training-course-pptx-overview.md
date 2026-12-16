@@ -116,17 +116,17 @@ Demonstrate your skills and stand out in your field with a certificate that prov
           <li><a href="{{site.baseurl}}/create/documents/" target="_blank" rel="noopener">Create Accessible Documents</a></li>
           <li><a href="{{site.baseurl}}/create/pdfs/" target="_blank" rel="noopener">Create Accessible PDFs</a></li>
           <li><a href="{{site.baseurl}}/create/making-color-usage-accessible/">Making Color Usage Accessible</a></li>
-          <li><a href="{{site.baseurl}}/training/online-course/section-508-what-is-it/">Section 508: What Is It and Why Is It Important?</a></li>
+          <li><a href="{{site.baseurl}}/training/courses/section-508-what-is-it/">Section 508: What Is It and Why Is It Important?</a></li>
           <li><a href="{{site.baseurl}}/create/synchronized-media/">Video and Other Synchronized Media</a></li>
           <li><a href="https://webaim.org/resources/contrastchecker/" target="_blank" rel="noopener" class="usa-link usa-link--external">WebAIM Contrast Checker</a></li>
         </ul>
       </li>
       <li>Microsoft Support
         <ul>
-          <li><a href="https://support.microsoft.com/en-us/office/add-a-background-picture-to-your-slides" target="_blank" rel="noopener" class="usa-link usa-link--external">Add a Background Picture</a></li>
-          <li><a href="https://support.microsoft.com/en-us/office/add-bullets-or-numbers-to-text" target="_blank" rel="noopener" class="usa-link usa-link--external">Add bullets or numbers to the text</a></li>
-          <li><a href="https://support.microsoft.com/en-us/office/customize-a-slide-master" target="_blank" rel="noopener" class="usa-link usa-link--external">Customize a Slide Master</a></li>
-          <li><a href="https://support.microsoft.com/en-us/office/create-or-edit-a-hyperlink" target="_blank" rel="noopener" class="usa-link usa-link--external">Create or edit a hyperlink</a></li>
+          <li><a href="https://support.microsoft.com/en-us/powerpoint/training/add-a-background-picture-to-your-slides" target="_blank" rel="noopener" class="usa-link usa-link--external">Add a Background Picture</a></li>
+          <li><a href="https://support.microsoft.com/en-us/powerpoint/add-bullets-or-numbers-to-text" target="_blank" rel="noopener" class="usa-link usa-link--external">Add bullets or numbers to the text</a></li>
+          <li><a href="https://support.microsoft.com/en-us/powerpoint/training/customize-a-slide-master" target="_blank" rel="noopener" class="usa-link usa-link--external">Customize a Slide Master</a></li>
+          <li><a href="https://support.microsoft.com/en-us/powerpoint/add-bullets-or-numbers-to-text" target="_blank" rel="noopener" class="usa-link usa-link--external">Create or edit a hyperlink</a></li>
         </ul>
       </li>
       <li>Google Support
