@@ -18,7 +18,7 @@ audience:
 resource-type: "Training"
 format: "HTML"
 created: 2018-05-08
-updated: 2026-12-07
+updated: 2026-12-15
 exclude-changelog: true #since we change this often, omitting from being in the whats new perpetually.
 ---
 The Office of Management and Budget’s guidance on Strengthening Digital Accessibility and the Management of Section 508 of the Rehabilitation Act (M-24-08), requires Federal agencies to report any changes to the designated agency-wide Section 508 program manager to OMB within 30 days.  To update an agency-wide Section 508 program manager, the agency CIO (or designee) should email <a href="mailto:section.508@gsa.gov?subject=Section 508 PM Update">section.508@gsa.gov</a> with the program manager’s name, government email address, and phone number. 
@@ -136,16 +136,12 @@ David Whittington - <david.j.whittington@census.gov>
 Alec Todd - <atodd@eda.gov>  
 ### International Trade Administration (ITA)
 Lois Mockbee - <lois.mockabee@trade.gov>  
-### Minority Business Development Agency (MBDA) 
-Brenda Jenkins - <bjenkins@doc.gov>  
 ### National Institute of Standards and Technology (NIST)
 Kathy Lynch - <kathy.lynch@nist.gov>  
 ### National Oceanic and Atmospheric Administration (NOAA)
 Jennifer Coletta - <jennifer.coletta@noaa.gov>  
-### National Technical Information Service (NTIS)
-Charlie Franz - <cfranz@ntia.doc.gov>  
 ### National Telecommunications and Information Administration (NTIA)
-Todd McKeever - <tmckeever@ntis.gov>  
+  
 * **First Responder Network Authority (FirstNet)**<br>Matthew Olenn - <matthew.olenn@firstnet.gov>  
 
 ### U.S. Patent and Trademark Office (USPTO)
@@ -438,11 +434,8 @@ Benjamin Jones - <benjamin.jones@usdoj.gov>
 Randy Abramson - <randy.abramson@usdoj.gov>  
 Imran Lodi (Deputy) - <imran.lodi@usdoj.gov>  
 ### Community Oriented Policing Services
-Donte Turner - <donte.turner@usdoj.gov>
-### Criminal Division
-Carlos Cruz - <carlos.cruz3@usdoj.gov>    
-### Drug Enforcement Administration (DEA)
-Thomas (Tom) Schlauch - <thomas.e.schlauch@usdoj.gov>  
+Donte Turner - <donte.turner@usdoj.gov>   
+### Drug Enforcement Administration (DEA)  
 Lisa Walbert - <lisa.k.walbert@usdoj.gov>  
 ### Environment & Natural Resources Division
 Joseph Groves - <joseph.groves@usdoj.gov>
@@ -492,10 +485,7 @@ Pamela Harrion - <pamela.harrion@usdoj.gov>
 ### Office of the Inspector General
 Maurice A. Jones - <maurice.a.jones@usdoj.gov>
 ### Office of Tribal Justice
-Pamela Harrion - <pamela.harrion@usdoj.gov>  
-### Office on Violence Against Women
-Tiyawna Duncan - <tiyawna.duncan@usdoj.gov>  
-Sybil 	Barksdale - <sybil.barksdale@usdoj.gov>   
+Pamela Harrion - <pamela.harrion@usdoj.gov>   
 ### Professional Responsibility Advisory Office
 Pamela Harrion - <pamela.harrion@usdoj.gov>  
 ### United States Marshals Service
@@ -774,7 +764,7 @@ Tekquell Watson - <twatson@imls.gov>
 
 ---
 ### Inter-American Foundation (IAF)
-Duleep Sali - <dsahi@iaf.gov>  
+Rebecca Nelson - <rnelson@iaf.gov>  
 
 ---
 
@@ -848,7 +838,6 @@ Mohamed Zaky (Deputy) - <mzaky@oge.gov>
 ---
 ### Office of Navajo and Hopi Indian Relocation (ONHIR)
 Diane Pratte - <dpratte@onhir.gov>  
-June Beyal (Deputy) - <jbeyal@onhir.gov>  
 
 ---
 ### Office of Special Counsel (OSC)
@@ -867,16 +856,8 @@ Angela Watkins - <watkins.angela@pbgc.gov>
 Marcelle Salley-Owens (Deputy) - <salley-owens.marcelle@pbgc.gov>  
 
 ---
-### Postal Regulatory Commission (PRC)  
-Stephen Perry - <stephen.perry@prc.gov>  
-
----
 ### Presidio Trust (PT)
 Tres Shepard - <tshepard@presidiotrust.gov>  
-
----
-### Privacy and Civil Liberties Oversight Board	(PCLOB)
-Richard	Morgan - <richard.morgan@pclob.gov>   
 
 ---
 
