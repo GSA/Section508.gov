@@ -36,7 +36,7 @@ exclude-changelog: true
       </div>
       <div class="usa-card__media usa-card__media--inset">
         <div class="usa-card__img">
-          <img src="{{site.baseurl}}/assets/images/thumbnails/onine-course-landing-meetings.jpg" alt="" class="radius-lg" />
+          <img src="{{site.baseurl}}/assets/images/thumbnails/online-course-landing-meetings.jpg" alt="" class="radius-lg" />
         </div>
       </div>
       <div class="usa-card__body">

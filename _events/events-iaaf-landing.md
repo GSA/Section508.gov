@@ -23,7 +23,7 @@ format: HTML
 custom-script: 
 - accordion-management.js
 created: 2014-01-01
-updated: 2026-05-27
+updated: 2026-12-16
 exclude-changelog: true
 ---
 
@@ -32,11 +32,8 @@ exclude-changelog: true
 ## About IAAF
 The annual Interagency Accessibility Forum (IAAF) provides a venue for federal accessibility professionals, buyers, developers, designers, project managers, leadership and many others to exchange best practices in managing and implementing digital accessibility standards and reporting required by Section 508 of the Rehabilitation Act of 1973, as amended (29 U.S.C. §§ 794d and 794d-1).
 
-## 2026 IAAF
-The 2026 Interagency Accessibility Forum (IAAF), built on the theme **Future-Ready Accessibility: Preparing Government for What's Next**, was held on Thursday, May 21 and Friday, May 22, 2026. The event was be a hybrid event, offering limited in-person attendance at the GSA Headquarters building, along with virtual attendance for those unable to join us in-person. This year's IAAF was hosted by the Government-wide IT Accessibility Program within the Office of Government-wide Policy (OGP) at the General Services Administration (GSA), and co-sponsored by the U.S. Access Board (USAB) in collaboration with the Federal Deposit Insurance Corporation (FDIC) and other federal agencies. 
-
-
-Presenters and panelists covered a wide range of Section 508-related subjects, including agency compliance updates, project management strategies for accessibility assessments, procurement of accessible technology, regulatory differences, tools like ART and SRT, and broader efforts to promote digital access to government information.
+## 2027 IAAF
+The 2027 Interagency Accessibility Forum (IAAF) is planned for Tuesday, May 4, through Thursday, May 6, 2027. The General Services Administration (GSA) will host the event, with the U.S. Access Board (USAB). Planning is underway, and additional details will be announced as they are finalized. 
 
 To download presentations from this and prior events, visit the <a href="{{site.baseurl}}/iaaf/archives/">Interagency Accessibility Forum (IAAF) Archives</a>. 
 

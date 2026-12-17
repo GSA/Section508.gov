@@ -228,6 +228,8 @@ training:
         url: 'training/courses/accessible-for-executives/'
       - name: "Accessible Meetings for Hosts & Presenters"
         url: 'training/courses/accessible-meetings/'
+      - name: "Microsoft PowerPoint Accessibility"
+        url: 'training/courses/microsoft-powerpoint-accessibility/'
       - name: "Microsoft Word Accessibility Overview"
         url: 'training/courses/microsoft-word-accessibility-overview/'
       - name: "Microsoft Word for Document Designers"
