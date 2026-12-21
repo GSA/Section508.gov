@@ -219,10 +219,10 @@ manage:
 training:
   - name: Training, Tools & Events
     url: 'training/'
-  - name: Online Training Courses
+  - name: Online Courses
     url: '#'
     children:
-      - name: Online Training Courses Overview
+      - name: Online Course Catalog
         url: 'training/courses/'
       - name: "Accessibility of ICT for Government Executives"
         url: 'training/courses/accessible-for-executives/'
@@ -246,10 +246,10 @@ training:
         url: 'training/courses/#federal-acquisition-institute'
       - name: "Add GSA's Training to Your Agency LMS"
         url: 'training/courses/add-our-training-to-your-lms/'
-  - name: Training Videos Library
+  - name: Training Videos
     url: '#'
     children:
-      - name: "Training Videos Library Overview"
+      - name: "Training Video Catalog"
         url: 'training/videos/'
       - name: "Accessibility Requirements Tool"
         url: '#'

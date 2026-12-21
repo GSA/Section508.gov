@@ -34,7 +34,7 @@ updated:
       </div>
       <div class="usa-card__media usa-card__media--inset">
         <div class="usa-card__img">
-          <img src="{{site.baseurl}}/assets/images/thumbnails/online-course-landing-pptx-overview.jpg" alt="" class="radius-lg" />
+          <img src="{{site.baseurl}}/assets/images/thumbnails/online-course-landing-pptx.jpg" alt="" class="radius-lg" />
         </div>
       </div>
       <div class="usa-card__body">

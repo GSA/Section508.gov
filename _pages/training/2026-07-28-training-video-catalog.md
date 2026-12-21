@@ -2,7 +2,7 @@
 layout: page
 sidenav: true
 type: training
-title: Training Video Library
+title: Training Video Catalog
 permalink: training/videos/
 description: pending
 disclaimer: true
