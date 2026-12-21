@@ -20,7 +20,7 @@ resource-type:
 - Process & How-To
 format: HTML
 created: 2025-07-16
-updated: 2026-09-14
+updated: 2026-12-16
 exclude-changelog: true
 ---
 Federal agencies have a simple, cost-effective way to provide foundational accessibility training to their entire workforce. The Government-wide IT Accessibility Program in the General Services Administration (GSA), provides a no-cost solution to support Section 508 awareness and compliance through a reusable, government-branded e-learning course.
@@ -57,6 +57,8 @@ Agencies that enter into the MOU receive:
     <div class="usa-icon-list__content">Access to future updates</div>
   </li>
 </ul>
+
+Agencies can also access Accessibility Conformance Reports (ACRs) for available training courses through the [ACR Library]({{site.baseurl}}/accessibility-conformance-reports/). These reports provide information about the accessibility of the training materials and can help agencies evaluate them for use in their own learning environments.
 
 ## How to Get Started
 <ul id="Set List ID" class="usa-icon-list tablet:grid-col">

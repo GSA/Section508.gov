@@ -2,7 +2,7 @@
 layout: page
 sidenav: true
 type: training
-title: Online Training Courses Overview
+title: Online Course Catalog
 permalink: training/courses/
 description: Access self-paced online courses to learn how to buy, build, use and maintain Section 508 conformant digital solutions..
 disclaimer: true
@@ -30,10 +30,10 @@ resource-type:
 - Training
 format: HTML
 created: 2026-07-28
-updated: 2026-11-12
+updated: 2026-12-21
 exclude-changelog: true
 ---
-The Section 508 Online Training Courses Library provides self-paced courses on digital accessibility, accessible ICT, Section 508 requirements, and accessibility best practices. Learn how to apply accessibility throughout the technology lifecycle, from acquisition and development to content creation and testing.
+The Section 508 Online Training Courses library provides self-paced courses on digital accessibility, accessible ICT, Section 508 requirements, and accessibility best practices. Learn how to apply accessibility throughout the technology lifecycle, from acquisition and development to content creation and testing.
 
 <div class="grid-col-12 summary-box margin-bottom-3">
     <ul id="Set List ID" class="usa-icon-list tablet:grid-col">
@@ -57,6 +57,10 @@ The Section 508 Online Training Courses Library provides self-paced courses on d
       <div class="usa-icon-list__icon text-green"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{site.baseurl}}/assets/images/sprite.svg#school"></use></svg></div>
       <div class="usa-icon-list__content"><h3><a href="{{site.baseurl}}/training/courses/micro-purchases/">Micro-Purchases and Section 508 Requirements</a></h3>How to make micro-purchases that conform with the Revised 508 Standards, including how the requirements apply to micro-purchases of hardware, software, and other ICT. (FAI Course ID: FAC 047)</div>
   </li>  
+  <li class="usa-icon-list__item" id="ms-word-overview">
+      <div class="usa-icon-list__icon text-green"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#school"></use></svg></div>
+      <div class="usa-icon-list__content"><h3><a href="{{site.baseurl}}/training/courses/microsoft-powerpoint-accessibility/">Microsoft PowerPoint Accessibility</a></h3> The first of a two-part series, this course covers foundational accessibility practices, including creating effective headings and lists, using color appropriately, identifying document language, applying descriptive file names, and testing documents before distribution.</div>
+  </li>
   <li class="usa-icon-list__item" id="ms-word-overview">
       <div class="usa-icon-list__icon text-green"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#school"></use></svg></div>
       <div class="usa-icon-list__content"><h3><a href="{{site.baseurl}}/training/courses/microsoft-word-accessibility-overview/">Microsoft Word Accessibility Overview</a></h3> The first of a two-part series, this course covers foundational accessibility practices, including creating effective headings and lists, using color appropriately, identifying document language, applying descriptive file names, and testing documents before distribution.</div>

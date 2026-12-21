@@ -105,7 +105,7 @@ Demonstrate your skills and stand out in your field with a certificate that prov
 <ol class="usa-icon-list tablet:grid-col">
   <li class="usa-icon-list__item">
       <div class="usa-icon-list__icon text-green"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#check_circle"></use></svg></div>
-      <div class="usa-icon-list__content">By selecting "Open Course," you can earn a downloadable PDF certificate after completing the course and passing the required five-quesiton quiz with a score of at least 80%.</div>
+      <div class="usa-icon-list__content">By selecting "Open Course," you can earn a downloadable PDF certificate after completing the course and passing the required five-question quiz with a score of at least 80%.</div>
   </li>
   <li class="usa-icon-list__item">
       <div class="usa-icon-list__icon text-red"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#cancel"></use></svg></div>
