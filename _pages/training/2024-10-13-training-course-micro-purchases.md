@@ -21,7 +21,7 @@ resource-type:
 - Training
 format: HTML
 created: 2024-10-15
-updated: 2026-11-17
+updated: 2026-12-22
 exclude-changelog: true
 ---
 <ul class="usa-card-group margin-bottom-neg-3">
@@ -56,6 +56,9 @@ exclude-changelog: true
 **Duration:** 30 minutes  
 **Difficulty Level:** Intermediate  
 **Version:** 3.0.2 (Nov 2026)  
+
+## Who should take this course?
+**Section 508 requirements apply to all information and communication technology (ICT) procured or used by the federal government.** You should take this course if you are involved in the acquisition, procurement, approval, or management of ICT for the federal government, such as a Government Purchase Cardholder, Requiring Official, Section 508 Program Manager or Subject Matter Expert (SME), Contracting Officer (CO), Contracting Officer’s Representative (COR), Contract Specialist, or Approving Official.
 
 ## What Will I Learn in This Course?
 By understanding and implementing Section 508 requirements properly, you can help ensure people with disabilities have equal access to ICT, and that your organization complies with all legal requirements for accessibility.
@@ -168,7 +171,7 @@ Demonstrate your skills and stand out in your field with a certificate that prov
       </li>
       <li class="usa-icon-list__item">
         <div class="usa-icon-list__icon text-orange"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#event"></use></svg></div>
-        <div class="usa-icon-list__content"><strong>v1.0.0 - Jan 2013| New Release:</strong> Initial release of the course with core lessons, practice quizzes, and foundational learning.</div>
+        <div class="usa-icon-list__content"><strong>v1.0.0 - Jan 2013 | New Release:</strong> Initial release of the course with core lessons, practice quizzes, and foundational learning.</div>
       </li>
     </ul>
   </div>
@@ -180,7 +183,7 @@ Demonstrate your skills and stand out in your field with a certificate that prov
     <ul class="usa-icon-list tablet:grid-col">
       <li class="usa-icon-list__item">
         <div class="usa-icon-list__icon text-orange"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#event"></use></svg></div>
-        <div class="usa-icon-list__content">Visit <a href="{{site.baseurl}}/training/courses/add-our-training-to-your-lms/">Add GSA’s Section 508 Training Courses to Your LMS</a> to learn how to give your workforce access to this and other free, self-paced Section 508 training courses through your agency’s Learning Management System.</div>
+        <div class="usa-icon-list__content">Visit <a href="{{site.baseurl}}/training/courses/add-our-training-to-your-lms/">Add GSA’s Section 508 Training Courses to Your LMS</a> to learn how to give your workforce access to this and other free, self-paced Section 508 training courses through your government agency’s Learning Management System.</div>
       </li>
     </ul>
   </div>

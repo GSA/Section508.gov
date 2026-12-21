@@ -6,8 +6,6 @@ title: The State of Federal Digital Accessibility and Key Findings from the FY26
 permalink: blog/understanding-fy26-assessment/
 description: The General Services Administration (GSA) recently released the FY26 Governmentwide Section 508 Assessment, continuing an effort mandated by Congress to evaluate the accessibility of federal agencies; digital content and compliance with Section 508 of the Rehabilitation Act.
 tags: Policy-and-Management
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience:
 - Agency Heads
 - Federal Employees
@@ -22,7 +20,8 @@ resource-type:
 - Blog
 format: HTML
 created: 2026-12-11
-updated:
+updated: 
+featured: true
 ---
 The General Services Administration's (GSA) Governmentwide IT Accessibility Program, in partnership with the Office of Management and Budget (OMB) and the U.S. Access Board, conducted the <a href="{{site.baseurl}}/manage/section-508-assessment/2026/message-from-gsa-administrator/">congressionally mandated FY26 Governmentwide Section 508 Assessment</a> to measure federal progress in implementing accessible technology. This annual assessment evaluates how well agencies meet Section 508 requirements when developing, buying, maintaining, and using Information and Communications Technology (ICT).
 

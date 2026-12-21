@@ -65,7 +65,7 @@ Agencies can also access Accessibility Conformance Reports (ACRs) for available 
   <li class="usa-icon-list__item">
     <div class="usa-icon-list__icon text-blue"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#mail_outline"></use></svg></div>
     <div class="usa-icon-list__content">
-        Contact our team at <a href="mailto:Section.508@gsa.gov?subject=Online Training Course Inquiry" target="_blank">Section.508@gsa.gov</a> for information or to request course materials.
+        Government agencies interested in sharing these courses with their workforce can contact our team at <a href="mailto:Section.508@gsa.gov?subject=Online Training Course Inquiry" target="_blank">Section.508@gsa.gov</a> for information or to request course materials.
     </div>
   </li>
 </ul>

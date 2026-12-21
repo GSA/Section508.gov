@@ -417,12 +417,12 @@ training:
         url: 'training/alt-text/what-is-alternative-text/'
   - name: Events
     url: 'events/'
+  - name: Event Presentations and Materials
+    url: 'training/presentations-materials/'
   - name: IAAF 
     url: 'iaaf/'
   - name: IAAF Archives
     url: 'iaaf/archives/'
-  - name: Presentations and Workshop Materials
-    url: 'training/presentations-workshops/'
   - name: Section 508 Tools
     url: '#'
     children:

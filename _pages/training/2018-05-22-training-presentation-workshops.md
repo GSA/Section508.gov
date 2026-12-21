@@ -2,13 +2,15 @@
 layout: page
 sidenav: true
 type: training
-title: Accessibility Presentations and Workshop Materials
-permalink: training/presentations-workshops/
+title: Accessibility Event Presentations and Materials
+permalink: training/presentations-materials/
 description: Access downloadable presentations and workshop materials from IT Accessibility Community Meetings, IAAF and other GSA hosted events.
-description-alt: Adds USCIS presentation for Oct 13th IT Accessibility Community Meeting.
+description-alt: Renames and repositions "Accessibility Presentations and Workshop Materials" to better reflect its focus on event materials.
 redirect_from:
-- csun2024/
+- training/presentations-workshops/
 - training/presentations-workshops/2018-interagency-accessibility-forum/
+- csun2024/
+- csun/
 audience:
 - Members of the Public
 - Policy and Law Makers
@@ -21,8 +23,8 @@ resource-type:
 - Blog
 format: HTML
 created: 2018-05-22
-updated: 2026-12-07
-exclude-changelog: true
+updated: 2026-12-20
+exclude-changelog:
 ---
 The information on this page includes available resources and captioned text files 
 

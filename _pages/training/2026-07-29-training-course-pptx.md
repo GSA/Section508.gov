@@ -5,7 +5,7 @@ type: training
 title: Microsoft PowerPoint Accessibility
 title-alt: Microsoft PowerPoint Accessibility Online-Training Course
 permalink: training/courses/microsoft-powerpoint-accessibility/
-description: "Learn how to create and deliver accessible Microsoft PowerPoint presentations that meet Section 508 requirements. Organize slide layouts and reading order, format titles, text, tables, and graphics, and use color and animation accessibly. Set the presentation language, choose a descriptive file name, and test accessibility before sharing your slides as a PowerPoint file or PDF."
+description: Learn how to create and deliver accessible Microsoft PowerPoint presentations that meet Section 508 requirements. Organize slide layouts and reading order, format titles, text, tables, and graphics, and use color and animation accessibly. Set the presentation language, choose a descriptive file name, and test accessibility before sharing your slides as a PowerPoint file or PDF.
 disclaimer: true
 audience:
 - Communications Specialists
@@ -23,8 +23,8 @@ subtopic:
 resource-type:
 - Training
 format: HTML
-created: 2026-12-16
-updated: 
+created: 2026-12-21
+updated:
 ---
 <ul class="usa-card-group margin-bottom-neg-3">
   <li class="usa-card usa-card--flag flex-1 usa-card--media-right">
@@ -150,7 +150,7 @@ Demonstrate your skills and stand out in your field with a certificate that prov
     <ul class="usa-icon-list tablet:grid-col">
       <li class="usa-icon-list__item">
         <div class="usa-icon-list__icon text-orange"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#event"></use></svg></div>
-        <div class="usa-icon-list__content"><strong>v1.0.0 - Dec 2026| New Release:</strong> Initial release of course with core lessons, practice quizzes, and foundational learning.</div>
+        <div class="usa-icon-list__content"><strong>v1.0.0 - Dec 2026 | New Release:</strong> Initial release of course with core lessons, practice quizzes, and foundational learning.</div>
       </li>
     </ul>
   </div>
@@ -162,7 +162,7 @@ Demonstrate your skills and stand out in your field with a certificate that prov
     <ul class="usa-icon-list tablet:grid-col">
       <li class="usa-icon-list__item">
         <div class="usa-icon-list__icon text-orange"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#event"></use></svg></div>
-        <div class="usa-icon-list__content">Visit <a href="{{site.baseurl}}/training/courses/add-our-training-to-your-lms/">Add GSA’s Section 508 Training Courses to Your LMS</a> to learn how to give your workforce access to this and other free, self-paced Section 508 training courses through your agency’s Learning Management System.</div>
+        <div class="usa-icon-list__content">Visit <a href="{{site.baseurl}}/training/courses/add-our-training-to-your-lms/">Add GSA’s Section 508 Training Courses to Your LMS</a> to learn how to give your workforce access to this and other free, self-paced Section 508 training courses through your government agency’s Learning Management System.</div>
       </li>
     </ul>
   </div>
