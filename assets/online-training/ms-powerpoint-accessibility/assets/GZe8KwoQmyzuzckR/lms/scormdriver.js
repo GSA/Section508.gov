@@ -3447,7 +3447,7 @@ function SCORM2004_GetBucketInfo(strBucketId){
 
         section = new String(sectionArray[section]);
 
-        section = section.replace("}", "");
+        section = section.replace(/}/g, "");
 
         if (section.indexOf("totalSpace", 0) == 0){
             WriteToDebug("Found total space");
@@ -8963,10 +8963,10 @@ function FormAICCInteractionsData(){
             strLatency = ConvertMilliSecondsToSCORMTime(tempLatency, false);
         }
 
-        strInteractions += '"' + AICC_CourseID.replace("\"", "") + '","' + AICC_Student_ID.replace("\"", "") + '","' + AICC_LESSON_ID.replace("\"", "") + '","' +
-                           strDate + '","' + strTime + '","' + AICC_aryInteractions[i][AICC_INTERACTIONS_ID].replace("\"", "") + '",' +
-                           '""' + ',"' + AICC_aryInteractions[i][AICC_INTERACTIONS_TYPE] + '","' + strCorrectResponse.replace("\"", "") + '","' +
-                           strResponse.replace("\"", "") + '","' + strResult + '","' +
+        strInteractions += '"' + AICC_CourseID.replace(/"/g, "") + '","' + AICC_Student_ID.replace(/"/g, "") + '","' + AICC_LESSON_ID.replace(/"/g, "") + '","' +
+                           strDate + '","' + strTime + '","' + AICC_aryInteractions[i][AICC_INTERACTIONS_ID].replace(/"/g, "") + '",' +
+                           '""' + ',"' + AICC_aryInteractions[i][AICC_INTERACTIONS_TYPE] + '","' + strCorrectResponse.replace(/"/g, "") + '","' +
+                           strResponse.replace(/"/g, "") + '","' + strResult + '","' +
                            AICC_aryInteractions[i][AICC_INTERACTIONS_WEIGHTING] + '","' + strLatency + '"\r\n';
     }
 
