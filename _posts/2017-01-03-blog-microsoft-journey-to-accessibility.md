@@ -6,8 +6,6 @@ title: Microsoft’s Journey to Accessibility
 permalink: blog/microsoft-journey-to-accessibility/
 description: On December 6, 2016, Accessibility Program Managers from the Microsoft Engineering Team facilitated an all-day training event for Federal Section 508 Program Managers, to showcase accessibility features in Microsoft products.
 tags: Design-and-Develop
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 disclaimer: true
 audience:
 - Chief Information Officers (CIO)

@@ -6,8 +6,6 @@ title: New Microsoft Word Accessibility Courses Help You Create Accessible Docum
 permalink: blog/new-accessible-document-courses/
 description: Learn how to create accessible Microsoft Word documents with two new self-paced courses covering accessibility fundamentals and advanced document design.
 tags: Content-Creation
-social_img: "assets/images/social-media-og-image.jpg"
-social_img_alt: "GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience:
 - Communications Specialists
 - Content Creators

@@ -6,8 +6,6 @@ title: DHS Trusted Tester Program Updates
 permalink: blog/DHS-Trusted-Tester-Program-Updates/
 description: In April 2018, the Department of Homeland Security announced some updates coming to the Trusted Tester Program, to align with recent updates to the Revised 508 Standards.
 tags: Testing
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience: 
 - IT Accessibility Program Staff
 - IT Program & Project Managers

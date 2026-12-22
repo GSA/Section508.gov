@@ -6,8 +6,6 @@ title: "Accessibility News: The Section 508 Update"
 permalink: blog/accessibility-news-the-section-508-Update/
 description: In January 2017, the <a href="https://www.access-board.gov/">U.S. Access Board</a> published a <a href="https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-ict-refresh/final-rule">final rule</a> updating accessibility requirements for information and communication technology (ICT) covered by Section 508 of the <a href="https://www.access-board.gov/the-board/laws/rehabilitation-act-of-1973">Rehabilitation Act of 1973</a>.
 tags: Policy-and-Management
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience: 
 - Members of the Public
 - Policy and Law Makers

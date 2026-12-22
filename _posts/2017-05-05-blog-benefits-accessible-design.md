@@ -6,8 +6,6 @@ title: Benefits of Accessible Design
 permalink: blog/benefits-accessible-design/
 description: "According to the World Bank, <a href=\"http://www.worldbank.org/en/topic/disability/overview\">approximately one billion people worldwide live with a disability</a>, making up the <b>world's largest minority.</b> Designing from an accessibility-first standpoint has the potential to benefit all stakeholders, not just people with disabilities."
 tags: Design-and-Develop
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience:
 - Designers
 - Developers

@@ -6,8 +6,6 @@ title: Section508.gov Is Moving to Federalist
 permalink: blog/section-508-website-refresh/
 description: "August 30, 2021 - The GSA Government-wide IT Accessibility Program team is excited to announce that we are preparing a new look for Section508.gov and the Accessibility Requirements Tool (ART) as we move to <a href=\"https://cloud.gov/pages/\">Cloud.gov Pages</a> - a publishing platform for modern <a href=\"https://digital.gov/resources/delivering-digital-first-public-experience\">21st Century IDEA</a> websites."
 tags: Events
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience:
 - Federal Employees
 - IT Program & Project Managers

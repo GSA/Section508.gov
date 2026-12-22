@@ -6,8 +6,6 @@ title: Celebrate Global Accessibility Awareness Day 2017
 permalink: blog/celebrate-global-accessibility-awareness-day-2017/
 description: "The Government-wide Section 508 Program at GSA is pleased to recognize <a href=\"https://accessibility.day/\">Global Accessibility Awareness Day (GAAD)</a> today, May 18th."
 tags: Events
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience:
 - Executive Leadership (CXO)
 - Members of the Public

@@ -6,8 +6,6 @@ title: GSA Celebrates Disability Employment Awareness Month at 2017 Interagency 
 permalink: blog/GSA-Celebrates-Disability-Employment-Awareness-Month/
 description: In celebration of National Disability Employment Awareness Month (NDEAM), the U.S. General Services Administration (GSA) held its fourth annual Interagency Accessibility Forum on October 13, 2017.
 tags: Events
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience: 
 - Members of the Public
 - Section 508 Program Managers

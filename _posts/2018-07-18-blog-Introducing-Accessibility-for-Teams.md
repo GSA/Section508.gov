@@ -6,27 +6,24 @@ title: Introducing Accessibility for Teams
 permalink: blog/Introducing-Accessibility-for-Teams/
 description: Accessibility is a crucial part of government product design.
 tags: Design-and-Develop
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 disclaimer: true
-audience: 
+audience:
 - Content Creators
 - Developers
 - Federal Employees
 - IT Program & Project Managers
 - Section 508 Program Managers
-topic: 
+topic:
 - Develop
-subtopic: 
+subtopic:
 - Guidance
-resource-type: 
+resource-type:
 - Blog
 format: HTML
 created: 2018-07-18
 updated: 2026-07-10
 exclude-changelog: true
 ---
-
 Accessibility is a crucial part of government product design. First,&nbsp;[it&rsquo;s the law][1]. Federal agencies face legal consequences when they don&rsquo;t meet accessibility requirements. Second, it affects us all. Whether you have a motor disability, you sprained your wrist playing dodgeball, you need a building to have a ramp for your wheelchair or stroller, or you literally just have your hands full, we all find ourselves unable to do certain things at different points in our lives. Accessible products are better products for everyone.
 
 But accessibility is hard: It comes across as a set of complex rules that are hard to follow. Not everyone feels confident that they&rsquo;re doing it right. It&rsquo;s difficult to prioritize alongside other work and project needs. How do you make sure you&rsquo;re building products that are accessible and inclusive?

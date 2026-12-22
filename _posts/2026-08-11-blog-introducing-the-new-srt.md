@@ -7,8 +7,6 @@ permalink: blog/introducing-the-new-srt/
 description: Discover the updated Solicitation Review Tool—a dedicated platform that checks draft - and published - federal solicitations to make sure they include the required Section 508 accessibility language.
 description-alt: Launched the updated Solicitation Review Tool with improved AI search and review functionality
 tags: Acquisition
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 disclaimer: false
 audience: 
 - Buyers
