@@ -5,11 +5,8 @@ type: article
 title: 'How the General Services Administration Developed and Tested Accessible E-Learning Training'
 disclaimer: true
 tags: Design-and-Develop #choose one or more (comma separated): Accessibility-Bytes, Acquisition, Content-Creation, Design-and-Develop, Events, Policy-and-Management, Testing 
-social_img:
 created: 2025-01-10
 description: "The General Services Administration (GSA) Governmentwide IT Accessibility Program shares how they developed and tested e-learning training programs to enhance workforce education. It highlights the methodologies used, key challenges faced, and the innovative solutions implemented to ensure effective learning outcomes."
-contributors: 
-redirect_from:
 ---
 In January 2024, the General Services Administration (GSA) added the self-paced E-learning course, [Section 508: What Is It and Why Is It Important?]({{site.baseurl}}/training/courses/section-508-what-is-it/), to the required annual training curriculum for all GSA employees. This course provides a basic overview of how Section 508 supports accessibility and informs employees from GSA and multiple other agencies how they can help make agency information accessible to all employees and members of the public.
 

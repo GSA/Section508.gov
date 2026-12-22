@@ -6,8 +6,6 @@ title: Microsoft Enhances Tests for Accessibility
 permalink: blog/microsoft-enhances-tests-accessibility/
 description: Section 508’s Coordinators are often asked about ways to test technology for accessibility. Over the last year, Microsoft has worked to make this easier for its customers.
 tags: Testing
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience:
 - Chief Information Officers (CIO)
 - Content Creators

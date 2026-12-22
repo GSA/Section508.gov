@@ -1,22 +1,26 @@
 ---
 layout: post
+sidenav: true
 type: article
-title: 'Understanding Federal ICT Accessibility Outcomes: Key Findings from the FY25 Governmentwide Section 508 Assessment'
+title: "Understanding Federal ICT Accessibility Outcomes: Key Findings from the FY25 Governmentwide Section 508 Assessment"
 permalink: blog/understanding-fy25-assessment/
-redirect_from:
-description: "The General Services Administration (GSA) recently released the FY25 Governmentwide Section 508 Assessment, continuing an effort mandated by Congress to evaluate the accessibility of federal agencies&#39; digital content and compliance with Section 508 of the Rehabilitation Act."
-tags: Policy-and-Management #choose one or more (space separated): Accessibility-Bytes Acquisition Content-Creation Design-and-Develop Events Policy-and-Management Testing
-topic: "Law"
-sub-topic: "Statute & Regulation"
+description: "\"The General Services Administration (GSA) recently released the FY25 Governmentwide Section 508 Assessment, continuing an effort mandated by Congress to evaluate the accessibility of federal agencies&"
+tags: Policy-and-Management
 audience:
-- "Members of the Public"
-- "Agency Heads"
-- "Section 508 Program Managers"
-- "Policy and Law Makers"
-- "Federal Employees"
-resource-type: "Blog"
-format: "HTML"
+- Agency Heads
+- Federal Employees
+- Members of the Public
+- Policy and Law Makers
+- Section 508 Program Managers
+topic:
+- Law
+subtopic:
+- Statute & Regulation
+resource-type:
+- Blog
+format: HTML
 created: 2026-03-02
+updated: 
 ---
 <div class="tablet:grid-col" style="margin: auto; max-width: 100%; text-align: center; padding: 10px 0px" style="float:right;">
    <div class="margin-top-1"><a href="{{site.baseurl}}/manage/section-508-assessment/2025/message-from-gsa-administrator/"><img src="{{site.baseurl}}/assets/images/assessment/2025/fy25-cover.jpg" alt="FY 2025 Governmentwide Section 508 Assessment cover and link to report" class="border-2px border-base-light shadow-2 padding-1 margin-top-2 margin-left-2" style="width:12rem;"></a>

@@ -6,8 +6,6 @@ title: Introducing the Section508.gov Content Library
 permalink: blog/introducing-the-content-library/
 description: Discover the Section508.gov Content Library—a centralized, searchable hub to quickly find accessibility guidance using filters, topics, and tailored resources for federal teams.
 tags: Acquisition Content-Creation Design-and-Develop Policy-and-Management Testing
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience: 
 - Buyers
 - Content Creators

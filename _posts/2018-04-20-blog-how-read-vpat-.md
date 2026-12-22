@@ -6,8 +6,6 @@ title: Building Accessibility into Your Procurement Process
 permalink: blog/Building-Accessibility-into-your-Procurement-Process/
 description: "What comes to mind when you hear the word “accessibility”? If it's “compliance,” then you're not alone. While compliance is important, and a legal requirement, consider thinking about accessible IT from a universal design standpoint first."
 tags: Acquisition Design-and-Develop
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience:
 - Buyers
 - Chief Acquisition Officers (CAO)

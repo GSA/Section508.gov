@@ -7,8 +7,6 @@ permalink: blog/supporting-empowerment-through-accessibility/
 description: In recognition of National Disability Employment Awareness Month (NDEAM), GSA hosted the Federal Interagency Accessibility Forum (IAAF) to celebrate the contributions of workers with disabilities, and educate people about the value of a workforce inclusive of all skills and talents.
 description-alt: Updated or removed deprecated hyperlinks.
 tags: Events
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience: 
 - Federal Employees
 - IT Program & Project Managers

@@ -6,8 +6,6 @@ title: "Watch the Video! New Requirements: Section 508 Refresh"
 permalink: blog/section-508-refresh/
 description: The Americans with Disabilities Act, the Architectural Barriers Act, and the Rehabilitation Act collectively make the ins and outs of everyday life more accessible for people with disabilities.
 tags: Policy-and-Management
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 redirect_to:
 - blog/
 audience:

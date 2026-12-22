@@ -6,8 +6,6 @@ title: e-Recruiting and Accessibility
 permalink: blog/e-recruiting-and-accessibility/
 description: In today’s competitive job market, it’s important to recruit from a large and strong candidate pool.
 tags: Policy-and-Management
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 redirect_to:
 - blog/
 audience:

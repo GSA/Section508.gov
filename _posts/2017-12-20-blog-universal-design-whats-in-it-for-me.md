@@ -6,8 +6,6 @@ title: "Universal Design: What's in it for Me?"
 permalink: blog/universal-design-whats-in-it-for-me/
 description: Part two of a two-part series about Universal Design
 tags: Design-and-Develop
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience:
 - Content Creators
 - Developers

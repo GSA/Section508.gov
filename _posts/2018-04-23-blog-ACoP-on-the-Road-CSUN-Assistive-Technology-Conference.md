@@ -6,8 +6,6 @@ title: ACoP on the Road - CSUN Assistive Technology Conference
 permalink: blog/ACoP-on-the-Road-CSUN-Assistive-Technology-Conference/
 description: On March 22, 2018, a group representing the Accessibility Community of Practice (ACoP) presented at the annual CSUN Assistive Technology Conference in San Diego, California.
 tags: Events
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience:
 - Section 508 Program Managers
 - Web Content Managers

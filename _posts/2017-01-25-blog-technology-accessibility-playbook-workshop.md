@@ -6,8 +6,6 @@ title: Technology Accessibility Playbook Workshop
 permalink: blog/technology-accessibility-playbook-workshop/
 description: On January 25-26, 2017, the CIO Council Accessibility Community of Practice (ACOP) hosted a workshop on the <a href="https://section508.gov/tools/playbooks/technology-accessibility-playbook-intro">Technology Accessibility Playbook</a>, which helps federal agencies create mature Section 508 programs.
 tags: Events
-social_img: "assets/images/social-media-og-image-bytes.jpg"
-social_img_alt: "Accessibility Bytes. GSA logo with Section508.gov. Buy. Build. Be Accessible."
 audience: 
 - Buyers
 - Developers
