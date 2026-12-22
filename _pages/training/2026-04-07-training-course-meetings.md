@@ -25,7 +25,7 @@ resource-type:
 - Training
 format: HTML
 created: 2026-07-27
-updated: 2026-10-26
+updated: 2026-12-22
 exclude-changelog: true
 ---
 <ul class="usa-card-group margin-bottom-neg-3">
@@ -60,6 +60,9 @@ exclude-changelog: true
 **Duration:** 50 minutes  
 **Difficulty Level:** Beginner  
 **Version:** 1.0.1 (Aug 2026)
+
+## Who should take this course?
+**You should take this course if you are a host or presenter for any meeting that uses ICT.** Remember that a “meeting” can be in-person, virtual, or hybrid, and it can be a meeting, seminar, class, conference, or webinar. Also, ICT can include meeting and conferencing software, presentation files, videos, and other digital documents.
 
 ## What Will I Learn in This Course?
 In recent years, how agencies gather, collaborate, discuss, share, and learn has changed from largely in-person meetings and conference calls to virtual meetings where the audience participates remotely through voice and video from various work sites. Now, meetings are often virtual, or a hybrid of in-person and remote participants. For this reason, accessibility can and should be seamlessly integrated into your meeting.
@@ -172,7 +175,7 @@ Demonstrate your skills and stand out in your field with a certificate that prov
     <ul class="usa-icon-list tablet:grid-col">
       <li class="usa-icon-list__item">
         <div class="usa-icon-list__icon text-orange"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#event"></use></svg></div>
-        <div class="usa-icon-list__content">Visit <a href="{{site.baseurl}}/training/courses/add-our-training-to-your-lms/">Add GSA’s Section 508 Training Courses to Your LMS</a> to learn how to give your workforce access to this and other free, self-paced Section 508 training courses through your agency’s Learning Management System.</div>
+        <div class="usa-icon-list__content">Visit <a href="{{site.baseurl}}/training/courses/add-our-training-to-your-lms/">Add GSA’s Section 508 Training Courses to Your LMS</a> to learn how to give your workforce access to this and other free, self-paced Section 508 training courses through your government agency’s Learning Management System.</div>
       </li>
     </ul>
   </div>

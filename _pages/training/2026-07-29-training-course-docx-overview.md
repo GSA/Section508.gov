@@ -26,7 +26,7 @@ resource-type:
 - Training
 format: HTML
 created: 2026-08-03
-updated: 2026-11-11
+updated: 2026-12-22
 exclude-changelog: true
 ---
 <div
@@ -72,6 +72,9 @@ exclude-changelog: true
 **Duration:** 85 minutes  
 **Difficulty Level:** Beginner  
 **Version:** 1.0.2 (Oct 2026)  
+
+## Who should take this course?
+**You should take this course if you create accessible slideshow documents** using software like Microsoft PowerPoint, Google Slides, or other similar programs. The demonstrations and guides provided in this course apply to Microsoft Word 365. However, the accessibility principles and best practices are transferable to older versions of PowerPoint and comparable software used to create slideshow presentations.
 
 ## What Will I Learn in This Course?
 This training is the first of two courses that will enable you to create accessible text documents.
@@ -174,7 +177,7 @@ Demonstrate your skills and stand out in your field with a certificate that prov
       </li>
       <li class="usa-icon-list__item">
         <div class="usa-icon-list__icon text-orange"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#event"></use></svg></div>
-        <div class="usa-icon-list__content"><strong>v1.0.0 - Sep 2026| New Release:</strong> Initial release of course with core lessons, practice quizzes, and foundational learning.</div>
+        <div class="usa-icon-list__content"><strong>v1.0.0 - Sep 2026 | New Release:</strong> Initial release of course with core lessons, practice quizzes, and foundational learning.</div>
       </li>
     </ul>
   </div>
@@ -186,7 +189,7 @@ Demonstrate your skills and stand out in your field with a certificate that prov
     <ul class="usa-icon-list tablet:grid-col">
       <li class="usa-icon-list__item">
         <div class="usa-icon-list__icon text-orange"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#event"></use></svg></div>
-        <div class="usa-icon-list__content">Visit <a href="{{site.baseurl}}/training/courses/add-our-training-to-your-lms/">Add GSA’s Section 508 Training Courses to Your LMS</a> to learn how to give your workforce access to this and other free, self-paced Section 508 training courses through your agency’s Learning Management System.</div>
+        <div class="usa-icon-list__content">Visit <a href="{{site.baseurl}}/training/courses/add-our-training-to-your-lms/">Add GSA’s Section 508 Training Courses to Your LMS</a> to learn how to give your workforce access to this and other free, self-paced Section 508 training courses through your government agency’s Learning Management System.</div>
       </li>
     </ul>
   </div>
