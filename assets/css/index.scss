@@ -4010,3 +4010,40 @@ background-color: #FBE6E6;
     --acquisition-fill: var(--acquisition-medium);
   }
 }
+
+.directory-filter {
+  padding: 1rem;
+  border: 1px solid #a9aeb1;
+  border-radius: 1rem;
+  background-color: white;
+
+  .usa-label {
+    max-width: none;
+  }
+
+  p {
+    margin: 0.75rem 0 0;
+    color: #5c5c5c;
+    font-size: 0.875rem;
+    line-height: 1.4;
+  }
+
+  [role="status"]:empty {
+    margin: 0;
+  }
+
+  .usa-input {
+    max-width: none;
+    min-height: 3.25rem;
+    margin-top: 0.75rem;
+    padding-left: 2.5rem;
+    border: 1px solid #71767a;
+    border-radius: 0.375rem;
+    background: white url("../img/usa-icons/search.svg") no-repeat 0.75rem center / 1.25rem;
+
+    &::placeholder {
+      color: #5c5c5c;
+      opacity: 1;
+    }
+  }
+}

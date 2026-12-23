@@ -113,10 +113,10 @@ Agencies are listed alphabetically. First-time FY26 respondents do not have comp
 <div class="grid-col-12 summary-box"><strong>Note</strong>: Agencies marked with an asterisk did not submit responses for FY26.</div>
 
 {% if page.name == "2026-13-agency-summary-overview.md" %}
-<div class="margin-y-2 no-print" role="search" aria-label="Agency summary reports" data-agency-report-search hidden>
-  <label class="usa-label margin-top-0" for="agency-report-search">Search agencies and components</label>
-  <input class="usa-input float-none border-1px border-base-dark" id="agency-report-search" type="search" aria-controls="agency-report-list" autocomplete="off">
-  <p class="margin-bottom-0" role="status"></p>
+<div class="directory-filter margin-y-2 no-print" role="search" aria-label="Agency summary reports" data-agency-report-search hidden>
+  <label class="usa-label margin-top-0" for="agency-report-search">Type to filter by agency or component.</label>
+  <input class="usa-input float-none" id="agency-report-search" type="search" placeholder="Type to filter..." aria-controls="agency-report-list" autocomplete="off">
+  <p role="status"></p>
 </div>
 <script defer src="{{ '/assets/js/fy26-agency-report-search.js' | relative_url }}"></script>
 {% endif %}
