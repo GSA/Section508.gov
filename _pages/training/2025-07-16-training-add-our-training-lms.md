@@ -61,7 +61,7 @@ Agencies that enter into the MOU receive:
 Agencies can also access Accessibility Conformance Reports (ACRs) for available training courses through the [ACR Library]({{site.baseurl}}/accessibility-conformance-reports/). These reports provide information about the accessibility of the training materials and can help agencies evaluate them for use in their own learning environments.
 
 ## How to Get Started
-<ul id="Set List ID" class="usa-icon-list tablet:grid-col">
+<ul id="" class="usa-icon-list tablet:grid-col">
   <li class="usa-icon-list__item">
     <div class="usa-icon-list__icon text-blue"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#mail_outline"></use></svg></div>
     <div class="usa-icon-list__content">

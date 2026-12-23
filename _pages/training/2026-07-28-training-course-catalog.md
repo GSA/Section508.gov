@@ -36,7 +36,7 @@ exclude-changelog: true
 The Section 508 Online Training Courses library provides self-paced courses on digital accessibility, accessible ICT, Section 508 requirements, and accessibility best practices. Learn how to apply accessibility throughout the technology lifecycle, from acquisition and development to content creation and testing.
 
 <div class="grid-col-12 summary-box margin-bottom-3">
-    <ul id="Set List ID" class="usa-icon-list tablet:grid-col">
+    <ul id="" class="usa-icon-list tablet:grid-col">
         <li class="usa-icon-list__item">
             <div class="usa-icon-list__icon text-blue"><svg class="usa-icon" aria-hidden="true" role="img"><use xlink:href="{{ site.baseurl }}/assets/images/sprite.svg#info"></use></svg></div>
             <div class="usa-icon-list__content">Are you a contracting officer (CO), contracting officer representative (COR), or other acquisition or accessibility professional? Learn how to earn <a href="#federal-acquisition-institute">Continuing Learning Points (CLPs)</a> by completing Section 508 accessibility training.</div>
