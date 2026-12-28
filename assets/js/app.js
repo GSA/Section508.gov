@@ -14,7 +14,7 @@ function accordion(e){
     else{
         for(i=0; i < list.length; i++){
             list[i].classList.remove('active');
-            this.firstElementChild.setAttribute("aria-expanded", "false");
+            list[i].firstElementChild.setAttribute("aria-expanded", "false");
         }
         this.classList.add('active');
         this.firstElementChild.setAttribute("aria-expanded", "true");
