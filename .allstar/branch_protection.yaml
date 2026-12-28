@@ -1,0 +1,3 @@
+# Temporary exception while GSA Allstar's Branch Protection check cannot evaluate GitHub rulesets.
+optConfig:
+  optOut: true
