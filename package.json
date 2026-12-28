@@ -39,7 +39,7 @@
     "docx": "^8.5.0",
     "html-validate": "11.28.0",
     "jszip": "^3.10.2",
-    "linkinator": "^7.6.1",
+    "linkinator": "^8.1.0",
     "nanoid": "^5.1.16",
     "rxjs": "~7.8.2",
     "tslib": "2.9.1",
